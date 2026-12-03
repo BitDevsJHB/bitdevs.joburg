@@ -1,13 +1,14 @@
 <footer class="Footer">
-  <div class="Footer-border">
-    ==============================================================================================================================================================
-  </div>
   <div class="Footer-inner">
-    <div class="Footer-source">
-      <a href="https://github.com/BitDevsJHB/bitdevs.joburg" target="_blank" rel="noopener nofollow">Source available on Github</a>
+    <div class="Footer-about">
+      <p class="Footer-title">BitDevs JHB</p>
+      <p>Bitcoin research &amp; development, discussed in person in Johannesburg.</p>
     </div>
-    <div class="Footer-rss">
-      <a href="/feed.xml">RSS Feed</a>
-    </div>
+    <ul class="Footer-links">
+      <li><a href="{{ site.data.settings.luma }}" target="_blank" rel="noopener">Luma</a></li>
+      <li><a href="https://njump.me/{{ site.data.settings.nostr_npub }}" target="_blank" rel="noopener">Nostr</a></li>
+      <li><a href="{{ site.data.settings.github }}" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+    </ul>
   </div>
 </footer>

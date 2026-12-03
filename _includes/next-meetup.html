@@ -1,0 +1,44 @@
+{%- comment -%}
+  Shows the soonest event dated today or later. Posts are sorted newest
+  first, so the last match in the loop is the soonest one.
+{%- endcomment -%}
+{%- assign today = site.time | date: '%Y-%m-%d' -%}
+{%- assign events = site.posts | where_exp: "p", "p.type == 'socratic' or p.type == 'whitepaper'" -%}
+{%- assign next = nil -%}
+{%- for p in events -%}
+  {%- assign d = p.date | date: '%Y-%m-%d' -%}
+  {%- if d >= today -%}{%- assign next = p -%}{%- endif -%}
+{%- endfor -%}
+<section class="NextMeetup" aria-labelledby="next-meetup-label">
+  <p class="Eyebrow" id="next-meetup-label">Next meetup</p>
+  {% if next %}
+    {%- assign rsvp = next.luma | default: next.meetup | default: site.data.settings.luma -%}
+    <div class="NextMeetup-card" data-event-date="{{ next.date | date: '%Y-%m-%d' }}">
+      <div class="NextMeetup-date" aria-hidden="true">
+        <span class="NextMeetup-day">{{ next.date | date: '%-d' }}</span>
+        <span class="NextMeetup-month">{{ next.date | date: '%b' }}</span>
+      </div>
+      <div class="NextMeetup-body">
+        <h2 class="NextMeetup-title"><a href="{{ next.url | relative_url }}">{{ next.title }}</a></h2>
+        <p class="NextMeetup-meta">
+          {{ next.date | date: '%A, %-d %B %Y' }}{% if next.time %} · {{ next.time }}{% endif %}
+          {% if next.venue %}<br>{{ next.venue }}{% endif %}
+        </p>
+        <div class="NextMeetup-actions">
+          <a class="Button" href="{{ rsvp }}" target="_blank" rel="noopener">RSVP <span aria-hidden="true">↗</span></a>
+          <a class="Button Button--ghost" href="{{ next.url | relative_url }}">Read the agenda</a>
+        </div>
+      </div>
+    </div>
+  {% else %}
+    <div class="NextMeetup-card NextMeetup-card--tba">
+      <div class="NextMeetup-body">
+        <h2 class="NextMeetup-title">Date to be announced</h2>
+        <p class="NextMeetup-meta">We're getting the next Socratic Seminar together. Follow us on Luma to hear first, or <a href="{{ '/about#get-involved' | relative_url }}">offer a venue or a talk</a>.</p>
+        <div class="NextMeetup-actions">
+          <a class="Button" href="{{ site.data.settings.luma }}" target="_blank" rel="noopener">Follow on Luma <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  {% endif %}
+</section>

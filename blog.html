@@ -1,18 +1,13 @@
 ---
 layout: default
-title: Blog Posts
+title: Blog
 ---
-
-<div class="Home">
-  <div class="Home-posts">
-    <h2 class="Home-posts-title">Blog Posts</h2>
-    {% for post in site.posts %}
-      {% if post.type == "blog" %}
-        <div class="Home-posts-post">
-          <span class="Home-posts-post-date">{{ post.date | date_to_string }}</span>
-          <span class="Home-posts-post-arrow">&raquo;</span>
-          <a class="Home-posts-post-title" href="{{ post.url }}">{{ post.title }}</a>
-        </div>
-      {% endif %}
-    {% endfor %}
-</div>
+{%- assign blog = site.posts | where: "type", "blog" -%}
+<h1 class="Page-title">Blog</h1>
+{% if blog.size > 0 %}
+<ul class="EventList">
+  {% for post in blog %}{% include event-row.html post=post %}{% endfor %}
+</ul>
+{% else %}
+<p class="Muted">Nothing here yet. Write-ups from our seminars will be posted here.</p>
+{% endif %}

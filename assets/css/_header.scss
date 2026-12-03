@@ -1,44 +1,84 @@
 .Header {
-  margin-bottom: 0.75rem;
-
-  &-border {
-    opacity: 0.4;
-    margin-top: 0.4rem;
-    overflow: hidden;
-    user-select: none;
-  }
+  border-bottom: 1px solid $hair;
+  background: rgba($deep, 0.85);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 5;
 
   &-inner {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0.9rem 1.5rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
   }
 
   &-logo {
-    font-size: 2.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: $mist;
+    text-decoration: none;
+    font-family: $display-font;
+    font-weight: 900;
+    font-size: 1.6rem;
+    line-height: 1;
 
-    @media (max-width: $small-screen) {
-      font-size: 1.8rem;
+    &-mark {
+      font-family: $body-font;
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: $signal-ink;
+      background: $signal;
+      width: 1.9rem;
+      height: 1.9rem;
+      display: grid;
+      place-items: center;
+      border-radius: 0.3rem;
+    }
+
+    &-city {
+      color: $signal;
+      margin-left: 0.35em;
     }
   }
 
   &-nav {
     display: flex;
-    font-size: 1.3rem;
-
-    @media (max-width: $small-screen) {
-      font-size: 1.1rem;
-    }
+    align-items: center;
+    gap: 1.4rem;
+    font-size: 0.85rem;
 
     a {
-      color: #333;
-      opacity: 0.4;
-      margin-left: 1.5rem;
+      color: $haze;
+      text-decoration: none;
+
+      &:hover,
+      &[aria-current='page'] {
+        color: $signal;
+      }
+    }
+
+    &-cta {
+      border: 1px solid $signal;
+      color: $signal !important;
+      padding: 0.3rem 0.75rem;
+      border-radius: 0.3rem;
 
       &:hover {
-        color: $primary-color;
-        opacity: 1;
+        background: $signal;
+        color: $signal-ink !important;
       }
+    }
+
+    @media (max-width: $small-screen) {
+      gap: 1rem;
+      width: 100%;
+      justify-content: space-between;
     }
   }
 }

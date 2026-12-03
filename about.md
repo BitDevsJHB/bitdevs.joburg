@@ -1,55 +1,61 @@
 ---
-layout: default
+layout: page
+title: About
 ---
 
-BitDevs is a community for those interested in discussing and participating in
-the research and development of Bitcoin and related protocols. You can be well
-versed with or new to the topics, all are welcome. Be advised: discussion will
-be technical.
+BitDevs JHB is a community for those interested in discussing and participating
+in the research and development of Bitcoin and related protocols. It's part of
+the wider [BitDevs](https://bitdevs.org) network of meetups. You can be well
+versed in the topics or new to them, and all are welcome. Be advised:
+discussion will be technical.
 
-### Socratic Seminars
+## Socratic Seminars
 
-Our monthly Socratic Seminar events are formatted to foster debate, information
-sharing and lively discussion. In the weeks preceding the event, discussion
-topics are collated by meetup members from a variety of sources: pull requests
-in popular git repositories (e.g. Bitcoin Core, lnd, c-lightning, Joinmarket,
-Elements Alpha and Electrum), research papers, technical blog posts, IRC logs,
-network monitors and more. After a period of discussion, some events will have [presentations](https://bitdevs.org/presenter-guidelines/) of open source
-projects, companies, research and other relevant content. A feedback and Q&A
-section follow. After the event the group gathers at a nearby restaurant to
-socialize.
+Our Socratic Seminars are formatted to foster debate, information sharing and
+lively discussion. In the weeks before each event, discussion topics are
+collated from a variety of sources: pull requests in popular repositories
+(Bitcoin Core, LDK, BDK, lnd, Core Lightning and others), mailing list and
+[Delving Bitcoin](https://delvingbitcoin.org) threads, research papers,
+technical blog posts, [Bitcoin Optech](https://bitcoinops.org) and more.
 
-A newsletter is sent out the day of the event which outlines discussion topics.
-Archives of discussion topics and presentations can be found in the event
-descriptions of past meetups. The discussion portion of the event is NEVER
-recorded. It is recommended that you have a firm grasp of the basics of Bitcoin
-in order to extract the most value from our Socratic events.
+Some events will also have a short
+[presentation](https://bitdevs.org/presenter-guidelines/) of an open source
+project, research or other relevant work, followed by Q&A.
 
-Please contact the organizers if you'd like to present at a future Socratic
-event or have a recommended topic for discussion: bitdevsnyc at gmail. There
-are different requirements for presentations depending on the nature of the
-project.
+The discussion is **never recorded**. You'll get the most out of it if you
+have a firm grasp of the basics of Bitcoin, but questions are always welcome.
 
-### Whitepaper Series
+## Whitepaper Club
 
-A journal club to discuss specific topics in the Bitcoin ecosystem. This is an
-academic-style journal club where one person chooses a topic or paper and
-presents it. Participants are expected to have read the paper or other material
-suggested by the discussion leader. The discussion leader doesn’t have to be an
-expert on the subject, but should be interested enough in it to read the paper
-thoroughly so as to give a decent presentation. After informally presenting the
-topic, the group can then ask questions or open discussion surrounding the
-topic. The presentation should be informal (slides are allowed, but
-whiteboard/chalkboard is preferred), and this should be a discussion, not a
-one-way transmission of information by the presenter. The reading material
-doesn’t have to be a whitepaper. In the case of widely-known topics (such as
-Elliptic Curve encryption) a chapter of a textbook, Wikipedia article, or other
-material can be suggested.
+A journal club for specific topics in the Bitcoin ecosystem. One person
+chooses a topic or paper and presents it, and participants are expected to
+have read the material beforehand. The discussion leader doesn't have to be an
+expert, just interested enough to read the paper thoroughly. Keep it informal:
+slides are allowed, but a whiteboard is better. It should be a discussion, not
+a lecture. The material doesn't have to be a whitepaper: a BIP, a textbook
+chapter or a good blog post all work.
 
-To propose a topic to present or volunteer to present a paper, please contact
-bitdevsnyc at gmail.
+## Get involved {#get-involved}
 
-### Debate Series
+BitDevs only works if attendees shape it. There are a few ways to help:
 
-Our debate series is dedicated to the investigation of controversial technical
-topics. The structure of the event is dependent on the topic of interest.
+- **Suggest a topic.** Every event agenda is a markdown file in our
+  [GitHub repository]({{ site.data.settings.github }}). Open a pull request
+  against the next seminar's post, or open an issue if you'd rather not write
+  the summary yourself.
+- **Lead a discussion or present.** Pick a paper, a BIP or a project you're
+  working on. See the
+  [presenter guidelines](https://bitdevs.org/presenter-guidelines/).
+- **Host or sponsor a meetup.** We need a room, a screen and decent Wi-Fi.
+  Sponsors are thanked at the event and on the event page.
+
+To get in touch, message us on Nostr at
+[`{{ site.data.settings.nostr_nip05 }}`](https://njump.me/{{ site.data.settings.nostr_npub }}),
+reach out through [Luma]({{ site.data.settings.luma }}), or open an issue on
+[GitHub]({{ site.data.settings.github }}/issues).
+
+## Code of conduct
+
+Be kind, assume good faith and argue about ideas, not people. Leave
+shitcoin shilling at the door. Respect the no-recording rule and Chatham House
+norms: share what was said, not who said it.

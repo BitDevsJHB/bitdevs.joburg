@@ -1,0 +1,5 @@
+<li class="EventRow">
+  <time class="EventRow-date" datetime="{{ include.post.date | date: '%Y-%m-%d' }}">{{ include.post.date | date: '%d %b %Y' }}</time>
+  <span class="EventRow-type EventRow-type--{{ include.post.type }}">{% if include.post.type == 'whitepaper' %}Whitepaper{% elsif include.post.type == 'socratic' %}Socratic{% else %}Blog{% endif %}</span>
+  <a class="EventRow-title" href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a>
+</li>

@@ -1,49 +1,78 @@
 ---
 layout: default
-title: Home
+title: BitDevs JHB
 ---
-
-<div class="Home">
-  <p class="Home-about">
-    BitDevs is a community for those interested in discussing and participating in the research and development of Bitcoin and related protocols.
-  </p>
-
-  <div class="Home-posts">
-    <h2 class="Home-posts-title">Upcoming and Recent Events</h2>
-    {% assign event_posts = 7 %}
-    {% assign counter = 0 %}
-    {% for post in site.posts %}
-      {% if post.type == "socratic" or post.type == "whitepaper"%}
-        <div class="Home-posts-post">
-          <span class="Home-posts-post-date">{{ post.date | date_to_string }}</span>
-          <span class="Home-posts-post-arrow">&raquo;</span>
-          <a class="Home-posts-post-title" href="{{ post.url }}">{{ post.title }}</a>
-        </div>
-        {% assign counter = counter | plus: 1 %}
-        {% if counter == event_posts %}
-          {% break %} {% comment %}exit the for loop{% endcomment %}
-        {% endif %}
-      {% endif %}
-    {% endfor %}
-    <p><a href="/events.html">See all events</a></p>
+<section class="Hero">
+  <div class="Hero-text">
+    <p class="Eyebrow">Johannesburg · Est. 2023</p>
+    <h1 class="Hero-title">Bitcoin dev talk, <span class="Hero-accent">in person.</span></h1>
+    <p class="Hero-lede">
+      BitDevs JHB is a community for people interested in discussing and
+      participating in the research and development of Bitcoin and related
+      protocols. Come curious or come expert, but be warned: discussion is technical.
+    </p>
   </div>
-  <div class="Home-posts">
-    <h2 class="Home-posts-title">Recent Blog Posts</h2>
-    {% assign blog_posts = 3 %}
-    {% assign counter = 0 %}
-    {% for post in site.posts %}
-      {% if post.type == "blog" %}
-        <div class="Home-posts-post">
-          <span class="Home-posts-post-date">{{ post.date | date_to_string }}</span>
-          &raquo;
-          <a class="Home-posts-post-title" href="{{ post.url }}">{{ post.title }}</a>
-        </div>
-        {% assign counter = counter | plus: 1 %}
-        {% if counter == blog_posts %}
-          {% break %} {% comment %}exit the for loop{% endcomment %}
-        {% endif %}
-      {% endif %}
-    {% endfor %}
-    <p><a href="/blog.html">See all blog posts</a></p>
+  <figure class="Miner" aria-label="A miner grinding nonces with double SHA-256 until the hash starts with 000">
+    <figcaption class="Miner-caption">
+      <span>sha256d("BitDevs JHB" ‖ nonce)</span>
+      <span class="Miner-target">target 000…</span>
+    </figcaption>
+    <ol class="Miner-rows" data-miner>
+      <li><span class="Miner-nonce">0</span><span class="Miner-hash">f2c1…</span></li>
+    </ol>
+    <p class="Miner-status" data-miner-status aria-live="polite">Mining is a lottery. So is getting a seat at a good Socratic.</p>
+  </figure>
+</section>
+
+{% include next-meetup.html %}
+
+<section class="Section" aria-labelledby="formats">
+  <p class="Eyebrow" id="formats">Formats</p>
+  <div class="Cards">
+    <div class="Card">
+      <p class="Card-glyph" aria-hidden="true">?!</p>
+      <h2 class="Card-title">Socratic Seminar</h2>
+      <p>A curated list of what happened in Bitcoin and Lightning recently: mailing list threads, pull requests, research and releases. We work through it as a group. No lectures, lots of questions.</p>
+    </div>
+    <div class="Card">
+      <p class="Card-glyph" aria-hidden="true">¶</p>
+      <h2 class="Card-title">Whitepaper Club</h2>
+      <p>A journal club. One person picks a paper or BIP and walks us through it, then everyone digs in. You don't need to be an expert to lead, just curious enough to read it closely.</p>
+    </div>
+    <div class="Card Card--curve">
+      {% include curve.svg %}
+      <h2 class="Card-title">y² = x³ + 7</h2>
+      <p>secp256k1 over the integers mod 41. Every dot is a point on the curve. The real one uses a prime with 78 digits.</p>
+    </div>
   </div>
-</div>
+</section>
+
+<section class="Section Section--split">
+  <div>
+    <p class="Eyebrow">Recent events</p>
+    {%- assign events = site.posts | where_exp: "p", "p.type == 'socratic' or p.type == 'whitepaper'" -%}
+    <ul class="EventList">
+      {% for post in events limit: 6 %}{% include event-row.html post=post %}{% endfor %}
+    </ul>
+    <p><a class="Arrow" href="{{ '/events' | relative_url }}">All events</a></p>
+  </div>
+  <div id="get-involved-home">
+    <p class="Eyebrow">Get involved</p>
+    <ul class="Checklist">
+      <li><strong>Suggest a topic.</strong> Every agenda is a markdown file. <a href="{{ site.data.settings.github }}" target="_blank" rel="noopener">Open a PR</a>.</li>
+      <li><strong>Lead a discussion.</strong> A paper, a BIP, a project you're building.</li>
+      <li><strong>Host us.</strong> We need a room, a screen and decent Wi-Fi.</li>
+    </ul>
+    <p><a class="Arrow" href="{{ '/about#get-involved' | relative_url }}">How to help</a></p>
+  </div>
+</section>
+
+{%- assign blog = site.posts | where: "type", "blog" -%}
+{% if blog.size > 0 %}
+<section class="Section">
+  <p class="Eyebrow">From the blog</p>
+  <ul class="EventList">
+    {% for post in blog limit: 3 %}{% include event-row.html post=post %}{% endfor %}
+  </ul>
+</section>
+{% endif %}

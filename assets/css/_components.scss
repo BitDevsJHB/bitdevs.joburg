@@ -1,0 +1,356 @@
+// ---------- Buttons ----------
+.Button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: $signal;
+  color: $signal-ink;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.6rem 1.1rem;
+  border-radius: 0.3rem;
+  border: 1px solid $signal;
+
+  &:hover {
+    background: lighten($signal, 6%);
+  }
+
+  &--ghost {
+    background: transparent;
+    color: $mist;
+    border-color: $hair;
+
+    &:hover {
+      background: $abyss;
+      border-color: $haze;
+    }
+  }
+}
+
+// ---------- Hero ----------
+.Hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 2.5rem 0 3.5rem;
+
+  @media (max-width: $mid-screen) {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-top: 1rem;
+  }
+
+  > * {
+    min-width: 0;
+  }
+
+  &-title {
+    font-family: $display-font;
+    font-weight: 900;
+    font-size: clamp(2.6rem, 1.5rem + 5vw, 4.6rem);
+    line-height: 1.02;
+    margin-bottom: 1.5rem;
+  }
+
+  &-accent {
+    color: $signal;
+  }
+
+  &-lede {
+    color: $haze;
+    font-size: 1.05rem;
+    max-width: 52ch;
+  }
+}
+
+// ---------- Miner widget ----------
+.Miner {
+  background: $abyss;
+  border: 1px solid $hair;
+  border-radius: 0.4rem;
+  padding: 1rem 1.1rem;
+  font-size: 0.78rem;
+  overflow: hidden;
+
+  &-caption {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    color: $haze;
+    border-bottom: 1px dashed $hair;
+    padding-bottom: 0.6rem;
+    margin-bottom: 0.6rem;
+  }
+
+  &-target {
+    color: $signal;
+  }
+
+  &-rows {
+    height: 15.5em; // 10 rows
+    overflow: hidden;
+    padding: 0;
+
+    li {
+      display: flex;
+      gap: 1rem;
+      white-space: nowrap;
+      color: rgba($haze, 0.55);
+      line-height: 1.55;
+
+    }
+
+    li.is-found {
+      color: $signal;
+    }
+  }
+
+  &-nonce {
+    min-width: 4.5ch;
+    text-align: right;
+    color: $azure;
+    .is-found & { color: $signal; }
+  }
+
+  &-hash {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: clip;
+  }
+
+  &-status {
+    margin: 0.6rem 0 0;
+    padding-top: 0.6rem;
+    border-top: 1px dashed $hair;
+    color: $haze;
+    min-height: 1.6em;
+  }
+}
+
+// ---------- Next meetup ----------
+.NextMeetup {
+  margin-bottom: 4rem;
+
+  &-card {
+    display: flex;
+    gap: 2rem;
+    align-items: stretch;
+    background: $abyss;
+    border: 1px solid $hair;
+    border-left: 4px solid $signal;
+    border-radius: 0.4rem;
+    padding: 1.75rem;
+
+    @media (max-width: $small-screen) {
+      flex-direction: column;
+      gap: 1rem;
+      padding: 1.25rem;
+    }
+
+    &.is-past {
+      border-left-color: $hair;
+    }
+  }
+
+  &-date {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 6.5rem;
+    padding-right: 2rem;
+    border-right: 1px dashed $hair;
+    font-family: $display-font;
+    font-weight: 900;
+    line-height: 1;
+
+    @media (max-width: $small-screen) {
+      flex-direction: row;
+      gap: 0.6rem;
+      border: 0;
+      padding: 0;
+      justify-content: flex-start;
+    }
+  }
+
+  &-day {
+    font-size: 3.6rem;
+    color: $signal;
+  }
+
+  &-month {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+  }
+
+  &-title {
+    font-family: $display-font;
+    font-weight: 900;
+    font-size: 1.9rem;
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+
+    a {
+      color: $mist;
+      text-decoration: none;
+      &:hover { color: $signal; }
+    }
+  }
+
+  &-meta {
+    color: $haze;
+    margin-bottom: 1.25rem;
+  }
+
+  &-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+}
+
+// ---------- Sections & cards ----------
+.Section {
+  margin-bottom: 4rem;
+
+  &--split {
+    display: grid;
+    > * { min-width: 0; }
+    grid-template-columns: 1.3fr 1fr;
+    gap: 3rem;
+
+    @media (max-width: $mid-screen) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+.Cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid $hair;
+  border-radius: 0.4rem;
+  overflow: hidden;
+
+  @media (max-width: $mid-screen) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.Card {
+  padding: 1.75rem;
+  background: rgba($abyss, 0.7);
+  color: $haze;
+  font-size: 0.9rem;
+
+  & + & {
+    border-left: 1px solid $hair;
+
+    @media (max-width: $mid-screen) {
+      border-left: 0;
+      border-top: 1px solid $hair;
+    }
+  }
+
+  &-glyph {
+    font-family: $display-font;
+    font-weight: 900;
+    font-size: 2.4rem;
+    line-height: 1;
+    color: $signal;
+    margin-bottom: 1rem;
+  }
+
+  &-title {
+    font-family: $display-font;
+    font-weight: 900;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    color: $mist;
+    margin-bottom: 0.6rem;
+  }
+}
+
+.Curve {
+  display: block;
+  width: 7.5rem;
+  height: 7.5rem;
+  margin-bottom: 1rem;
+
+  &-grid { fill: lighten($hair, 8%); }
+  &-point { fill: $signal; }
+}
+
+// ---------- Event lists ----------
+.EventList {
+  padding: 0;
+  margin-bottom: 1.25rem;
+  border-top: 1px solid $hair;
+}
+
+.EventRow {
+  display: grid;
+  grid-template-columns: 7.5rem 6.5rem 1fr;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid $hair;
+
+  @media (max-width: $small-screen) {
+    grid-template-columns: auto 1fr;
+    gap: 0.25rem 1rem;
+  }
+
+  &-date {
+    color: $haze;
+    font-size: 0.85rem;
+  }
+
+  &-type {
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: $azure;
+
+    &--socratic { color: $signal; }
+  }
+
+  &-title {
+    color: $mist;
+    text-decoration: none;
+
+    &:hover { color: $signal; }
+
+    @media (max-width: $small-screen) {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+.Checklist {
+  padding: 0;
+  margin-bottom: 1.25rem;
+  color: $haze;
+
+  li {
+    position: relative;
+    padding: 0.75rem 0 0.75rem 1.6rem;
+    border-bottom: 1px solid $hair;
+
+    &:first-child { border-top: 1px solid $hair; }
+
+    &::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: $signal;
+    }
+  }
+
+  strong { color: $mist; }
+}
+
+.NotFound {
+  padding: 4rem 0;
+}

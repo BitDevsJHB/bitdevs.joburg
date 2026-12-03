@@ -2,23 +2,27 @@
 ---
 
 // Typography
-$body-font: 'Source Code Pro', monospace;
-$base-font-size: 16px;
+$body-font: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+$display-font: 'Doto', ui-monospace, monospace;
 
-// Colors
-$primary-color: #FF9900;
-$background-color: #FFF;
-$font-color: #333;
+// Palette (navy + signal amber)
+$deep: #16213a;      // page background
+$abyss: #1b2740;     // raised surfaces
+$hair: #2e3f60;      // rules and borders
+$haze: #b4c1d6;      // muted text
+$mist: #eef2f8;      // body text
+$azure: #5f8fc2;     // secondary accent
+$signal: #ffb547;    // primary accent
+$signal-ink: #1f1300;
 
-// Screen size for responsiveness
-$small-screen: 400px;
+// Breakpoints
+$small-screen: 480px;
 $mid-screen: 768px;
-$large-screen: 1024px;
 
 @import './reset';
+@import './fonts';
 @import './global';
 @import './header';
 @import './footer';
-@import './home';
+@import './components';
 @import './post';
-@import './blog';
