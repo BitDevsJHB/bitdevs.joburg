@@ -1,3 +1,10 @@
+# Site
+title: "BitDevs JHB"
+description: "BitDevs is a community for those interested in discussing and participating in the research and development of Bitcoin and related protocols."
+url: "https://bitdevs.joburg"
+lang: en_ZA
+timezone: Africa/Johannesburg
+
 # Build settings
 markdown: kramdown
 highlighter: rouge
@@ -6,16 +13,24 @@ plugins: [jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 
 sass:
   sass_dir: assets/css
-  style: :compressed
-
-# Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title: "BitDevs JHB"
-description: "BitDevs is a community for those interested in discussing and participating in the research and development of Bitcoin and related protocols."
+  style: compressed
+  quiet_deps: true
+  silence_deprecations: [import]
 
 include: ['.well-known']
 
 # Leave out some files
-exclude: ['README.md', 'Gemfile', 'Gemfile.lock', '.sass-cache']
+exclude:
+  - README.md
+  - LICENSE
+  - Makefile
+  - Gemfile
+  - Gemfile.lock
+  - flake.nix
+  - flake.lock
+  - .envrc
+  - .sass-cache
+  - vendor
 
+# Publish future-dated posts so upcoming meetups show up
 future: true
-

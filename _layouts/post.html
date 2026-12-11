@@ -1,20 +1,31 @@
 ---
 layout: default
 ---
-
-<section>
-  <div class="Post">
+{%- assign today = site.time | date: '%Y-%m-%d' -%}
+{%- assign event_day = page.date | date: '%Y-%m-%d' -%}
+{%- assign rsvp = page.luma | default: page.meetup -%}
+<article class="Post">
+  <header class="Post-header">
+    <p class="Eyebrow">{% case page.type %}{% when 'socratic' %}Socratic Seminar{% when 'whitepaper' %}Whitepaper Club{% else %}Blog{% endcase %}</p>
     <h1 class="Post-title">{{ page.title }}</h1>
-    <div class="Post-info">
-      <span>{{ page.date | date_to_string }}</span>
-      {% if page.meetup %}
-        <span>
-          <a href="{{ page.meetup }}" target="_blank" rel="noopener nofollow">
-            Link to Meetup
-          </a>
-        </span>
+    <dl class="Post-meta">
+      <div><dt>Date</dt><dd><time datetime="{{ event_day }}">{{ page.date | date: '%A, %-d %B %Y' }}</time>{% if page.time %} · {{ page.time }}{% endif %}</dd></div>
+      {% if page.venue %}<div><dt>Venue</dt><dd>{% if page.venue_url %}<a href="{{ page.venue_url }}" target="_blank" rel="noopener">{{ page.venue }}</a>{% else %}{{ page.venue }}{% endif %}</dd></div>{% endif %}
+    </dl>
+    {% if rsvp %}
+      {% if event_day >= today %}
+        <a class="Button" href="{{ rsvp }}" target="_blank" rel="noopener" data-event-date="{{ event_day }}">RSVP <span aria-hidden="true">↗</span></a>
+      {% else %}
+        <a class="Post-eventlink" href="{{ rsvp }}" target="_blank" rel="noopener">Event page <span aria-hidden="true">↗</span></a>
       {% endif %}
-    </div>
-    <div class="Post-content">{{ content }}</div>
-  </div>
-</section>
+    {% endif %}
+  </header>
+  <div class="Post-content Prose">{{ content }}</div>
+  {% if page.type == 'socratic' or page.type == 'whitepaper' %}
+  <aside class="Post-contribute">
+    <p>Got a topic for the agenda? This page is
+    <a href="{{ site.data.settings.github }}/edit/main/{{ page.path }}" target="_blank" rel="noopener">a markdown file on GitHub</a>.
+    Open a pull request.</p>
+  </aside>
+  {% endif %}
+</article>

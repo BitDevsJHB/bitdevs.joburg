@@ -1,25 +1,16 @@
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#16213a">
 
-  <title>
-    {% if page.title == "Home" %}
-      {{ site.data.settings.title }} | {{ site.data.settings.tagline }}
-    {% else %}
-      {{ page.title }} | {{ site.data.settings.title }}
-    {% endif %}
-  </title>
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon">
+  <link rel="preload" href="{{ '/assets/fonts/ibm-plex-mono-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/doto-latin-900-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
-  <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <script src="{{ '/assets/js/script.js' | relative_url }}" defer></script>
 
-  <link rel="stylesheet" href="{{ site.github.url }}/assets/css/style.css">
-  <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro" rel="stylesheet">
-
-  <!-- <script type="text/javascript" src="{{ site.github.url }}/assets/js/script.js" async></script> -->
-
-  <!-- Use Atom -->
   {% feed_meta %}
-
-  <!-- Use Jekyll SEO plugin -->
   {% seo %}
-
 </head>

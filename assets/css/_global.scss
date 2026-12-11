@@ -1,70 +1,110 @@
-html, body {
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
   font-family: $body-font;
-  font-size: 16px;
-  line-height: 1.5;
-  background-color: $background-color;
-  color: $font-color;
-
-  @media (max-width: $large-screen) {
-    font-size: 14px;
-  }
-
-  @media (max-width: $mid-screen) {
-    font-size: 13px;
-  }
+  font-size: 15px;
+  line-height: 1.6;
+  background: $deep;
+  color: $mist;
+  -webkit-text-size-adjust: 100%;
 
   @media (max-width: $small-screen) {
-    font-size: 12px;
+    font-size: 14px;
   }
+}
+
+body {
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  // faint dot grid, like a breadboard
+  background-image: radial-gradient(rgba($hair, 0.55) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+::selection {
+  background: $signal;
+  color: $signal-ink;
 }
 
 .Site {
-  max-width: 880px;
+  flex: 1;
+  width: 100%;
+  max-width: 1040px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 2rem 1.5rem 4rem;
 }
 
 a {
-  color: $primary-color;
-  text-decoration: none;
+  color: $signal;
+  text-decoration: underline;
+  text-decoration-color: rgba($signal, 0.35);
+  text-underline-offset: 0.2em;
 
   &:hover {
-    color: rgba($primary-color, 0.8);
+    text-decoration-color: $signal;
   }
 }
 
-p {
+:focus-visible {
+  outline: 2px solid $signal;
+  outline-offset: 3px;
+}
+
+strong { font-weight: 600; }
+em { font-style: italic; }
+
+.SkipLink {
+  position: absolute;
+  left: -999px;
+  &:focus {
+    left: 1rem;
+    top: 1rem;
+    z-index: 10;
+    background: $signal;
+    color: $signal-ink;
+    padding: 0.5rem 1rem;
+  }
+}
+
+.Eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: $haze;
   margin-bottom: 1rem;
 }
 
-h1, h2, h3 {
-  font-weight: bold;
+.Muted {
+  color: $haze;
 }
 
-h4, h5, h6 {
-  font-weight: bolder;
+.Page-title {
+  font-family: $display-font;
+  font-weight: 900;
+  font-size: clamp(2.2rem, 1.6rem + 3vw, 3.4rem);
+  line-height: 1.05;
+  margin: 1.5rem 0 1rem;
 }
 
-h1 {
-  font-size: 1.6rem;
-  margin-top: 3rem;
-  margin-bottom: 1.5rem;
+.Page-lede {
+  color: $haze;
+  max-width: 60ch;
+  margin-bottom: 2.5rem;
 }
 
-h2 {
-  font-size: 1.5rem;
-  margin-top: 1rem;
-  margin-bottom: 1rem;
+.Arrow {
+  &::after {
+    content: ' →';
+  }
 }
 
-h3 {
-  font-size: 1.4rem;
-  margin-top: 1rem;
-  margin-bottom: 1rem;
-}
-
-h4 {
-  font-size: 1.2rem;
-  margin-top: 0.5rem;
-  margin-bottom: 0.5rem;
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }

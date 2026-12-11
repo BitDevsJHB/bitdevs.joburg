@@ -1,32 +1,30 @@
 ---
 layout: default
-title: Meetings
+title: Events
 ---
+{%- assign today = site.time | date: '%Y-%m-%d' -%}
+{%- assign events = site.posts | where_exp: "p", "p.type == 'socratic' or p.type == 'whitepaper'" -%}
+<h1 class="Page-title">Events</h1>
+<p class="Page-lede">Socratic Seminars and Whitepaper Club sessions, past and upcoming. RSVPs happen on <a href="{{ site.data.settings.luma }}" target="_blank" rel="noopener">Luma</a>.</p>
 
-<div class="Home">
-  <div class="Home-posts">
-    <h2 class="Home-posts-title">Socratic Seminars</h2>
-    {% for post in site.posts %}
-      {% if post.type == "socratic" %}
-        <div class="Home-posts-post">
-          <span class="Home-posts-post-date">{{ post.date | date_to_string }}</span>
-          <span class="Home-posts-post-arrow">&raquo;</span>
-          <a class="Home-posts-post-title" href="{{ post.url }}">{{ post.title }}</a>
-        </div>
-      {% endif %}
-    {% endfor %}
-  </div>
+<section class="Section">
+  <p class="Eyebrow">Upcoming</p>
+  <ul class="EventList">
+    {%- assign upcoming = 0 -%}
+    {%- for post in events reversed -%}
+      {%- assign d = post.date | date: '%Y-%m-%d' -%}
+      {%- if d >= today -%}{% include event-row.html post=post %}{%- assign upcoming = upcoming | plus: 1 -%}{%- endif -%}
+    {%- endfor -%}
+  </ul>
+  {% if upcoming == 0 %}<p class="Muted">Nothing scheduled yet. <a href="{{ site.data.settings.luma }}" target="_blank" rel="noopener">Follow us on Luma</a> to hear about the next one.</p>{% endif %}
+</section>
 
-  <div class="Home-posts">
-    <h2 class="Home-posts-title">Whitepaper Series</h2>
-    {% for post in site.posts %}
-      {% if post.type == "whitepaper" %}
-        <div class="Home-posts-post">
-          <span class="Home-posts-post-date">{{ post.date | date_to_string }}</span>
-          &raquo;
-          <a class="Home-posts-post-title" href="{{ post.url }}">{{ post.title }}</a>
-        </div>
-      {% endif %}
-    {% endfor %}
-  </div>
-</div>
+<section class="Section">
+  <p class="Eyebrow">Past</p>
+  <ul class="EventList">
+    {%- for post in events -%}
+      {%- assign d = post.date | date: '%Y-%m-%d' -%}
+      {%- if d < today -%}{% include event-row.html post=post %}{%- endif -%}
+    {%- endfor -%}
+  </ul>
+</section>

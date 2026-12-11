@@ -1,12 +1,14 @@
 ---
 layout: post
 published: false
-type: socratic
+type: socratic   # or: whitepaper
 title: "Socratic Seminar TODO"
-meetup: "https://www.meetup.com/BitDevsJHB/"
+time: "18:00 – 21:00"
+venue: "TODO venue name"
+venue_url: ""    # optional map or venue link
+luma: "https://lu.ma/BitDevsJoburg"   # replace with the event's Luma link
 ---
-<!--- TODO: remove `published: false` when creating new socratic --->
-<!--- TODO: replace meetup link with https://www.meetup.com/BitDevsJHB/events/<##replace##>/ --->
+<!--- TODO: remove `published: false` when the event is ready to announce --->
 
 ## Announcements
 Please join us for our next Socratic Seminar. <!-- TODO: Thanks sponsors -->
@@ -16,8 +18,11 @@ Please join us for our next Socratic Seminar. <!-- TODO: Thanks sponsors -->
 
 ## Mailing Lists, Meetings and Bitcoin Optech
 ### Mailing Lists
-#### [bitcoin-dev](https://lists.linuxfoundation.org/pipermail/bitcoin-dev)
-- <!--- TODO: https://lists.linuxfoundation.org/pipermail/bitcoin-dev --->
+#### [bitcoindev](https://groups.google.com/g/bitcoindev)
+-
+
+#### [Delving Bitcoin](https://delvingbitcoin.org)
+-
 
 #### [lightning-dev](https://lists.linuxfoundation.org/pipermail/lightning-dev)
 -

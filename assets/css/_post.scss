@@ -1,27 +1,140 @@
-.Post {
+// Long-form markdown content (event agendas, about page, blog posts)
+.Prose {
+  max-width: 72ch;
   word-wrap: break-word;
 
-  &-title {
-    margin: 0 0 0.25rem 0;
-    font-size: 1.8rem;
+  h2 {
+    font-family: $display-font;
+    font-weight: 900;
+    font-size: 1.9rem;
+    line-height: 1.15;
+    color: $mist;
+    margin: 3rem 0 1rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid $hair;
   }
 
-  &-info {
-    display: flex;
-    font-size: 0.8rem;
-    opacity: 0.7;
-    margin-bottom: 2rem;
+  h3 {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: $signal;
+    margin: 2rem 0 0.75rem;
+  }
 
-    > * {
-      &:after {
-        content: '·';
-        margin: 0 0.5rem;
-        opacity: 0.5;
-      }
+  h4 {
+    font-weight: 600;
+    color: $mist;
+    margin: 1.5rem 0 0.5rem;
+  }
 
-      &:last-child:after {
-        display: none;
-      }
+  p {
+    margin-bottom: 1.1rem;
+    color: darken($mist, 6%);
+  }
+
+  ul, ol {
+    margin: 0 0 1.25rem;
+    padding-left: 1.6rem;
+  }
+
+  ul > li {
+    position: relative;
+
+    &::before {
+      content: '›';
+      position: absolute;
+      left: -1.1rem;
+      color: $signal;
     }
+  }
+
+  ol {
+    list-style: decimal;
+    li::before { content: none; }
+  }
+
+  li {
+    margin-bottom: 0.45rem;
+  }
+
+  li > ul,
+  li > ol {
+    margin: 0.45rem 0 0;
+    color: $haze;
+  }
+
+  code {
+    background: $abyss;
+    border: 1px solid $hair;
+    padding: 0.05em 0.35em;
+    border-radius: 0.2rem;
+    font-size: 0.9em;
+  }
+
+  pre {
+    background: $abyss;
+    border: 1px solid $hair;
+    padding: 1rem;
+    overflow-x: auto;
+    margin-bottom: 1.25rem;
+
+    code { border: 0; padding: 0; }
+  }
+
+  blockquote {
+    border-left: 3px solid $signal;
+    padding-left: 1rem;
+    color: $haze;
+    margin-bottom: 1.25rem;
+  }
+
+  hr {
+    border: 0;
+    border-top: 1px dashed $hair;
+    margin: 2rem 0;
+  }
+}
+
+.Post {
+  max-width: 72ch;
+
+  &-header {
+    padding-bottom: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  &-title {
+    font-family: $display-font;
+    font-weight: 900;
+    font-size: clamp(2.2rem, 1.5rem + 3vw, 3.4rem);
+    line-height: 1.05;
+    margin-bottom: 1.25rem;
+  }
+
+  &-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2.5rem;
+    margin-bottom: 1.5rem;
+
+    dt {
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: $haze;
+    }
+  }
+
+  &-content > h2:first-child {
+    margin-top: 1rem;
+  }
+
+  &-contribute {
+    margin-top: 3rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px dashed $hair;
+    border-radius: 0.4rem;
+    color: $haze;
+    font-size: 0.9rem;
   }
 }
