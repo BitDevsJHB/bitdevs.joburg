@@ -5,7 +5,7 @@ Joburg on the left, the Union Buildings in Pretoria on the right, and the
 Gautrain between them, all at street level: from Park Station by the Nelson
 Mandela Bridge, through the city, into a blue portal after the Sentech Tower
 and out of an orange one in Pretoria, past the Lukasrand Tower and the
-jacarandas to the Union Buildings.
+Voortrekker Monument to the Union Buildings. The track spans the full width.
 
 Also writes assets/css/_skyline-generated.scss: the step-by-step keyframes
 for the train, derived from the same geometry.
@@ -132,14 +132,39 @@ put(lx, 32, 'sk-beacon')
 
 def hill(x):
     """Height of Meintjieskop at column x (0 outside the hill)."""
-    if x < 174:
+    if x < 181:
         return 0
-    return max(0, round(7 * math.sin(math.pi * (x - 173) / (COLS - 173))))
+    return max(0, round(7 * math.sin(math.pi * (x - 180) / (COLS - 180))))
 
 
-for x in range(174, COLS):          # the hill, with terraced gardens
-    for y in range(hill(x)):
+# Voortrekker Monument hill: separate from Meintjieskop and a little higher,
+# with a flat top for the monument and its laager wall.
+vm, vtop = 174, 9
+
+
+def vhill(x):
+    d = abs(x - vm)
+    return 0 if d > 8 else vtop if d <= 5 else vtop - (d - 5) * 2
+
+
+for x in range(vm - 8, COLS):
+    for y in range(max(hill(x), vhill(x))):
         put(x, y, 'sk-hill')
+
+# The monument: a granite block with a tall arched window on its face and a
+# stepped, domed top, inside the laager wall of ox-wagons.
+for x in range(vm - 5, vm + 6):
+    put(x, vtop, 'sk-granite' if (x - vm) % 2 == 0 else 'sk-granite-dark')
+for y in range(vtop + 1, vtop + 8):
+    for x in range(vm - 4, vm + 5):
+        arch = abs(x - vm) <= 1 and y <= vtop + 5 or (x == vm and y == vtop + 6)
+        put(x, y, 'sk-granite-dark' if arch else 'sk-granite')
+for x in (vm - 4, vm + 4):                     # corner turrets
+    put(x, vtop + 8, 'sk-granite')
+for x in range(vm - 2, vm + 3):
+    put(x, vtop + 8, 'sk-granite')
+for x in range(vm - 1, vm + 2):
+    put(x, vtop + 9, 'sk-granite')
 
 ub = 6                               # base of the building
 
@@ -189,8 +214,6 @@ def jacaranda(x0, r, seed):
                 put(x, y, 'sk-jac-bloom' if rnd.random() < 0.3 else 'sk-jac')
 
 
-jacaranda(170, 3, 2)
-jacaranda(178, 2, 3)
 jacaranda(219, 2, 4)
 
 plinth(183, 215)
@@ -205,9 +228,10 @@ for x in range(196, 203):           # the curved colonnade between the towers
 # --- the Gautrain line ----------------------------------------------------
 # One level all the way: the rails sit on row -1 and the train rides on rows
 # 0-1, in front of the city. Between the portals it is inside the tunnel.
-WEST, EAST = 22, 202            # train centre at each terminus
 CARS, CAR_LEN = 4, 6             # a four-car Gautrain set
 TRAIN_LEN = CARS * CAR_LEN + CARS - 1   # one-dot coupler gaps
+# train centre at each terminus: the ends of the train touch the edges
+WEST, EAST = TRAIN_LEN // 2, COLS - 1 - TRAIN_LEN // 2
 # Two-column gaps: Sentech Tower | blue portal ... orange portal | Lukasrand.
 PORTAL_IN, PORTAL_OUT = 143, 156
 
@@ -221,7 +245,7 @@ def in_tunnel(x):
 
 for x in range(COLS):
     put(x, -1, 'sk-ground')
-for x in range(WEST - TRAIN_LEN // 2, EAST + TRAIN_LEN // 2 + 1):
+for x in range(COLS):
     if not in_tunnel(x):            # no track shows between the portals
         put(x, -1, 'sk-rail')
 PORTALS = ((PORTAL_IN, 'in'), (PORTAL_OUT, 'out'))   # blue in, orange out
@@ -300,7 +324,7 @@ out = [
     f'<svg class="Skyline-base" role="img" aria-labelledby="skyline-title" {SVG_OPEN}>',
     '<title id="skyline-title">Johannesburg and Pretoria in dots: the Nelson Mandela Bridge, '
     'Ponte City, the Hillbrow Tower, the Carlton Centre, the Sentech Tower, the Lukasrand Tower, '
-    'jacaranda trees and the Union Buildings, with the Gautrain running between them</title>',
+    'the Voortrekker Monument, the Union Buildings and a jacaranda, with the Gautrain running between them</title>',
 ]
 
 for (x, y), cls in sorted(grid.items(), key=lambda kv: (kv[0][0], kv[0][1])):

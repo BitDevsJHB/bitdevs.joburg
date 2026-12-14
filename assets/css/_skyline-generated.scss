@@ -9,9 +9,9 @@ $sk-train-duration: 18s;
 // Park Station -> portal ... portal -> Union Buildings, and back, one dot per step.
 @keyframes sk-gautrain {
   0% { transform: translateX(0); animation-timing-function: steps(1, end); }
-  12.000% { transform: translateX(0); animation-timing-function: steps(167, end); }
-  38.000% { transform: translateX(75.2252%); animation-timing-function: steps(1, end); }
-  62.000% { transform: translateX(75.2252%); animation-timing-function: steps(167, end); }
+  12.000% { transform: translateX(0); animation-timing-function: steps(182, end); }
+  38.000% { transform: translateX(81.9820%); animation-timing-function: steps(1, end); }
+  62.000% { transform: translateX(81.9820%); animation-timing-function: steps(182, end); }
   88.000% { transform: translateX(0); }
   100% { transform: translateX(0); }
 }
