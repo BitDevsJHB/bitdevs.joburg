@@ -136,7 +136,7 @@
       if (r.found || !reduceMotion) addRow(r.n, r.h, r.found);
       if (r.found) {
         blocks++;
-        setStatus('Block #' + blocks + ' found: nonce ' + r.n + ' after ' +
+        setStatus('Block #' + blocks + ': nonce ' + r.n + ', ' +
           tries.toLocaleString() + ' hashes');
         tries = 0;
         if (!reduceMotion) timer = setTimeout(tick, FOUND_PAUSE_MS);
