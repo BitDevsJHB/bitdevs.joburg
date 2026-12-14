@@ -72,9 +72,9 @@ $sk-signal-rule: $signal-rule;
 // Each strike shares one keyframe set but runs on its own period, so they
 // drift out of sync and land "every so often" rather than on a beat.
 // Hidden by default, so reduced motion (animations off) shows no lightning.
+// Only the bolts flash; the sky behind them stays dark.
 .Skyline {
   .sk-bolt  { fill: lighten($signal, 12%); opacity: 0; animation: sk-strike 11s linear infinite; }
-  .sk-flash { fill: $haze; opacity: 0; animation: sk-flash 11s linear infinite; }
 
   .sk-strike0 { animation-duration: 11s; animation-delay: 3s; }
   .sk-strike1 { animation-duration: 17s; animation-delay: 8s; }
@@ -86,13 +86,5 @@ $sk-signal-rule: $signal-rule;
   96.4%    { opacity: 1; }
   97%      { opacity: 0.15; }
   97.5%    { opacity: 1; }
-  98.8%, 100% { opacity: 0; }
-}
-
-@keyframes sk-flash {
-  0%, 96%  { opacity: 0; }
-  96.4%    { opacity: 0.09; }
-  97%      { opacity: 0; }
-  97.5%    { opacity: 0.06; }
   98.8%, 100% { opacity: 0; }
 }

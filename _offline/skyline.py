@@ -143,10 +143,6 @@ out = [
     '<title id="skyline-title">Johannesburg skyline in dots: the Nelson Mandela Bridge, '
     'Ponte City, the Hillbrow Tower, the Carlton Centre, the Sentech Tower and a mine dump</title>',
 ]
-# sky flashes sit behind everything, one per bolt
-for i in range(len(bolts)):
-    out.append(f'<rect class="sk-flash sk-strike{i}" x="0" y="0" width="{W}" height="{H}"/>')
-
 for (x, y), cls in sorted(grid.items(), key=lambda kv: (kv[0][0], kv[0][1])):
     cx = x * STEP + STEP / 2
     cy = H - (y * STEP + STEP / 2)
