@@ -369,10 +369,3 @@ $sk-train-duration: 18s;
   88.000% { transform: translateX(0.0000%); opacity: 1; }
   100% { transform: translateX(0.0000%); opacity: 1; }
 }
-
-// The banner plane: one pass, then a clear sky until the next.
-@keyframes sk-flyby {
-  0% { transform: translateX(-49.0991%); animation-timing-function: steps(313, end); }
-  70% { transform: translateX(91.8919%); }
-  100% { transform: translateX(91.8919%); }
-}
