@@ -68,8 +68,7 @@ for x in range(2, 40, 6):          # deck piers
 
 # --- low rise filler between landmarks -------------------------------------
 for x0, w, h in ((42, 5, 8), (47, 4, 12), (88, 5, 14), (93, 4, 10),
-                 (112, 6, 17), (118, 4, 11), (122, 5, 21), (127, 4, 13),
-                 (145, 5, 9), (150, 3, 6)):
+                 (112, 6, 17), (118, 4, 11), (122, 5, 21), (127, 4, 13)):
     building(x0, w, h, windows=0.3)
 
 # --- Ponte City: the hollow cylinder with its lit crown --------------------
@@ -190,7 +189,6 @@ def jacaranda(x0, r, seed):
                 put(x, y, 'sk-jac-bloom' if rnd.random() < 0.3 else 'sk-jac')
 
 
-jacaranda(156, 2, 1)
 jacaranda(170, 3, 2)
 jacaranda(178, 2, 3)
 jacaranda(219, 2, 4)
@@ -210,7 +208,8 @@ for x in range(196, 203):           # the curved colonnade between the towers
 WEST, EAST = 22, 202            # train centre at each terminus
 CARS, CAR_LEN = 4, 6             # a four-car Gautrain set
 TRAIN_LEN = CARS * CAR_LEN + CARS - 1   # one-dot coupler gaps
-PORTAL_IN, PORTAL_OUT = 145, 152   # after the Sentech Tower; Pretoria
+# Two-column gaps: Sentech Tower | blue portal ... orange portal | Lukasrand.
+PORTAL_IN, PORTAL_OUT = 143, 156
 
 
 GAP = PORTAL_OUT - PORTAL_IN    # columns the tunnel skips
@@ -223,7 +222,8 @@ def in_tunnel(x):
 for x in range(COLS):
     put(x, -1, 'sk-ground')
 for x in range(WEST - TRAIN_LEN // 2, EAST + TRAIN_LEN // 2 + 1):
-    put(x, -1, 'sk-tunnel' if in_tunnel(x) else 'sk-rail')
+    if not in_tunnel(x):            # no track shows between the portals
+        put(x, -1, 'sk-rail')
 PORTALS = ((PORTAL_IN, 'in'), (PORTAL_OUT, 'out'))   # blue in, orange out
 
 

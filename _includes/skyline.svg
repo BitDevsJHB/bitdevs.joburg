@@ -354,10 +354,10 @@
 <circle class="sk-body" cx="321" cy="327" r="1.7"/>
 <circle class="sk-body" cx="321" cy="321" r="1.7"/>
 <circle class="sk-body" cx="321" cy="315" r="1.7"/>
-<circle class="sk-body" cx="321" cy="309" r="1.7"/>
-<circle class="sk-lit" cx="321" cy="303" r="1.7"/>
-<circle class="sk-lit" cx="321" cy="297" r="1.7"/>
-<circle class="sk-body" cx="321" cy="291" r="1.7"/>
+<circle class="sk-lit" cx="321" cy="309" r="1.7"/>
+<circle class="sk-body" cx="321" cy="303" r="1.7"/>
+<circle class="sk-body" cx="321" cy="297" r="1.7"/>
+<circle class="sk-lit" cx="321" cy="291" r="1.7"/>
 <circle class="sk-lit" cx="321" cy="285" r="1.7"/>
 <circle class="sk-body" cx="321" cy="279" r="1.7"/>
 <circle class="sk-body" cx="321" cy="273" r="1.7"/>
@@ -366,18 +366,18 @@
 <circle class="sk-lit" cx="321" cy="255" r="1.7"/>
 <circle class="sk-lit" cx="321" cy="249" r="1.7"/>
 <circle class="sk-lit" cx="321" cy="243" r="1.7"/>
-<circle class="sk-lit" cx="321" cy="237" r="1.7"/>
+<circle class="sk-body" cx="321" cy="237" r="1.7"/>
 <circle class="sk-body" cx="321" cy="231" r="1.7"/>
 <circle class="sk-lit" cx="321" cy="225" r="1.7"/>
-<circle class="sk-body" cx="321" cy="219" r="1.7"/>
+<circle class="sk-lit" cx="321" cy="219" r="1.7"/>
 <circle class="sk-body" cx="321" cy="213" r="1.7"/>
-<circle class="sk-lit" cx="321" cy="207" r="1.7"/>
+<circle class="sk-body" cx="321" cy="207" r="1.7"/>
 <circle class="sk-body" cx="321" cy="201" r="1.7"/>
 <circle class="sk-body" cx="321" cy="195" r="1.7"/>
-<circle class="sk-body" cx="321" cy="189" r="1.7"/>
+<circle class="sk-lit" cx="321" cy="189" r="1.7"/>
 <circle class="sk-lit" cx="321" cy="183" r="1.7"/>
 <circle class="sk-body" cx="321" cy="177" r="1.7"/>
-<circle class="sk-body" cx="321" cy="171" r="1.7"/>
+<circle class="sk-lit" cx="321" cy="171" r="1.7"/>
 <circle class="sk-body" cx="321" cy="165" r="1.7"/>
 <circle class="sk-body" cx="321" cy="159" r="1.7"/>
 <circle class="sk-body" cx="321" cy="153" r="1.7"/>
@@ -386,32 +386,32 @@
 <circle class="sk-crown sk-ch1" cx="321" cy="135" r="1.7"/>
 <circle class="sk-rail" cx="327" cy="339" r="1.7"/>
 <circle class="sk-body" cx="327" cy="333" r="1.7"/>
-<circle class="sk-win sk-tw0" cx="327" cy="327" r="1.7"/>
+<circle class="sk-body" cx="327" cy="327" r="1.7"/>
 <circle class="sk-body" cx="327" cy="321" r="1.7"/>
-<circle class="sk-win sk-tw1" cx="327" cy="315" r="1.7"/>
-<circle class="sk-body" cx="327" cy="309" r="1.7"/>
-<circle class="sk-body" cx="327" cy="303" r="1.7"/>
+<circle class="sk-lit" cx="327" cy="315" r="1.7"/>
+<circle class="sk-lit" cx="327" cy="309" r="1.7"/>
+<circle class="sk-lit" cx="327" cy="303" r="1.7"/>
 <circle class="sk-lit" cx="327" cy="297" r="1.7"/>
-<circle class="sk-lit" cx="327" cy="291" r="1.7"/>
-<circle class="sk-body" cx="327" cy="285" r="1.7"/>
-<circle class="sk-lit" cx="327" cy="279" r="1.7"/>
+<circle class="sk-body" cx="327" cy="291" r="1.7"/>
+<circle class="sk-lit" cx="327" cy="285" r="1.7"/>
+<circle class="sk-body" cx="327" cy="279" r="1.7"/>
 <circle class="sk-body" cx="327" cy="273" r="1.7"/>
 <circle class="sk-lit" cx="327" cy="267" r="1.7"/>
-<circle class="sk-lit" cx="327" cy="261" r="1.7"/>
+<circle class="sk-body" cx="327" cy="261" r="1.7"/>
 <circle class="sk-body" cx="327" cy="255" r="1.7"/>
-<circle class="sk-lit" cx="327" cy="249" r="1.7"/>
-<circle class="sk-body" cx="327" cy="243" r="1.7"/>
-<circle class="sk-lit" cx="327" cy="237" r="1.7"/>
+<circle class="sk-body" cx="327" cy="249" r="1.7"/>
+<circle class="sk-lit" cx="327" cy="243" r="1.7"/>
+<circle class="sk-body" cx="327" cy="237" r="1.7"/>
 <circle class="sk-body" cx="327" cy="231" r="1.7"/>
 <circle class="sk-body" cx="327" cy="225" r="1.7"/>
 <circle class="sk-body" cx="327" cy="219" r="1.7"/>
-<circle class="sk-body" cx="327" cy="213" r="1.7"/>
+<circle class="sk-win sk-tw0" cx="327" cy="213" r="1.7"/>
 <circle class="sk-body" cx="327" cy="207" r="1.7"/>
-<circle class="sk-lit" cx="327" cy="201" r="1.7"/>
-<circle class="sk-lit" cx="327" cy="195" r="1.7"/>
+<circle class="sk-win sk-tw1" cx="327" cy="201" r="1.7"/>
+<circle class="sk-body" cx="327" cy="195" r="1.7"/>
 <circle class="sk-body" cx="327" cy="189" r="1.7"/>
-<circle class="sk-body" cx="327" cy="183" r="1.7"/>
-<circle class="sk-body" cx="327" cy="177" r="1.7"/>
+<circle class="sk-lit" cx="327" cy="183" r="1.7"/>
+<circle class="sk-lit" cx="327" cy="177" r="1.7"/>
 <circle class="sk-body" cx="327" cy="171" r="1.7"/>
 <circle class="sk-lit" cx="327" cy="165" r="1.7"/>
 <circle class="sk-body" cx="327" cy="159" r="1.7"/>
@@ -421,35 +421,35 @@
 <circle class="sk-crown sk-ch2" cx="327" cy="135" r="1.7"/>
 <circle class="sk-rail" cx="333" cy="339" r="1.7"/>
 <circle class="sk-body" cx="333" cy="333" r="1.7"/>
-<circle class="sk-body" cx="333" cy="327" r="1.7"/>
-<circle class="sk-body" cx="333" cy="321" r="1.7"/>
-<circle class="sk-lit" cx="333" cy="315" r="1.7"/>
-<circle class="sk-body" cx="333" cy="309" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="327" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="321" r="1.7"/>
+<circle class="sk-body" cx="333" cy="315" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="309" r="1.7"/>
 <circle class="sk-body" cx="333" cy="303" r="1.7"/>
-<circle class="sk-body" cx="333" cy="297" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="297" r="1.7"/>
 <circle class="sk-body" cx="333" cy="291" r="1.7"/>
-<circle class="sk-lit" cx="333" cy="285" r="1.7"/>
-<circle class="sk-lit" cx="333" cy="279" r="1.7"/>
-<circle class="sk-lit" cx="333" cy="273" r="1.7"/>
+<circle class="sk-body" cx="333" cy="285" r="1.7"/>
+<circle class="sk-body" cx="333" cy="279" r="1.7"/>
+<circle class="sk-body" cx="333" cy="273" r="1.7"/>
 <circle class="sk-body" cx="333" cy="267" r="1.7"/>
-<circle class="sk-body" cx="333" cy="261" r="1.7"/>
-<circle class="sk-body" cx="333" cy="255" r="1.7"/>
-<circle class="sk-lit" cx="333" cy="249" r="1.7"/>
-<circle class="sk-lit" cx="333" cy="243" r="1.7"/>
-<circle class="sk-lit" cx="333" cy="237" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="261" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="255" r="1.7"/>
+<circle class="sk-body" cx="333" cy="249" r="1.7"/>
+<circle class="sk-body" cx="333" cy="243" r="1.7"/>
+<circle class="sk-body" cx="333" cy="237" r="1.7"/>
 <circle class="sk-body" cx="333" cy="231" r="1.7"/>
-<circle class="sk-body" cx="333" cy="225" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="225" r="1.7"/>
 <circle class="sk-body" cx="333" cy="219" r="1.7"/>
 <circle class="sk-body" cx="333" cy="213" r="1.7"/>
-<circle class="sk-win sk-tw6" cx="333" cy="207" r="1.7"/>
-<circle class="sk-body" cx="333" cy="201" r="1.7"/>
-<circle class="sk-lit" cx="333" cy="195" r="1.7"/>
+<circle class="sk-body" cx="333" cy="207" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="201" r="1.7"/>
+<circle class="sk-body" cx="333" cy="195" r="1.7"/>
 <circle class="sk-body" cx="333" cy="189" r="1.7"/>
 <circle class="sk-body" cx="333" cy="183" r="1.7"/>
 <circle class="sk-body" cx="333" cy="177" r="1.7"/>
-<circle class="sk-body" cx="333" cy="171" r="1.7"/>
-<circle class="sk-body" cx="333" cy="165" r="1.7"/>
-<circle class="sk-body" cx="333" cy="159" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="171" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="165" r="1.7"/>
+<circle class="sk-lit" cx="333" cy="159" r="1.7"/>
 <circle class="sk-body" cx="333" cy="153" r="1.7"/>
 <circle class="sk-crown sk-ch3" cx="333" cy="147" r="1.7"/>
 <circle class="sk-crown sk-ch3" cx="333" cy="141" r="1.7"/>
@@ -458,19 +458,19 @@
 <circle class="sk-body" cx="339" cy="333" r="1.7"/>
 <circle class="sk-body" cx="339" cy="327" r="1.7"/>
 <circle class="sk-body" cx="339" cy="321" r="1.7"/>
-<circle class="sk-lit" cx="339" cy="315" r="1.7"/>
+<circle class="sk-body" cx="339" cy="315" r="1.7"/>
 <circle class="sk-lit" cx="339" cy="309" r="1.7"/>
 <circle class="sk-lit" cx="339" cy="303" r="1.7"/>
-<circle class="sk-body" cx="339" cy="297" r="1.7"/>
-<circle class="sk-lit" cx="339" cy="291" r="1.7"/>
+<circle class="sk-lit" cx="339" cy="297" r="1.7"/>
+<circle class="sk-body" cx="339" cy="291" r="1.7"/>
 <circle class="sk-body" cx="339" cy="285" r="1.7"/>
 <circle class="sk-body" cx="339" cy="279" r="1.7"/>
 <circle class="sk-body" cx="339" cy="273" r="1.7"/>
-<circle class="sk-body" cx="339" cy="267" r="1.7"/>
-<circle class="sk-win sk-tw7" cx="339" cy="261" r="1.7"/>
+<circle class="sk-win sk-tw6" cx="339" cy="267" r="1.7"/>
+<circle class="sk-body" cx="339" cy="261" r="1.7"/>
 <circle class="sk-lit" cx="339" cy="255" r="1.7"/>
 <circle class="sk-body" cx="339" cy="249" r="1.7"/>
-<circle class="sk-lit" cx="339" cy="243" r="1.7"/>
+<circle class="sk-body" cx="339" cy="243" r="1.7"/>
 <circle class="sk-body" cx="339" cy="237" r="1.7"/>
 <circle class="sk-body" cx="339" cy="231" r="1.7"/>
 <circle class="sk-body" cx="339" cy="225" r="1.7"/>
@@ -478,47 +478,47 @@
 <circle class="sk-body" cx="339" cy="213" r="1.7"/>
 <circle class="sk-body" cx="339" cy="207" r="1.7"/>
 <circle class="sk-lit" cx="339" cy="201" r="1.7"/>
-<circle class="sk-body" cx="339" cy="195" r="1.7"/>
-<circle class="sk-body" cx="339" cy="189" r="1.7"/>
+<circle class="sk-lit" cx="339" cy="195" r="1.7"/>
+<circle class="sk-lit" cx="339" cy="189" r="1.7"/>
 <circle class="sk-body" cx="339" cy="183" r="1.7"/>
-<circle class="sk-body" cx="339" cy="177" r="1.7"/>
-<circle class="sk-lit" cx="339" cy="171" r="1.7"/>
+<circle class="sk-lit" cx="339" cy="177" r="1.7"/>
+<circle class="sk-body" cx="339" cy="171" r="1.7"/>
 <circle class="sk-body" cx="339" cy="165" r="1.7"/>
-<circle class="sk-lit" cx="339" cy="159" r="1.7"/>
+<circle class="sk-body" cx="339" cy="159" r="1.7"/>
 <circle class="sk-body" cx="339" cy="153" r="1.7"/>
 <circle class="sk-crown sk-ch4" cx="339" cy="147" r="1.7"/>
 <circle class="sk-crown sk-ch4" cx="339" cy="141" r="1.7"/>
 <circle class="sk-crown sk-ch4" cx="339" cy="135" r="1.7"/>
 <circle class="sk-rail" cx="345" cy="339" r="1.7"/>
 <circle class="sk-body" cx="345" cy="333" r="1.7"/>
-<circle class="sk-lit" cx="345" cy="327" r="1.7"/>
-<circle class="sk-body" cx="345" cy="321" r="1.7"/>
+<circle class="sk-body" cx="345" cy="327" r="1.7"/>
+<circle class="sk-win sk-tw7" cx="345" cy="321" r="1.7"/>
 <circle class="sk-lit" cx="345" cy="315" r="1.7"/>
-<circle class="sk-lit" cx="345" cy="309" r="1.7"/>
-<circle class="sk-body" cx="345" cy="303" r="1.7"/>
-<circle class="sk-lit" cx="345" cy="297" r="1.7"/>
+<circle class="sk-body" cx="345" cy="309" r="1.7"/>
+<circle class="sk-lit" cx="345" cy="303" r="1.7"/>
+<circle class="sk-body" cx="345" cy="297" r="1.7"/>
 <circle class="sk-body" cx="345" cy="291" r="1.7"/>
-<circle class="sk-lit" cx="345" cy="285" r="1.7"/>
-<circle class="sk-win sk-tw7" cx="345" cy="279" r="1.7"/>
+<circle class="sk-body" cx="345" cy="285" r="1.7"/>
+<circle class="sk-body" cx="345" cy="279" r="1.7"/>
 <circle class="sk-body" cx="345" cy="273" r="1.7"/>
 <circle class="sk-body" cx="345" cy="267" r="1.7"/>
-<circle class="sk-body" cx="345" cy="261" r="1.7"/>
+<circle class="sk-lit" cx="345" cy="261" r="1.7"/>
 <circle class="sk-body" cx="345" cy="255" r="1.7"/>
 <circle class="sk-body" cx="345" cy="249" r="1.7"/>
-<circle class="sk-lit" cx="345" cy="243" r="1.7"/>
-<circle class="sk-lit" cx="345" cy="237" r="1.7"/>
+<circle class="sk-body" cx="345" cy="243" r="1.7"/>
+<circle class="sk-body" cx="345" cy="237" r="1.7"/>
 <circle class="sk-lit" cx="345" cy="231" r="1.7"/>
-<circle class="sk-lit" cx="345" cy="225" r="1.7"/>
-<circle class="sk-body" cx="345" cy="219" r="1.7"/>
+<circle class="sk-body" cx="345" cy="225" r="1.7"/>
+<circle class="sk-lit" cx="345" cy="219" r="1.7"/>
 <circle class="sk-lit" cx="345" cy="213" r="1.7"/>
 <circle class="sk-body" cx="345" cy="207" r="1.7"/>
 <circle class="sk-lit" cx="345" cy="201" r="1.7"/>
 <circle class="sk-lit" cx="345" cy="195" r="1.7"/>
 <circle class="sk-body" cx="345" cy="189" r="1.7"/>
-<circle class="sk-body" cx="345" cy="183" r="1.7"/>
-<circle class="sk-lit" cx="345" cy="177" r="1.7"/>
-<circle class="sk-body" cx="345" cy="171" r="1.7"/>
-<circle class="sk-body" cx="345" cy="165" r="1.7"/>
+<circle class="sk-lit" cx="345" cy="183" r="1.7"/>
+<circle class="sk-body" cx="345" cy="177" r="1.7"/>
+<circle class="sk-lit" cx="345" cy="171" r="1.7"/>
+<circle class="sk-win sk-tw7" cx="345" cy="165" r="1.7"/>
 <circle class="sk-body" cx="345" cy="159" r="1.7"/>
 <circle class="sk-body" cx="345" cy="153" r="1.7"/>
 <circle class="sk-crown sk-ch5" cx="345" cy="147" r="1.7"/>
@@ -526,35 +526,35 @@
 <circle class="sk-crown sk-ch5" cx="345" cy="135" r="1.7"/>
 <circle class="sk-rail" cx="351" cy="339" r="1.7"/>
 <circle class="sk-body" cx="351" cy="333" r="1.7"/>
-<circle class="sk-lit" cx="351" cy="327" r="1.7"/>
-<circle class="sk-lit" cx="351" cy="321" r="1.7"/>
+<circle class="sk-body" cx="351" cy="327" r="1.7"/>
+<circle class="sk-body" cx="351" cy="321" r="1.7"/>
 <circle class="sk-body" cx="351" cy="315" r="1.7"/>
 <circle class="sk-body" cx="351" cy="309" r="1.7"/>
 <circle class="sk-lit" cx="351" cy="303" r="1.7"/>
 <circle class="sk-lit" cx="351" cy="297" r="1.7"/>
 <circle class="sk-lit" cx="351" cy="291" r="1.7"/>
-<circle class="sk-body" cx="351" cy="285" r="1.7"/>
-<circle class="sk-lit" cx="351" cy="279" r="1.7"/>
+<circle class="sk-lit" cx="351" cy="285" r="1.7"/>
+<circle class="sk-body" cx="351" cy="279" r="1.7"/>
 <circle class="sk-lit" cx="351" cy="273" r="1.7"/>
-<circle class="sk-lit" cx="351" cy="267" r="1.7"/>
-<circle class="sk-body" cx="351" cy="261" r="1.7"/>
+<circle class="sk-body" cx="351" cy="267" r="1.7"/>
+<circle class="sk-lit" cx="351" cy="261" r="1.7"/>
 <circle class="sk-lit" cx="351" cy="255" r="1.7"/>
 <circle class="sk-body" cx="351" cy="249" r="1.7"/>
 <circle class="sk-body" cx="351" cy="243" r="1.7"/>
 <circle class="sk-lit" cx="351" cy="237" r="1.7"/>
-<circle class="sk-lit" cx="351" cy="231" r="1.7"/>
-<circle class="sk-lit" cx="351" cy="225" r="1.7"/>
+<circle class="sk-body" cx="351" cy="231" r="1.7"/>
+<circle class="sk-body" cx="351" cy="225" r="1.7"/>
 <circle class="sk-body" cx="351" cy="219" r="1.7"/>
-<circle class="sk-body" cx="351" cy="213" r="1.7"/>
-<circle class="sk-body" cx="351" cy="207" r="1.7"/>
+<circle class="sk-lit" cx="351" cy="213" r="1.7"/>
+<circle class="sk-lit" cx="351" cy="207" r="1.7"/>
 <circle class="sk-body" cx="351" cy="201" r="1.7"/>
 <circle class="sk-body" cx="351" cy="195" r="1.7"/>
-<circle class="sk-body" cx="351" cy="189" r="1.7"/>
+<circle class="sk-lit" cx="351" cy="189" r="1.7"/>
 <circle class="sk-lit" cx="351" cy="183" r="1.7"/>
-<circle class="sk-body" cx="351" cy="177" r="1.7"/>
+<circle class="sk-lit" cx="351" cy="177" r="1.7"/>
 <circle class="sk-body" cx="351" cy="171" r="1.7"/>
-<circle class="sk-body" cx="351" cy="165" r="1.7"/>
-<circle class="sk-body" cx="351" cy="159" r="1.7"/>
+<circle class="sk-lit" cx="351" cy="165" r="1.7"/>
+<circle class="sk-lit" cx="351" cy="159" r="1.7"/>
 <circle class="sk-body" cx="351" cy="153" r="1.7"/>
 <circle class="sk-crown sk-ch0" cx="351" cy="147" r="1.7"/>
 <circle class="sk-crown sk-ch0" cx="351" cy="141" r="1.7"/>
@@ -562,31 +562,31 @@
 <circle class="sk-rail" cx="357" cy="339" r="1.7"/>
 <circle class="sk-body" cx="357" cy="333" r="1.7"/>
 <circle class="sk-lit" cx="357" cy="327" r="1.7"/>
-<circle class="sk-lit" cx="357" cy="321" r="1.7"/>
-<circle class="sk-body" cx="357" cy="315" r="1.7"/>
+<circle class="sk-body" cx="357" cy="321" r="1.7"/>
+<circle class="sk-lit" cx="357" cy="315" r="1.7"/>
 <circle class="sk-body" cx="357" cy="309" r="1.7"/>
-<circle class="sk-lit" cx="357" cy="303" r="1.7"/>
+<circle class="sk-body" cx="357" cy="303" r="1.7"/>
 <circle class="sk-lit" cx="357" cy="297" r="1.7"/>
 <circle class="sk-lit" cx="357" cy="291" r="1.7"/>
-<circle class="sk-body" cx="357" cy="285" r="1.7"/>
+<circle class="sk-lit" cx="357" cy="285" r="1.7"/>
 <circle class="sk-body" cx="357" cy="279" r="1.7"/>
 <circle class="sk-body" cx="357" cy="273" r="1.7"/>
 <circle class="sk-body" cx="357" cy="267" r="1.7"/>
 <circle class="sk-body" cx="357" cy="261" r="1.7"/>
-<circle class="sk-lit" cx="357" cy="255" r="1.7"/>
+<circle class="sk-body" cx="357" cy="255" r="1.7"/>
 <circle class="sk-body" cx="357" cy="249" r="1.7"/>
-<circle class="sk-body" cx="357" cy="243" r="1.7"/>
-<circle class="sk-lit" cx="357" cy="237" r="1.7"/>
-<circle class="sk-lit" cx="357" cy="231" r="1.7"/>
+<circle class="sk-lit" cx="357" cy="243" r="1.7"/>
+<circle class="sk-body" cx="357" cy="237" r="1.7"/>
+<circle class="sk-body" cx="357" cy="231" r="1.7"/>
 <circle class="sk-body" cx="357" cy="225" r="1.7"/>
-<circle class="sk-lit" cx="357" cy="219" r="1.7"/>
+<circle class="sk-body" cx="357" cy="219" r="1.7"/>
 <circle class="sk-lit" cx="357" cy="213" r="1.7"/>
-<circle class="sk-body" cx="357" cy="207" r="1.7"/>
-<circle class="sk-lit" cx="357" cy="201" r="1.7"/>
-<circle class="sk-lit" cx="357" cy="195" r="1.7"/>
+<circle class="sk-lit" cx="357" cy="207" r="1.7"/>
+<circle class="sk-body" cx="357" cy="201" r="1.7"/>
+<circle class="sk-body" cx="357" cy="195" r="1.7"/>
 <circle class="sk-lit" cx="357" cy="189" r="1.7"/>
-<circle class="sk-body" cx="357" cy="183" r="1.7"/>
-<circle class="sk-body" cx="357" cy="177" r="1.7"/>
+<circle class="sk-lit" cx="357" cy="183" r="1.7"/>
+<circle class="sk-lit" cx="357" cy="177" r="1.7"/>
 <circle class="sk-body" cx="357" cy="171" r="1.7"/>
 <circle class="sk-body" cx="357" cy="165" r="1.7"/>
 <circle class="sk-body" cx="357" cy="159" r="1.7"/>
@@ -597,33 +597,33 @@
 <circle class="sk-rail" cx="363" cy="339" r="1.7"/>
 <circle class="sk-body" cx="363" cy="333" r="1.7"/>
 <circle class="sk-body" cx="363" cy="327" r="1.7"/>
-<circle class="sk-lit" cx="363" cy="321" r="1.7"/>
-<circle class="sk-body" cx="363" cy="315" r="1.7"/>
-<circle class="sk-win sk-tw7" cx="363" cy="309" r="1.7"/>
-<circle class="sk-win sk-tw7" cx="363" cy="303" r="1.7"/>
+<circle class="sk-body" cx="363" cy="321" r="1.7"/>
+<circle class="sk-lit" cx="363" cy="315" r="1.7"/>
+<circle class="sk-body" cx="363" cy="309" r="1.7"/>
+<circle class="sk-body" cx="363" cy="303" r="1.7"/>
 <circle class="sk-lit" cx="363" cy="297" r="1.7"/>
-<circle class="sk-body" cx="363" cy="291" r="1.7"/>
+<circle class="sk-lit" cx="363" cy="291" r="1.7"/>
 <circle class="sk-body" cx="363" cy="285" r="1.7"/>
 <circle class="sk-lit" cx="363" cy="279" r="1.7"/>
-<circle class="sk-body" cx="363" cy="273" r="1.7"/>
-<circle class="sk-win sk-tw4" cx="363" cy="267" r="1.7"/>
+<circle class="sk-lit" cx="363" cy="273" r="1.7"/>
+<circle class="sk-body" cx="363" cy="267" r="1.7"/>
 <circle class="sk-lit" cx="363" cy="261" r="1.7"/>
 <circle class="sk-lit" cx="363" cy="255" r="1.7"/>
 <circle class="sk-lit" cx="363" cy="249" r="1.7"/>
 <circle class="sk-body" cx="363" cy="243" r="1.7"/>
 <circle class="sk-body" cx="363" cy="237" r="1.7"/>
 <circle class="sk-body" cx="363" cy="231" r="1.7"/>
-<circle class="sk-lit" cx="363" cy="225" r="1.7"/>
-<circle class="sk-lit" cx="363" cy="219" r="1.7"/>
-<circle class="sk-lit" cx="363" cy="213" r="1.7"/>
+<circle class="sk-body" cx="363" cy="225" r="1.7"/>
+<circle class="sk-body" cx="363" cy="219" r="1.7"/>
+<circle class="sk-body" cx="363" cy="213" r="1.7"/>
 <circle class="sk-lit" cx="363" cy="207" r="1.7"/>
-<circle class="sk-lit" cx="363" cy="201" r="1.7"/>
-<circle class="sk-body" cx="363" cy="195" r="1.7"/>
-<circle class="sk-body" cx="363" cy="189" r="1.7"/>
-<circle class="sk-body" cx="363" cy="183" r="1.7"/>
+<circle class="sk-body" cx="363" cy="201" r="1.7"/>
+<circle class="sk-win sk-tw7" cx="363" cy="195" r="1.7"/>
+<circle class="sk-win sk-tw7" cx="363" cy="189" r="1.7"/>
+<circle class="sk-lit" cx="363" cy="183" r="1.7"/>
 <circle class="sk-body" cx="363" cy="177" r="1.7"/>
 <circle class="sk-body" cx="363" cy="171" r="1.7"/>
-<circle class="sk-win sk-tw3" cx="363" cy="165" r="1.7"/>
+<circle class="sk-lit" cx="363" cy="165" r="1.7"/>
 <circle class="sk-body" cx="363" cy="159" r="1.7"/>
 <circle class="sk-body" cx="363" cy="153" r="1.7"/>
 <circle class="sk-crown sk-ch2" cx="363" cy="147" r="1.7"/>
@@ -631,35 +631,35 @@
 <circle class="sk-crown sk-ch2" cx="363" cy="135" r="1.7"/>
 <circle class="sk-rail" cx="369" cy="339" r="1.7"/>
 <circle class="sk-body" cx="369" cy="333" r="1.7"/>
-<circle class="sk-body" cx="369" cy="327" r="1.7"/>
-<circle class="sk-win sk-tw6" cx="369" cy="321" r="1.7"/>
+<circle class="sk-win sk-tw4" cx="369" cy="327" r="1.7"/>
+<circle class="sk-lit" cx="369" cy="321" r="1.7"/>
 <circle class="sk-lit" cx="369" cy="315" r="1.7"/>
-<circle class="sk-body" cx="369" cy="309" r="1.7"/>
+<circle class="sk-lit" cx="369" cy="309" r="1.7"/>
 <circle class="sk-body" cx="369" cy="303" r="1.7"/>
 <circle class="sk-body" cx="369" cy="297" r="1.7"/>
-<circle class="sk-lit" cx="369" cy="291" r="1.7"/>
-<circle class="sk-body" cx="369" cy="285" r="1.7"/>
+<circle class="sk-body" cx="369" cy="291" r="1.7"/>
+<circle class="sk-lit" cx="369" cy="285" r="1.7"/>
 <circle class="sk-lit" cx="369" cy="279" r="1.7"/>
-<circle class="sk-body" cx="369" cy="273" r="1.7"/>
-<circle class="sk-body" cx="369" cy="267" r="1.7"/>
-<circle class="sk-body" cx="369" cy="261" r="1.7"/>
-<circle class="sk-lit" cx="369" cy="255" r="1.7"/>
-<circle class="sk-lit" cx="369" cy="249" r="1.7"/>
+<circle class="sk-lit" cx="369" cy="273" r="1.7"/>
+<circle class="sk-lit" cx="369" cy="267" r="1.7"/>
+<circle class="sk-lit" cx="369" cy="261" r="1.7"/>
+<circle class="sk-body" cx="369" cy="255" r="1.7"/>
+<circle class="sk-body" cx="369" cy="249" r="1.7"/>
 <circle class="sk-body" cx="369" cy="243" r="1.7"/>
 <circle class="sk-body" cx="369" cy="237" r="1.7"/>
 <circle class="sk-body" cx="369" cy="231" r="1.7"/>
-<circle class="sk-body" cx="369" cy="225" r="1.7"/>
+<circle class="sk-win sk-tw3" cx="369" cy="225" r="1.7"/>
 <circle class="sk-body" cx="369" cy="219" r="1.7"/>
 <circle class="sk-body" cx="369" cy="213" r="1.7"/>
-<circle class="sk-body" cx="369" cy="207" r="1.7"/>
-<circle class="sk-body" cx="369" cy="201" r="1.7"/>
+<circle class="sk-win sk-tw6" cx="369" cy="207" r="1.7"/>
+<circle class="sk-lit" cx="369" cy="201" r="1.7"/>
 <circle class="sk-body" cx="369" cy="195" r="1.7"/>
 <circle class="sk-body" cx="369" cy="189" r="1.7"/>
 <circle class="sk-body" cx="369" cy="183" r="1.7"/>
 <circle class="sk-lit" cx="369" cy="177" r="1.7"/>
-<circle class="sk-lit" cx="369" cy="171" r="1.7"/>
+<circle class="sk-body" cx="369" cy="171" r="1.7"/>
 <circle class="sk-lit" cx="369" cy="165" r="1.7"/>
-<circle class="sk-lit" cx="369" cy="159" r="1.7"/>
+<circle class="sk-body" cx="369" cy="159" r="1.7"/>
 <circle class="sk-body" cx="369" cy="153" r="1.7"/>
 <circle class="sk-crown sk-ch3" cx="369" cy="147" r="1.7"/>
 <circle class="sk-crown sk-ch3" cx="369" cy="141" r="1.7"/>
@@ -703,11 +703,11 @@
 <circle class="sk-body" cx="381" cy="333" r="1.7"/>
 <circle class="sk-body" cx="381" cy="327" r="1.7"/>
 <circle class="sk-body" cx="381" cy="321" r="1.7"/>
-<circle class="sk-lit" cx="381" cy="315" r="1.7"/>
-<circle class="sk-win sk-tw0" cx="381" cy="309" r="1.7"/>
+<circle class="sk-body" cx="381" cy="315" r="1.7"/>
+<circle class="sk-body" cx="381" cy="309" r="1.7"/>
 <circle class="sk-body" cx="381" cy="303" r="1.7"/>
 <circle class="sk-body" cx="381" cy="297" r="1.7"/>
-<circle class="sk-lit" cx="381" cy="291" r="1.7"/>
+<circle class="sk-body" cx="381" cy="291" r="1.7"/>
 <circle class="sk-body" cx="381" cy="285" r="1.7"/>
 <circle class="sk-body" cx="381" cy="279" r="1.7"/>
 <circle class="sk-body" cx="381" cy="273" r="1.7"/>
@@ -717,51 +717,51 @@
 <circle class="sk-body" cx="381" cy="249" r="1.7"/>
 <circle class="sk-rail" cx="387" cy="339" r="1.7"/>
 <circle class="sk-body" cx="387" cy="333" r="1.7"/>
-<circle class="sk-lit" cx="387" cy="327" r="1.7"/>
+<circle class="sk-body" cx="387" cy="327" r="1.7"/>
 <circle class="sk-body" cx="387" cy="321" r="1.7"/>
-<circle class="sk-lit" cx="387" cy="315" r="1.7"/>
-<circle class="sk-lit" cx="387" cy="309" r="1.7"/>
+<circle class="sk-body" cx="387" cy="315" r="1.7"/>
+<circle class="sk-body" cx="387" cy="309" r="1.7"/>
 <circle class="sk-body" cx="387" cy="303" r="1.7"/>
 <circle class="sk-body" cx="387" cy="297" r="1.7"/>
-<circle class="sk-win sk-tw2" cx="387" cy="291" r="1.7"/>
-<circle class="sk-win sk-tw1" cx="387" cy="285" r="1.7"/>
-<circle class="sk-win sk-tw6" cx="387" cy="279" r="1.7"/>
-<circle class="sk-lit" cx="387" cy="273" r="1.7"/>
+<circle class="sk-lit" cx="387" cy="291" r="1.7"/>
+<circle class="sk-lit" cx="387" cy="285" r="1.7"/>
+<circle class="sk-lit" cx="387" cy="279" r="1.7"/>
+<circle class="sk-body" cx="387" cy="273" r="1.7"/>
 <circle class="sk-body" cx="387" cy="267" r="1.7"/>
-<circle class="sk-body" cx="387" cy="261" r="1.7"/>
-<circle class="sk-body" cx="387" cy="255" r="1.7"/>
+<circle class="sk-lit" cx="387" cy="261" r="1.7"/>
+<circle class="sk-win sk-tw0" cx="387" cy="255" r="1.7"/>
 <circle class="sk-body" cx="387" cy="249" r="1.7"/>
 <circle class="sk-rail" cx="393" cy="339" r="1.7"/>
 <circle class="sk-body" cx="393" cy="333" r="1.7"/>
 <circle class="sk-body" cx="393" cy="327" r="1.7"/>
 <circle class="sk-body" cx="393" cy="321" r="1.7"/>
-<circle class="sk-body" cx="393" cy="315" r="1.7"/>
-<circle class="sk-lit" cx="393" cy="309" r="1.7"/>
-<circle class="sk-lit" cx="393" cy="303" r="1.7"/>
-<circle class="sk-lit" cx="393" cy="297" r="1.7"/>
+<circle class="sk-lit" cx="393" cy="315" r="1.7"/>
+<circle class="sk-body" cx="393" cy="309" r="1.7"/>
+<circle class="sk-body" cx="393" cy="303" r="1.7"/>
+<circle class="sk-body" cx="393" cy="297" r="1.7"/>
 <circle class="sk-body" cx="393" cy="291" r="1.7"/>
 <circle class="sk-body" cx="393" cy="285" r="1.7"/>
 <circle class="sk-body" cx="393" cy="279" r="1.7"/>
-<circle class="sk-body" cx="393" cy="273" r="1.7"/>
-<circle class="sk-win sk-tw6" cx="393" cy="267" r="1.7"/>
+<circle class="sk-lit" cx="393" cy="273" r="1.7"/>
+<circle class="sk-body" cx="393" cy="267" r="1.7"/>
 <circle class="sk-lit" cx="393" cy="261" r="1.7"/>
 <circle class="sk-lit" cx="393" cy="255" r="1.7"/>
 <circle class="sk-body" cx="393" cy="249" r="1.7"/>
 <circle class="sk-rail" cx="399" cy="339" r="1.7"/>
 <circle class="sk-body" cx="399" cy="333" r="1.7"/>
-<circle class="sk-lit" cx="399" cy="327" r="1.7"/>
+<circle class="sk-body" cx="399" cy="327" r="1.7"/>
 <circle class="sk-body" cx="399" cy="321" r="1.7"/>
-<circle class="sk-body" cx="399" cy="315" r="1.7"/>
-<circle class="sk-body" cx="399" cy="309" r="1.7"/>
-<circle class="sk-lit" cx="399" cy="303" r="1.7"/>
-<circle class="sk-body" cx="399" cy="297" r="1.7"/>
-<circle class="sk-win sk-tw2" cx="399" cy="291" r="1.7"/>
+<circle class="sk-win sk-tw2" cx="399" cy="315" r="1.7"/>
+<circle class="sk-win sk-tw1" cx="399" cy="309" r="1.7"/>
+<circle class="sk-win sk-tw6" cx="399" cy="303" r="1.7"/>
+<circle class="sk-lit" cx="399" cy="297" r="1.7"/>
+<circle class="sk-body" cx="399" cy="291" r="1.7"/>
 <circle class="sk-body" cx="399" cy="285" r="1.7"/>
-<circle class="sk-lit" cx="399" cy="279" r="1.7"/>
-<circle class="sk-lit" cx="399" cy="273" r="1.7"/>
-<circle class="sk-lit" cx="399" cy="267" r="1.7"/>
+<circle class="sk-body" cx="399" cy="279" r="1.7"/>
+<circle class="sk-body" cx="399" cy="273" r="1.7"/>
+<circle class="sk-body" cx="399" cy="267" r="1.7"/>
 <circle class="sk-body" cx="399" cy="261" r="1.7"/>
-<circle class="sk-body" cx="399" cy="255" r="1.7"/>
+<circle class="sk-lit" cx="399" cy="255" r="1.7"/>
 <circle class="sk-body" cx="399" cy="249" r="1.7"/>
 <circle class="sk-rail" cx="405" cy="339" r="1.7"/>
 <circle class="sk-body" cx="405" cy="333" r="1.7"/>
@@ -918,123 +918,123 @@
 <circle class="sk-body" cx="459" cy="159" r="1.7"/>
 <circle class="sk-rail" cx="465" cy="339" r="1.7"/>
 <circle class="sk-body" cx="465" cy="333" r="1.7"/>
-<circle class="sk-body" cx="465" cy="327" r="1.7"/>
-<circle class="sk-body" cx="465" cy="321" r="1.7"/>
-<circle class="sk-win sk-tw4" cx="465" cy="315" r="1.7"/>
-<circle class="sk-body" cx="465" cy="309" r="1.7"/>
+<circle class="sk-lit" cx="465" cy="327" r="1.7"/>
+<circle class="sk-lit" cx="465" cy="321" r="1.7"/>
+<circle class="sk-body" cx="465" cy="315" r="1.7"/>
+<circle class="sk-lit" cx="465" cy="309" r="1.7"/>
 <circle class="sk-body" cx="465" cy="303" r="1.7"/>
-<circle class="sk-body" cx="465" cy="297" r="1.7"/>
+<circle class="sk-win sk-tw6" cx="465" cy="297" r="1.7"/>
 <circle class="sk-lit" cx="465" cy="291" r="1.7"/>
 <circle class="sk-lit" cx="465" cy="285" r="1.7"/>
 <circle class="sk-lit" cx="465" cy="279" r="1.7"/>
-<circle class="sk-lit" cx="465" cy="273" r="1.7"/>
-<circle class="sk-lit" cx="465" cy="267" r="1.7"/>
-<circle class="sk-body" cx="465" cy="261" r="1.7"/>
-<circle class="sk-win sk-tw7" cx="465" cy="255" r="1.7"/>
-<circle class="sk-body" cx="465" cy="249" r="1.7"/>
+<circle class="sk-body" cx="465" cy="273" r="1.7"/>
+<circle class="sk-body" cx="465" cy="267" r="1.7"/>
+<circle class="sk-lit" cx="465" cy="261" r="1.7"/>
+<circle class="sk-lit" cx="465" cy="255" r="1.7"/>
+<circle class="sk-win sk-tw2" cx="465" cy="249" r="1.7"/>
 <circle class="sk-body" cx="465" cy="243" r="1.7"/>
-<circle class="sk-body" cx="465" cy="237" r="1.7"/>
+<circle class="sk-lit" cx="465" cy="237" r="1.7"/>
 <circle class="sk-lit" cx="465" cy="231" r="1.7"/>
 <circle class="sk-lit" cx="465" cy="225" r="1.7"/>
-<circle class="sk-lit" cx="465" cy="219" r="1.7"/>
+<circle class="sk-body" cx="465" cy="219" r="1.7"/>
 <circle class="sk-body" cx="465" cy="213" r="1.7"/>
-<circle class="sk-lit" cx="465" cy="207" r="1.7"/>
+<circle class="sk-body" cx="465" cy="207" r="1.7"/>
 <circle class="sk-body" cx="465" cy="201" r="1.7"/>
 <circle class="sk-rail" cx="471" cy="339" r="1.7"/>
 <circle class="sk-body" cx="471" cy="333" r="1.7"/>
-<circle class="sk-lit" cx="471" cy="327" r="1.7"/>
+<circle class="sk-body" cx="471" cy="327" r="1.7"/>
 <circle class="sk-win sk-tw4" cx="471" cy="321" r="1.7"/>
-<circle class="sk-lit" cx="471" cy="315" r="1.7"/>
-<circle class="sk-win sk-tw4" cx="471" cy="309" r="1.7"/>
+<circle class="sk-body" cx="471" cy="315" r="1.7"/>
+<circle class="sk-body" cx="471" cy="309" r="1.7"/>
 <circle class="sk-body" cx="471" cy="303" r="1.7"/>
-<circle class="sk-body" cx="471" cy="297" r="1.7"/>
-<circle class="sk-body" cx="471" cy="291" r="1.7"/>
+<circle class="sk-lit" cx="471" cy="297" r="1.7"/>
+<circle class="sk-lit" cx="471" cy="291" r="1.7"/>
 <circle class="sk-lit" cx="471" cy="285" r="1.7"/>
-<circle class="sk-body" cx="471" cy="279" r="1.7"/>
-<circle class="sk-body" cx="471" cy="273" r="1.7"/>
+<circle class="sk-lit" cx="471" cy="279" r="1.7"/>
+<circle class="sk-lit" cx="471" cy="273" r="1.7"/>
 <circle class="sk-body" cx="471" cy="267" r="1.7"/>
-<circle class="sk-body" cx="471" cy="261" r="1.7"/>
+<circle class="sk-win sk-tw7" cx="471" cy="261" r="1.7"/>
 <circle class="sk-body" cx="471" cy="255" r="1.7"/>
 <circle class="sk-body" cx="471" cy="249" r="1.7"/>
 <circle class="sk-body" cx="471" cy="243" r="1.7"/>
-<circle class="sk-body" cx="471" cy="237" r="1.7"/>
-<circle class="sk-body" cx="471" cy="231" r="1.7"/>
+<circle class="sk-lit" cx="471" cy="237" r="1.7"/>
+<circle class="sk-lit" cx="471" cy="231" r="1.7"/>
 <circle class="sk-lit" cx="471" cy="225" r="1.7"/>
-<circle class="sk-win sk-tw6" cx="471" cy="219" r="1.7"/>
-<circle class="sk-body" cx="471" cy="213" r="1.7"/>
+<circle class="sk-body" cx="471" cy="219" r="1.7"/>
+<circle class="sk-lit" cx="471" cy="213" r="1.7"/>
 <circle class="sk-lit" cx="471" cy="207" r="1.7"/>
 <circle class="sk-body" cx="471" cy="201" r="1.7"/>
 <circle class="sk-rail" cx="477" cy="339" r="1.7"/>
 <circle class="sk-body" cx="477" cy="333" r="1.7"/>
-<circle class="sk-body" cx="477" cy="327" r="1.7"/>
-<circle class="sk-body" cx="477" cy="321" r="1.7"/>
-<circle class="sk-body" cx="477" cy="315" r="1.7"/>
+<circle class="sk-win sk-tw4" cx="477" cy="327" r="1.7"/>
+<circle class="sk-lit" cx="477" cy="321" r="1.7"/>
+<circle class="sk-win sk-tw4" cx="477" cy="315" r="1.7"/>
 <circle class="sk-body" cx="477" cy="309" r="1.7"/>
 <circle class="sk-body" cx="477" cy="303" r="1.7"/>
 <circle class="sk-body" cx="477" cy="297" r="1.7"/>
-<circle class="sk-body" cx="477" cy="291" r="1.7"/>
-<circle class="sk-lit" cx="477" cy="285" r="1.7"/>
-<circle class="sk-lit" cx="477" cy="279" r="1.7"/>
+<circle class="sk-lit" cx="477" cy="291" r="1.7"/>
+<circle class="sk-body" cx="477" cy="285" r="1.7"/>
+<circle class="sk-body" cx="477" cy="279" r="1.7"/>
 <circle class="sk-body" cx="477" cy="273" r="1.7"/>
-<circle class="sk-lit" cx="477" cy="267" r="1.7"/>
+<circle class="sk-body" cx="477" cy="267" r="1.7"/>
 <circle class="sk-body" cx="477" cy="261" r="1.7"/>
-<circle class="sk-lit" cx="477" cy="255" r="1.7"/>
-<circle class="sk-lit" cx="477" cy="249" r="1.7"/>
+<circle class="sk-body" cx="477" cy="255" r="1.7"/>
+<circle class="sk-body" cx="477" cy="249" r="1.7"/>
 <circle class="sk-body" cx="477" cy="243" r="1.7"/>
 <circle class="sk-body" cx="477" cy="237" r="1.7"/>
 <circle class="sk-lit" cx="477" cy="231" r="1.7"/>
-<circle class="sk-body" cx="477" cy="225" r="1.7"/>
+<circle class="sk-win sk-tw6" cx="477" cy="225" r="1.7"/>
 <circle class="sk-body" cx="477" cy="219" r="1.7"/>
-<circle class="sk-body" cx="477" cy="213" r="1.7"/>
+<circle class="sk-lit" cx="477" cy="213" r="1.7"/>
 <circle class="sk-body" cx="477" cy="207" r="1.7"/>
 <circle class="sk-body" cx="477" cy="201" r="1.7"/>
 <circle class="sk-rail" cx="483" cy="339" r="1.7"/>
 <circle class="sk-body" cx="483" cy="333" r="1.7"/>
-<circle class="sk-lit" cx="483" cy="327" r="1.7"/>
-<circle class="sk-lit" cx="483" cy="321" r="1.7"/>
-<circle class="sk-lit" cx="483" cy="315" r="1.7"/>
+<circle class="sk-body" cx="483" cy="327" r="1.7"/>
+<circle class="sk-body" cx="483" cy="321" r="1.7"/>
+<circle class="sk-body" cx="483" cy="315" r="1.7"/>
 <circle class="sk-body" cx="483" cy="309" r="1.7"/>
-<circle class="sk-lit" cx="483" cy="303" r="1.7"/>
+<circle class="sk-body" cx="483" cy="303" r="1.7"/>
 <circle class="sk-body" cx="483" cy="297" r="1.7"/>
-<circle class="sk-body" cx="483" cy="291" r="1.7"/>
+<circle class="sk-lit" cx="483" cy="291" r="1.7"/>
 <circle class="sk-lit" cx="483" cy="285" r="1.7"/>
 <circle class="sk-body" cx="483" cy="279" r="1.7"/>
-<circle class="sk-body" cx="483" cy="273" r="1.7"/>
+<circle class="sk-lit" cx="483" cy="273" r="1.7"/>
 <circle class="sk-body" cx="483" cy="267" r="1.7"/>
-<circle class="sk-body" cx="483" cy="261" r="1.7"/>
-<circle class="sk-body" cx="483" cy="255" r="1.7"/>
+<circle class="sk-lit" cx="483" cy="261" r="1.7"/>
+<circle class="sk-lit" cx="483" cy="255" r="1.7"/>
 <circle class="sk-body" cx="483" cy="249" r="1.7"/>
-<circle class="sk-lit" cx="483" cy="243" r="1.7"/>
-<circle class="sk-body" cx="483" cy="237" r="1.7"/>
+<circle class="sk-body" cx="483" cy="243" r="1.7"/>
+<circle class="sk-lit" cx="483" cy="237" r="1.7"/>
 <circle class="sk-body" cx="483" cy="231" r="1.7"/>
-<circle class="sk-lit" cx="483" cy="225" r="1.7"/>
-<circle class="sk-lit" cx="483" cy="219" r="1.7"/>
+<circle class="sk-body" cx="483" cy="225" r="1.7"/>
+<circle class="sk-body" cx="483" cy="219" r="1.7"/>
 <circle class="sk-body" cx="483" cy="213" r="1.7"/>
-<circle class="sk-body" cx="483" cy="207" r="1.7"/>
+<circle class="sk-lit" cx="483" cy="207" r="1.7"/>
 <circle class="sk-body" cx="483" cy="201" r="1.7"/>
 <circle class="sk-rail" cx="489" cy="339" r="1.7"/>
 <circle class="sk-body" cx="489" cy="333" r="1.7"/>
 <circle class="sk-lit" cx="489" cy="327" r="1.7"/>
-<circle class="sk-body" cx="489" cy="321" r="1.7"/>
+<circle class="sk-lit" cx="489" cy="321" r="1.7"/>
 <circle class="sk-body" cx="489" cy="315" r="1.7"/>
-<circle class="sk-body" cx="489" cy="309" r="1.7"/>
+<circle class="sk-lit" cx="489" cy="309" r="1.7"/>
 <circle class="sk-body" cx="489" cy="303" r="1.7"/>
 <circle class="sk-body" cx="489" cy="297" r="1.7"/>
-<circle class="sk-body" cx="489" cy="291" r="1.7"/>
-<circle class="sk-lit" cx="489" cy="285" r="1.7"/>
-<circle class="sk-lit" cx="489" cy="279" r="1.7"/>
+<circle class="sk-lit" cx="489" cy="291" r="1.7"/>
+<circle class="sk-body" cx="489" cy="285" r="1.7"/>
+<circle class="sk-body" cx="489" cy="279" r="1.7"/>
 <circle class="sk-body" cx="489" cy="273" r="1.7"/>
 <circle class="sk-body" cx="489" cy="267" r="1.7"/>
 <circle class="sk-body" cx="489" cy="261" r="1.7"/>
-<circle class="sk-win sk-tw6" cx="489" cy="255" r="1.7"/>
+<circle class="sk-body" cx="489" cy="255" r="1.7"/>
 <circle class="sk-lit" cx="489" cy="249" r="1.7"/>
 <circle class="sk-body" cx="489" cy="243" r="1.7"/>
 <circle class="sk-body" cx="489" cy="237" r="1.7"/>
-<circle class="sk-body" cx="489" cy="231" r="1.7"/>
+<circle class="sk-lit" cx="489" cy="231" r="1.7"/>
 <circle class="sk-lit" cx="489" cy="225" r="1.7"/>
 <circle class="sk-body" cx="489" cy="219" r="1.7"/>
-<circle class="sk-lit" cx="489" cy="213" r="1.7"/>
-<circle class="sk-body" cx="489" cy="207" r="1.7"/>
+<circle class="sk-body" cx="489" cy="213" r="1.7"/>
+<circle class="sk-lit" cx="489" cy="207" r="1.7"/>
 <circle class="sk-body" cx="489" cy="201" r="1.7"/>
 <circle class="sk-rail" cx="495" cy="339" r="1.7"/>
 <circle class="sk-body" cx="495" cy="333" r="1.7"/>
@@ -1084,34 +1084,34 @@
 <circle class="sk-body" cx="507" cy="327" r="1.7"/>
 <circle class="sk-body" cx="507" cy="321" r="1.7"/>
 <circle class="sk-body" cx="507" cy="315" r="1.7"/>
-<circle class="sk-lit" cx="507" cy="309" r="1.7"/>
+<circle class="sk-body" cx="507" cy="309" r="1.7"/>
 <circle class="sk-body" cx="507" cy="303" r="1.7"/>
-<circle class="sk-lit" cx="507" cy="297" r="1.7"/>
-<circle class="sk-body" cx="507" cy="291" r="1.7"/>
+<circle class="sk-body" cx="507" cy="297" r="1.7"/>
+<circle class="sk-lit" cx="507" cy="291" r="1.7"/>
 <circle class="sk-lit" cx="507" cy="285" r="1.7"/>
 <circle class="sk-body" cx="507" cy="279" r="1.7"/>
 <circle class="sk-body" cx="507" cy="273" r="1.7"/>
 <circle class="sk-body" cx="507" cy="267" r="1.7"/>
-<circle class="sk-lit" cx="507" cy="261" r="1.7"/>
+<circle class="sk-win sk-tw6" cx="507" cy="261" r="1.7"/>
 <circle class="sk-lit" cx="507" cy="255" r="1.7"/>
 <circle class="sk-body" cx="507" cy="249" r="1.7"/>
-<circle class="sk-lit" cx="507" cy="243" r="1.7"/>
+<circle class="sk-body" cx="507" cy="243" r="1.7"/>
 <circle class="sk-body" cx="507" cy="237" r="1.7"/>
 <circle class="sk-body" cx="507" cy="231" r="1.7"/>
 <circle class="sk-rail" cx="513" cy="339" r="1.7"/>
 <circle class="sk-body" cx="513" cy="333" r="1.7"/>
 <circle class="sk-lit" cx="513" cy="327" r="1.7"/>
-<circle class="sk-lit" cx="513" cy="321" r="1.7"/>
-<circle class="sk-win sk-tw2" cx="513" cy="315" r="1.7"/>
+<circle class="sk-body" cx="513" cy="321" r="1.7"/>
+<circle class="sk-lit" cx="513" cy="315" r="1.7"/>
 <circle class="sk-body" cx="513" cy="309" r="1.7"/>
 <circle class="sk-body" cx="513" cy="303" r="1.7"/>
 <circle class="sk-body" cx="513" cy="297" r="1.7"/>
 <circle class="sk-body" cx="513" cy="291" r="1.7"/>
 <circle class="sk-lit" cx="513" cy="285" r="1.7"/>
 <circle class="sk-body" cx="513" cy="279" r="1.7"/>
-<circle class="sk-body" cx="513" cy="273" r="1.7"/>
-<circle class="sk-lit" cx="513" cy="267" r="1.7"/>
-<circle class="sk-body" cx="513" cy="261" r="1.7"/>
+<circle class="sk-lit" cx="513" cy="273" r="1.7"/>
+<circle class="sk-body" cx="513" cy="267" r="1.7"/>
+<circle class="sk-lit" cx="513" cy="261" r="1.7"/>
 <circle class="sk-body" cx="513" cy="255" r="1.7"/>
 <circle class="sk-body" cx="513" cy="249" r="1.7"/>
 <circle class="sk-body" cx="513" cy="243" r="1.7"/>
@@ -1121,16 +1121,16 @@
 <circle class="sk-body" cx="519" cy="333" r="1.7"/>
 <circle class="sk-lit" cx="519" cy="327" r="1.7"/>
 <circle class="sk-body" cx="519" cy="321" r="1.7"/>
-<circle class="sk-body" cx="519" cy="315" r="1.7"/>
+<circle class="sk-lit" cx="519" cy="315" r="1.7"/>
 <circle class="sk-body" cx="519" cy="309" r="1.7"/>
 <circle class="sk-lit" cx="519" cy="303" r="1.7"/>
-<circle class="sk-body" cx="519" cy="297" r="1.7"/>
-<circle class="sk-body" cx="519" cy="291" r="1.7"/>
+<circle class="sk-lit" cx="519" cy="297" r="1.7"/>
+<circle class="sk-win sk-tw2" cx="519" cy="291" r="1.7"/>
 <circle class="sk-body" cx="519" cy="285" r="1.7"/>
 <circle class="sk-body" cx="519" cy="279" r="1.7"/>
 <circle class="sk-body" cx="519" cy="273" r="1.7"/>
-<circle class="sk-lit" cx="519" cy="267" r="1.7"/>
-<circle class="sk-body" cx="519" cy="261" r="1.7"/>
+<circle class="sk-body" cx="519" cy="267" r="1.7"/>
+<circle class="sk-lit" cx="519" cy="261" r="1.7"/>
 <circle class="sk-body" cx="519" cy="255" r="1.7"/>
 <circle class="sk-body" cx="519" cy="249" r="1.7"/>
 <circle class="sk-lit" cx="519" cy="243" r="1.7"/>
@@ -1317,35 +1317,35 @@
 <circle class="sk-body" cx="597" cy="321" r="1.7"/>
 <circle class="sk-body" cx="597" cy="315" r="1.7"/>
 <circle class="sk-lit" cx="597" cy="309" r="1.7"/>
-<circle class="sk-body" cx="597" cy="303" r="1.7"/>
+<circle class="sk-lit" cx="597" cy="303" r="1.7"/>
 <circle class="sk-body" cx="597" cy="297" r="1.7"/>
 <circle class="sk-body" cx="597" cy="291" r="1.7"/>
 <circle class="sk-body" cx="597" cy="285" r="1.7"/>
-<circle class="sk-body" cx="597" cy="279" r="1.7"/>
+<circle class="sk-lit" cx="597" cy="279" r="1.7"/>
 <circle class="sk-body" cx="597" cy="273" r="1.7"/>
 <circle class="sk-body" cx="597" cy="267" r="1.7"/>
-<circle class="sk-lit" cx="597" cy="261" r="1.7"/>
-<circle class="sk-lit" cx="597" cy="255" r="1.7"/>
-<circle class="sk-lit" cx="597" cy="249" r="1.7"/>
-<circle class="sk-body" cx="597" cy="243" r="1.7"/>
+<circle class="sk-body" cx="597" cy="261" r="1.7"/>
+<circle class="sk-body" cx="597" cy="255" r="1.7"/>
+<circle class="sk-body" cx="597" cy="249" r="1.7"/>
+<circle class="sk-lit" cx="597" cy="243" r="1.7"/>
 <circle class="sk-body" cx="597" cy="237" r="1.7"/>
 <circle class="sk-body" cx="597" cy="231" r="1.7"/>
 <circle class="sk-body" cx="597" cy="225" r="1.7"/>
-<circle class="sk-body" cx="597" cy="219" r="1.7"/>
+<circle class="sk-lit" cx="597" cy="219" r="1.7"/>
 <circle class="sk-body" cx="597" cy="213" r="1.7"/>
-<circle class="sk-lit" cx="597" cy="207" r="1.7"/>
+<circle class="sk-body" cx="597" cy="207" r="1.7"/>
 <circle class="sk-body" cx="597" cy="201" r="1.7"/>
 <circle class="sk-body" cx="597" cy="195" r="1.7"/>
-<circle class="sk-body" cx="597" cy="189" r="1.7"/>
+<circle class="sk-lit" cx="597" cy="189" r="1.7"/>
 <circle class="sk-body" cx="597" cy="183" r="1.7"/>
-<circle class="sk-win sk-tw2" cx="597" cy="177" r="1.7"/>
+<circle class="sk-body" cx="597" cy="177" r="1.7"/>
 <circle class="sk-body" cx="597" cy="171" r="1.7"/>
-<circle class="sk-lit" cx="597" cy="165" r="1.7"/>
+<circle class="sk-body" cx="597" cy="165" r="1.7"/>
 <circle class="sk-body" cx="597" cy="159" r="1.7"/>
 <circle class="sk-body" cx="597" cy="153" r="1.7"/>
 <circle class="sk-body" cx="597" cy="147" r="1.7"/>
 <circle class="sk-lit" cx="597" cy="141" r="1.7"/>
-<circle class="sk-body" cx="597" cy="135" r="1.7"/>
+<circle class="sk-lit" cx="597" cy="135" r="1.7"/>
 <circle class="sk-body" cx="597" cy="129" r="1.7"/>
 <circle class="sk-rail" cx="603" cy="339" r="1.7"/>
 <circle class="sk-fin" cx="603" cy="333" r="1.7"/>
@@ -1385,38 +1385,38 @@
 <circle class="sk-body" cx="603" cy="129" r="1.7"/>
 <circle class="sk-rail" cx="609" cy="339" r="1.7"/>
 <circle class="sk-body" cx="609" cy="333" r="1.7"/>
-<circle class="sk-body" cx="609" cy="327" r="1.7"/>
+<circle class="sk-lit" cx="609" cy="327" r="1.7"/>
 <circle class="sk-body" cx="609" cy="321" r="1.7"/>
-<circle class="sk-lit" cx="609" cy="315" r="1.7"/>
+<circle class="sk-body" cx="609" cy="315" r="1.7"/>
 <circle class="sk-body" cx="609" cy="309" r="1.7"/>
-<circle class="sk-lit" cx="609" cy="303" r="1.7"/>
+<circle class="sk-body" cx="609" cy="303" r="1.7"/>
 <circle class="sk-body" cx="609" cy="297" r="1.7"/>
 <circle class="sk-body" cx="609" cy="291" r="1.7"/>
-<circle class="sk-body" cx="609" cy="285" r="1.7"/>
+<circle class="sk-lit" cx="609" cy="285" r="1.7"/>
 <circle class="sk-body" cx="609" cy="279" r="1.7"/>
-<circle class="sk-win sk-tw0" cx="609" cy="273" r="1.7"/>
-<circle class="sk-lit" cx="609" cy="267" r="1.7"/>
-<circle class="sk-lit" cx="609" cy="261" r="1.7"/>
-<circle class="sk-body" cx="609" cy="255" r="1.7"/>
+<circle class="sk-body" cx="609" cy="273" r="1.7"/>
+<circle class="sk-body" cx="609" cy="267" r="1.7"/>
+<circle class="sk-body" cx="609" cy="261" r="1.7"/>
+<circle class="sk-win sk-tw2" cx="609" cy="255" r="1.7"/>
 <circle class="sk-body" cx="609" cy="249" r="1.7"/>
 <circle class="sk-lit" cx="609" cy="243" r="1.7"/>
 <circle class="sk-body" cx="609" cy="237" r="1.7"/>
 <circle class="sk-body" cx="609" cy="231" r="1.7"/>
 <circle class="sk-body" cx="609" cy="225" r="1.7"/>
-<circle class="sk-body" cx="609" cy="219" r="1.7"/>
+<circle class="sk-lit" cx="609" cy="219" r="1.7"/>
 <circle class="sk-body" cx="609" cy="213" r="1.7"/>
-<circle class="sk-lit" cx="609" cy="207" r="1.7"/>
-<circle class="sk-win sk-tw4" cx="609" cy="201" r="1.7"/>
-<circle class="sk-body" cx="609" cy="195" r="1.7"/>
+<circle class="sk-body" cx="609" cy="207" r="1.7"/>
+<circle class="sk-body" cx="609" cy="201" r="1.7"/>
+<circle class="sk-lit" cx="609" cy="195" r="1.7"/>
 <circle class="sk-body" cx="609" cy="189" r="1.7"/>
-<circle class="sk-win sk-tw7" cx="609" cy="183" r="1.7"/>
-<circle class="sk-win sk-tw3" cx="609" cy="177" r="1.7"/>
-<circle class="sk-lit" cx="609" cy="171" r="1.7"/>
-<circle class="sk-lit" cx="609" cy="165" r="1.7"/>
+<circle class="sk-lit" cx="609" cy="183" r="1.7"/>
+<circle class="sk-body" cx="609" cy="177" r="1.7"/>
+<circle class="sk-body" cx="609" cy="171" r="1.7"/>
+<circle class="sk-body" cx="609" cy="165" r="1.7"/>
 <circle class="sk-body" cx="609" cy="159" r="1.7"/>
-<circle class="sk-body" cx="609" cy="153" r="1.7"/>
+<circle class="sk-win sk-tw0" cx="609" cy="153" r="1.7"/>
 <circle class="sk-lit" cx="609" cy="147" r="1.7"/>
-<circle class="sk-body" cx="609" cy="141" r="1.7"/>
+<circle class="sk-lit" cx="609" cy="141" r="1.7"/>
 <circle class="sk-body" cx="609" cy="135" r="1.7"/>
 <circle class="sk-body" cx="609" cy="129" r="1.7"/>
 <circle class="sk-rail" cx="615" cy="339" r="1.7"/>
@@ -1458,37 +1458,37 @@
 <circle class="sk-rail" cx="621" cy="339" r="1.7"/>
 <circle class="sk-body" cx="621" cy="333" r="1.7"/>
 <circle class="sk-body" cx="621" cy="327" r="1.7"/>
-<circle class="sk-body" cx="621" cy="321" r="1.7"/>
+<circle class="sk-lit" cx="621" cy="321" r="1.7"/>
 <circle class="sk-body" cx="621" cy="315" r="1.7"/>
 <circle class="sk-body" cx="621" cy="309" r="1.7"/>
 <circle class="sk-body" cx="621" cy="303" r="1.7"/>
 <circle class="sk-body" cx="621" cy="297" r="1.7"/>
 <circle class="sk-body" cx="621" cy="291" r="1.7"/>
-<circle class="sk-body" cx="621" cy="285" r="1.7"/>
-<circle class="sk-body" cx="621" cy="279" r="1.7"/>
+<circle class="sk-lit" cx="621" cy="285" r="1.7"/>
+<circle class="sk-win sk-tw4" cx="621" cy="279" r="1.7"/>
 <circle class="sk-body" cx="621" cy="273" r="1.7"/>
-<circle class="sk-lit" cx="621" cy="267" r="1.7"/>
-<circle class="sk-body" cx="621" cy="261" r="1.7"/>
-<circle class="sk-body" cx="621" cy="255" r="1.7"/>
+<circle class="sk-body" cx="621" cy="267" r="1.7"/>
+<circle class="sk-win sk-tw7" cx="621" cy="261" r="1.7"/>
+<circle class="sk-win sk-tw3" cx="621" cy="255" r="1.7"/>
 <circle class="sk-lit" cx="621" cy="249" r="1.7"/>
-<circle class="sk-body" cx="621" cy="243" r="1.7"/>
+<circle class="sk-lit" cx="621" cy="243" r="1.7"/>
 <circle class="sk-body" cx="621" cy="237" r="1.7"/>
 <circle class="sk-body" cx="621" cy="231" r="1.7"/>
-<circle class="sk-win sk-tw5" cx="621" cy="225" r="1.7"/>
+<circle class="sk-lit" cx="621" cy="225" r="1.7"/>
 <circle class="sk-body" cx="621" cy="219" r="1.7"/>
 <circle class="sk-body" cx="621" cy="213" r="1.7"/>
 <circle class="sk-body" cx="621" cy="207" r="1.7"/>
 <circle class="sk-body" cx="621" cy="201" r="1.7"/>
 <circle class="sk-body" cx="621" cy="195" r="1.7"/>
-<circle class="sk-lit" cx="621" cy="189" r="1.7"/>
+<circle class="sk-body" cx="621" cy="189" r="1.7"/>
 <circle class="sk-body" cx="621" cy="183" r="1.7"/>
-<circle class="sk-lit" cx="621" cy="177" r="1.7"/>
-<circle class="sk-lit" cx="621" cy="171" r="1.7"/>
+<circle class="sk-body" cx="621" cy="177" r="1.7"/>
+<circle class="sk-body" cx="621" cy="171" r="1.7"/>
 <circle class="sk-body" cx="621" cy="165" r="1.7"/>
 <circle class="sk-body" cx="621" cy="159" r="1.7"/>
 <circle class="sk-body" cx="621" cy="153" r="1.7"/>
-<circle class="sk-body" cx="621" cy="147" r="1.7"/>
-<circle class="sk-lit" cx="621" cy="141" r="1.7"/>
+<circle class="sk-lit" cx="621" cy="147" r="1.7"/>
+<circle class="sk-body" cx="621" cy="141" r="1.7"/>
 <circle class="sk-body" cx="621" cy="135" r="1.7"/>
 <circle class="sk-body" cx="621" cy="129" r="1.7"/>
 <circle class="sk-rail" cx="627" cy="339" r="1.7"/>
@@ -1529,37 +1529,37 @@
 <circle class="sk-body" cx="627" cy="129" r="1.7"/>
 <circle class="sk-rail" cx="633" cy="339" r="1.7"/>
 <circle class="sk-body" cx="633" cy="333" r="1.7"/>
-<circle class="sk-body" cx="633" cy="327" r="1.7"/>
+<circle class="sk-lit" cx="633" cy="327" r="1.7"/>
 <circle class="sk-body" cx="633" cy="321" r="1.7"/>
 <circle class="sk-body" cx="633" cy="315" r="1.7"/>
 <circle class="sk-body" cx="633" cy="309" r="1.7"/>
-<circle class="sk-lit" cx="633" cy="303" r="1.7"/>
+<circle class="sk-win sk-tw5" cx="633" cy="303" r="1.7"/>
 <circle class="sk-body" cx="633" cy="297" r="1.7"/>
 <circle class="sk-body" cx="633" cy="291" r="1.7"/>
 <circle class="sk-body" cx="633" cy="285" r="1.7"/>
-<circle class="sk-lit" cx="633" cy="279" r="1.7"/>
-<circle class="sk-lit" cx="633" cy="273" r="1.7"/>
-<circle class="sk-body" cx="633" cy="267" r="1.7"/>
+<circle class="sk-body" cx="633" cy="279" r="1.7"/>
+<circle class="sk-body" cx="633" cy="273" r="1.7"/>
+<circle class="sk-lit" cx="633" cy="267" r="1.7"/>
 <circle class="sk-body" cx="633" cy="261" r="1.7"/>
-<circle class="sk-body" cx="633" cy="255" r="1.7"/>
-<circle class="sk-body" cx="633" cy="249" r="1.7"/>
+<circle class="sk-lit" cx="633" cy="255" r="1.7"/>
+<circle class="sk-lit" cx="633" cy="249" r="1.7"/>
 <circle class="sk-body" cx="633" cy="243" r="1.7"/>
 <circle class="sk-body" cx="633" cy="237" r="1.7"/>
 <circle class="sk-body" cx="633" cy="231" r="1.7"/>
 <circle class="sk-body" cx="633" cy="225" r="1.7"/>
-<circle class="sk-win sk-tw1" cx="633" cy="219" r="1.7"/>
+<circle class="sk-lit" cx="633" cy="219" r="1.7"/>
 <circle class="sk-body" cx="633" cy="213" r="1.7"/>
-<circle class="sk-lit" cx="633" cy="207" r="1.7"/>
-<circle class="sk-lit" cx="633" cy="201" r="1.7"/>
-<circle class="sk-lit" cx="633" cy="195" r="1.7"/>
+<circle class="sk-body" cx="633" cy="207" r="1.7"/>
+<circle class="sk-body" cx="633" cy="201" r="1.7"/>
+<circle class="sk-body" cx="633" cy="195" r="1.7"/>
 <circle class="sk-body" cx="633" cy="189" r="1.7"/>
 <circle class="sk-lit" cx="633" cy="183" r="1.7"/>
-<circle class="sk-lit" cx="633" cy="177" r="1.7"/>
+<circle class="sk-body" cx="633" cy="177" r="1.7"/>
 <circle class="sk-body" cx="633" cy="171" r="1.7"/>
 <circle class="sk-body" cx="633" cy="165" r="1.7"/>
-<circle class="sk-body" cx="633" cy="159" r="1.7"/>
+<circle class="sk-lit" cx="633" cy="159" r="1.7"/>
 <circle class="sk-lit" cx="633" cy="153" r="1.7"/>
-<circle class="sk-lit" cx="633" cy="147" r="1.7"/>
+<circle class="sk-body" cx="633" cy="147" r="1.7"/>
 <circle class="sk-body" cx="633" cy="141" r="1.7"/>
 <circle class="sk-body" cx="633" cy="135" r="1.7"/>
 <circle class="sk-body" cx="633" cy="129" r="1.7"/>
@@ -1601,37 +1601,37 @@
 <circle class="sk-body" cx="639" cy="129" r="1.7"/>
 <circle class="sk-rail" cx="645" cy="339" r="1.7"/>
 <circle class="sk-body" cx="645" cy="333" r="1.7"/>
-<circle class="sk-lit" cx="645" cy="327" r="1.7"/>
-<circle class="sk-lit" cx="645" cy="321" r="1.7"/>
+<circle class="sk-body" cx="645" cy="327" r="1.7"/>
+<circle class="sk-body" cx="645" cy="321" r="1.7"/>
 <circle class="sk-body" cx="645" cy="315" r="1.7"/>
-<circle class="sk-lit" cx="645" cy="309" r="1.7"/>
-<circle class="sk-win sk-tw1" cx="645" cy="303" r="1.7"/>
-<circle class="sk-lit" cx="645" cy="297" r="1.7"/>
-<circle class="sk-lit" cx="645" cy="291" r="1.7"/>
-<circle class="sk-body" cx="645" cy="285" r="1.7"/>
+<circle class="sk-body" cx="645" cy="309" r="1.7"/>
+<circle class="sk-body" cx="645" cy="303" r="1.7"/>
+<circle class="sk-win sk-tw1" cx="645" cy="297" r="1.7"/>
+<circle class="sk-body" cx="645" cy="291" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="285" r="1.7"/>
 <circle class="sk-lit" cx="645" cy="279" r="1.7"/>
 <circle class="sk-lit" cx="645" cy="273" r="1.7"/>
 <circle class="sk-body" cx="645" cy="267" r="1.7"/>
-<circle class="sk-body" cx="645" cy="261" r="1.7"/>
-<circle class="sk-body" cx="645" cy="255" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="261" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="255" r="1.7"/>
 <circle class="sk-body" cx="645" cy="249" r="1.7"/>
 <circle class="sk-body" cx="645" cy="243" r="1.7"/>
 <circle class="sk-body" cx="645" cy="237" r="1.7"/>
-<circle class="sk-body" cx="645" cy="231" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="231" r="1.7"/>
 <circle class="sk-lit" cx="645" cy="225" r="1.7"/>
 <circle class="sk-body" cx="645" cy="219" r="1.7"/>
 <circle class="sk-body" cx="645" cy="213" r="1.7"/>
-<circle class="sk-body" cx="645" cy="207" r="1.7"/>
-<circle class="sk-body" cx="645" cy="201" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="207" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="201" r="1.7"/>
 <circle class="sk-body" cx="645" cy="195" r="1.7"/>
-<circle class="sk-body" cx="645" cy="189" r="1.7"/>
-<circle class="sk-body" cx="645" cy="183" r="1.7"/>
-<circle class="sk-body" cx="645" cy="177" r="1.7"/>
-<circle class="sk-body" cx="645" cy="171" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="189" r="1.7"/>
+<circle class="sk-win sk-tw1" cx="645" cy="183" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="177" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="171" r="1.7"/>
 <circle class="sk-body" cx="645" cy="165" r="1.7"/>
-<circle class="sk-body" cx="645" cy="159" r="1.7"/>
-<circle class="sk-body" cx="645" cy="153" r="1.7"/>
-<circle class="sk-win sk-tw4" cx="645" cy="147" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="159" r="1.7"/>
+<circle class="sk-lit" cx="645" cy="153" r="1.7"/>
+<circle class="sk-body" cx="645" cy="147" r="1.7"/>
 <circle class="sk-body" cx="645" cy="141" r="1.7"/>
 <circle class="sk-body" cx="645" cy="135" r="1.7"/>
 <circle class="sk-body" cx="645" cy="129" r="1.7"/>
@@ -2130,117 +2130,47 @@
 <circle class="sk-rail" cx="843" cy="339" r="1.7"/>
 <circle class="sk-rail" cx="849" cy="339" r="1.7"/>
 <circle class="sk-rail" cx="855" cy="339" r="1.7"/>
-<circle class="sk-rail" cx="861" cy="339" r="1.7"/>
-<circle class="sk-rail" cx="867" cy="339" r="1.7"/>
+<circle class="sk-portal-in" cx="855" cy="333" r="1.7"/>
+<circle class="sk-portal-in" cx="855" cy="327" r="1.7"/>
+<circle class="sk-portal-in" cx="855" cy="321" r="1.7"/>
+<circle class="sk-portal-in" cx="855" cy="315" r="1.7"/>
+<circle class="sk-ground" cx="861" cy="339" r="1.7"/>
+<circle class="sk-portal-mouth" cx="861" cy="333" r="1.7"/>
+<circle class="sk-portal-mouth" cx="861" cy="327" r="1.7"/>
+<circle class="sk-portal-mouth" cx="861" cy="321" r="1.7"/>
+<circle class="sk-portal-in" cx="861" cy="315" r="1.7"/>
+<circle class="sk-ground" cx="867" cy="339" r="1.7"/>
 <circle class="sk-portal-in" cx="867" cy="333" r="1.7"/>
 <circle class="sk-portal-in" cx="867" cy="327" r="1.7"/>
 <circle class="sk-portal-in" cx="867" cy="321" r="1.7"/>
 <circle class="sk-portal-in" cx="867" cy="315" r="1.7"/>
-<circle class="sk-tunnel" cx="873" cy="339" r="1.7"/>
-<circle class="sk-portal-mouth" cx="873" cy="333" r="1.7"/>
-<circle class="sk-portal-mouth" cx="873" cy="327" r="1.7"/>
-<circle class="sk-portal-mouth" cx="873" cy="321" r="1.7"/>
-<circle class="sk-portal-in" cx="873" cy="315" r="1.7"/>
-<circle class="sk-body" cx="873" cy="309" r="1.7"/>
-<circle class="sk-body" cx="873" cy="303" r="1.7"/>
-<circle class="sk-body" cx="873" cy="297" r="1.7"/>
-<circle class="sk-body" cx="873" cy="291" r="1.7"/>
-<circle class="sk-body" cx="873" cy="285" r="1.7"/>
-<circle class="sk-tunnel" cx="879" cy="339" r="1.7"/>
-<circle class="sk-portal-in" cx="879" cy="333" r="1.7"/>
-<circle class="sk-portal-in" cx="879" cy="327" r="1.7"/>
-<circle class="sk-portal-in" cx="879" cy="321" r="1.7"/>
-<circle class="sk-portal-in" cx="879" cy="315" r="1.7"/>
-<circle class="sk-body" cx="879" cy="309" r="1.7"/>
-<circle class="sk-body" cx="879" cy="303" r="1.7"/>
-<circle class="sk-body" cx="879" cy="297" r="1.7"/>
-<circle class="sk-body" cx="879" cy="291" r="1.7"/>
-<circle class="sk-body" cx="879" cy="285" r="1.7"/>
-<circle class="sk-tunnel" cx="885" cy="339" r="1.7"/>
-<circle class="sk-body" cx="885" cy="333" r="1.7"/>
-<circle class="sk-body" cx="885" cy="327" r="1.7"/>
-<circle class="sk-body" cx="885" cy="321" r="1.7"/>
-<circle class="sk-lit" cx="885" cy="315" r="1.7"/>
-<circle class="sk-body" cx="885" cy="309" r="1.7"/>
-<circle class="sk-body" cx="885" cy="303" r="1.7"/>
-<circle class="sk-body" cx="885" cy="297" r="1.7"/>
-<circle class="sk-body" cx="885" cy="291" r="1.7"/>
-<circle class="sk-body" cx="885" cy="285" r="1.7"/>
-<circle class="sk-tunnel" cx="891" cy="339" r="1.7"/>
-<circle class="sk-body" cx="891" cy="333" r="1.7"/>
-<circle class="sk-body" cx="891" cy="327" r="1.7"/>
-<circle class="sk-body" cx="891" cy="321" r="1.7"/>
-<circle class="sk-body" cx="891" cy="315" r="1.7"/>
-<circle class="sk-body" cx="891" cy="309" r="1.7"/>
-<circle class="sk-body" cx="891" cy="303" r="1.7"/>
-<circle class="sk-body" cx="891" cy="297" r="1.7"/>
-<circle class="sk-body" cx="891" cy="291" r="1.7"/>
-<circle class="sk-body" cx="891" cy="285" r="1.7"/>
-<circle class="sk-tunnel" cx="897" cy="339" r="1.7"/>
-<circle class="sk-body" cx="897" cy="333" r="1.7"/>
-<circle class="sk-body" cx="897" cy="327" r="1.7"/>
-<circle class="sk-body" cx="897" cy="321" r="1.7"/>
-<circle class="sk-body" cx="897" cy="315" r="1.7"/>
-<circle class="sk-body" cx="897" cy="309" r="1.7"/>
-<circle class="sk-body" cx="897" cy="303" r="1.7"/>
-<circle class="sk-body" cx="897" cy="297" r="1.7"/>
-<circle class="sk-body" cx="897" cy="291" r="1.7"/>
-<circle class="sk-body" cx="897" cy="285" r="1.7"/>
-<circle class="sk-tunnel" cx="903" cy="339" r="1.7"/>
-<circle class="sk-body" cx="903" cy="333" r="1.7"/>
-<circle class="sk-body" cx="903" cy="327" r="1.7"/>
-<circle class="sk-body" cx="903" cy="321" r="1.7"/>
-<circle class="sk-body" cx="903" cy="315" r="1.7"/>
-<circle class="sk-body" cx="903" cy="309" r="1.7"/>
-<circle class="sk-body" cx="903" cy="303" r="1.7"/>
-<circle class="sk-tunnel" cx="909" cy="339" r="1.7"/>
-<circle class="sk-portal-out" cx="909" cy="333" r="1.7"/>
-<circle class="sk-portal-out" cx="909" cy="327" r="1.7"/>
-<circle class="sk-portal-out" cx="909" cy="321" r="1.7"/>
-<circle class="sk-portal-out" cx="909" cy="315" r="1.7"/>
-<circle class="sk-body" cx="909" cy="309" r="1.7"/>
-<circle class="sk-body" cx="909" cy="303" r="1.7"/>
-<circle class="sk-tunnel" cx="915" cy="339" r="1.7"/>
-<circle class="sk-portal-mouth" cx="915" cy="333" r="1.7"/>
-<circle class="sk-portal-mouth" cx="915" cy="327" r="1.7"/>
-<circle class="sk-portal-mouth" cx="915" cy="321" r="1.7"/>
-<circle class="sk-portal-out" cx="915" cy="315" r="1.7"/>
-<circle class="sk-body" cx="915" cy="309" r="1.7"/>
-<circle class="sk-body" cx="915" cy="303" r="1.7"/>
-<circle class="sk-rail" cx="921" cy="339" r="1.7"/>
-<circle class="sk-portal-out" cx="921" cy="333" r="1.7"/>
-<circle class="sk-portal-out" cx="921" cy="327" r="1.7"/>
-<circle class="sk-portal-out" cx="921" cy="321" r="1.7"/>
-<circle class="sk-portal-out" cx="921" cy="315" r="1.7"/>
-<circle class="sk-rail" cx="927" cy="339" r="1.7"/>
-<circle class="sk-jac" cx="927" cy="321" r="1.7"/>
-<circle class="sk-jac" cx="927" cy="315" r="1.7"/>
-<circle class="sk-jac-bloom" cx="927" cy="309" r="1.7"/>
-<circle class="sk-rail" cx="933" cy="339" r="1.7"/>
-<circle class="sk-jac" cx="933" cy="327" r="1.7"/>
-<circle class="sk-jac" cx="933" cy="321" r="1.7"/>
-<circle class="sk-jac" cx="933" cy="315" r="1.7"/>
-<circle class="sk-jac" cx="933" cy="309" r="1.7"/>
-<circle class="sk-jac-bloom" cx="933" cy="303" r="1.7"/>
-<circle class="sk-rail" cx="939" cy="339" r="1.7"/>
-<circle class="sk-trunk" cx="939" cy="333" r="1.7"/>
-<circle class="sk-jac-bloom" cx="939" cy="327" r="1.7"/>
-<circle class="sk-jac" cx="939" cy="321" r="1.7"/>
-<circle class="sk-jac" cx="939" cy="315" r="1.7"/>
-<circle class="sk-jac" cx="939" cy="309" r="1.7"/>
-<circle class="sk-jac-bloom" cx="939" cy="303" r="1.7"/>
+<circle class="sk-ground" cx="873" cy="339" r="1.7"/>
+<circle class="sk-ground" cx="879" cy="339" r="1.7"/>
+<circle class="sk-ground" cx="885" cy="339" r="1.7"/>
+<circle class="sk-ground" cx="891" cy="339" r="1.7"/>
+<circle class="sk-ground" cx="897" cy="339" r="1.7"/>
+<circle class="sk-ground" cx="903" cy="339" r="1.7"/>
+<circle class="sk-ground" cx="909" cy="339" r="1.7"/>
+<circle class="sk-ground" cx="915" cy="339" r="1.7"/>
+<circle class="sk-ground" cx="921" cy="339" r="1.7"/>
+<circle class="sk-ground" cx="927" cy="339" r="1.7"/>
+<circle class="sk-ground" cx="933" cy="339" r="1.7"/>
+<circle class="sk-portal-out" cx="933" cy="333" r="1.7"/>
+<circle class="sk-portal-out" cx="933" cy="327" r="1.7"/>
+<circle class="sk-portal-out" cx="933" cy="321" r="1.7"/>
+<circle class="sk-portal-out" cx="933" cy="315" r="1.7"/>
+<circle class="sk-ground" cx="939" cy="339" r="1.7"/>
+<circle class="sk-portal-mouth" cx="939" cy="333" r="1.7"/>
+<circle class="sk-portal-mouth" cx="939" cy="327" r="1.7"/>
+<circle class="sk-portal-mouth" cx="939" cy="321" r="1.7"/>
+<circle class="sk-portal-out" cx="939" cy="315" r="1.7"/>
 <circle class="sk-rail" cx="945" cy="339" r="1.7"/>
-<circle class="sk-jac" cx="945" cy="327" r="1.7"/>
-<circle class="sk-jac" cx="945" cy="321" r="1.7"/>
-<circle class="sk-jac-bloom" cx="945" cy="315" r="1.7"/>
-<circle class="sk-jac" cx="945" cy="309" r="1.7"/>
-<circle class="sk-jac" cx="945" cy="303" r="1.7"/>
+<circle class="sk-portal-out" cx="945" cy="333" r="1.7"/>
+<circle class="sk-portal-out" cx="945" cy="327" r="1.7"/>
+<circle class="sk-portal-out" cx="945" cy="321" r="1.7"/>
+<circle class="sk-portal-out" cx="945" cy="315" r="1.7"/>
 <circle class="sk-rail" cx="951" cy="339" r="1.7"/>
-<circle class="sk-jac-bloom" cx="951" cy="321" r="1.7"/>
-<circle class="sk-jac-bloom" cx="951" cy="315" r="1.7"/>
-<circle class="sk-jac" cx="951" cy="309" r="1.7"/>
 <circle class="sk-rail" cx="957" cy="339" r="1.7"/>
-<circle class="sk-jac" cx="957" cy="315" r="1.7"/>
 <circle class="sk-rail" cx="963" cy="339" r="1.7"/>
 <circle class="sk-rail" cx="969" cy="339" r="1.7"/>
 <circle class="sk-body" cx="969" cy="201" r="1.7"/>
@@ -3031,58 +2961,58 @@
 </g>
 </svg>
 <svg class="Skyline-layer sk-glow sk-glow-halo sk-glow-in" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
-<circle cx="861" cy="333" r="2.1"/>
-<circle cx="861" cy="327" r="2.1"/>
-<circle cx="861" cy="321" r="2.1"/>
-<circle cx="861" cy="315" r="2.1"/>
-<circle cx="885" cy="333" r="2.1"/>
-<circle cx="885" cy="327" r="2.1"/>
-<circle cx="885" cy="321" r="2.1"/>
-<circle cx="885" cy="315" r="2.1"/>
+<circle cx="849" cy="333" r="2.1"/>
+<circle cx="849" cy="327" r="2.1"/>
+<circle cx="849" cy="321" r="2.1"/>
+<circle cx="849" cy="315" r="2.1"/>
+<circle cx="873" cy="333" r="2.1"/>
+<circle cx="873" cy="327" r="2.1"/>
+<circle cx="873" cy="321" r="2.1"/>
+<circle cx="873" cy="315" r="2.1"/>
+<circle cx="855" cy="309" r="2.1"/>
+<circle cx="861" cy="309" r="2.1"/>
 <circle cx="867" cy="309" r="2.1"/>
-<circle cx="873" cy="309" r="2.1"/>
-<circle cx="879" cy="309" r="2.1"/>
 </svg>
 <svg class="Skyline-layer sk-glow sk-glow-core sk-glow-in" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
-<circle cx="873" cy="333" r="1.9"/>
-<circle cx="873" cy="327" r="1.9"/>
-<circle cx="873" cy="321" r="1.9"/>
+<circle cx="861" cy="333" r="1.9"/>
+<circle cx="861" cy="327" r="1.9"/>
+<circle cx="861" cy="321" r="1.9"/>
+<circle cx="855" cy="333" r="1.9"/>
+<circle cx="855" cy="327" r="1.9"/>
+<circle cx="855" cy="321" r="1.9"/>
 <circle cx="867" cy="333" r="1.9"/>
 <circle cx="867" cy="327" r="1.9"/>
 <circle cx="867" cy="321" r="1.9"/>
-<circle cx="879" cy="333" r="1.9"/>
-<circle cx="879" cy="327" r="1.9"/>
-<circle cx="879" cy="321" r="1.9"/>
+<circle cx="855" cy="315" r="1.9"/>
+<circle cx="861" cy="315" r="1.9"/>
 <circle cx="867" cy="315" r="1.9"/>
-<circle cx="873" cy="315" r="1.9"/>
-<circle cx="879" cy="315" r="1.9"/>
 </svg>
 <svg class="Skyline-layer sk-glow sk-glow-halo sk-glow-out" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
-<circle cx="903" cy="333" r="2.1"/>
-<circle cx="903" cy="327" r="2.1"/>
-<circle cx="903" cy="321" r="2.1"/>
-<circle cx="903" cy="315" r="2.1"/>
 <circle cx="927" cy="333" r="2.1"/>
 <circle cx="927" cy="327" r="2.1"/>
 <circle cx="927" cy="321" r="2.1"/>
 <circle cx="927" cy="315" r="2.1"/>
-<circle cx="909" cy="309" r="2.1"/>
-<circle cx="915" cy="309" r="2.1"/>
-<circle cx="921" cy="309" r="2.1"/>
+<circle cx="951" cy="333" r="2.1"/>
+<circle cx="951" cy="327" r="2.1"/>
+<circle cx="951" cy="321" r="2.1"/>
+<circle cx="951" cy="315" r="2.1"/>
+<circle cx="933" cy="309" r="2.1"/>
+<circle cx="939" cy="309" r="2.1"/>
+<circle cx="945" cy="309" r="2.1"/>
 </svg>
 <svg class="Skyline-layer sk-glow sk-glow-core sk-glow-out" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
-<circle cx="915" cy="333" r="1.9"/>
-<circle cx="915" cy="327" r="1.9"/>
-<circle cx="915" cy="321" r="1.9"/>
-<circle cx="909" cy="333" r="1.9"/>
-<circle cx="909" cy="327" r="1.9"/>
-<circle cx="909" cy="321" r="1.9"/>
-<circle cx="921" cy="333" r="1.9"/>
-<circle cx="921" cy="327" r="1.9"/>
-<circle cx="921" cy="321" r="1.9"/>
-<circle cx="909" cy="315" r="1.9"/>
-<circle cx="915" cy="315" r="1.9"/>
-<circle cx="921" cy="315" r="1.9"/>
+<circle cx="939" cy="333" r="1.9"/>
+<circle cx="939" cy="327" r="1.9"/>
+<circle cx="939" cy="321" r="1.9"/>
+<circle cx="933" cy="333" r="1.9"/>
+<circle cx="933" cy="327" r="1.9"/>
+<circle cx="933" cy="321" r="1.9"/>
+<circle cx="945" cy="333" r="1.9"/>
+<circle cx="945" cy="327" r="1.9"/>
+<circle cx="945" cy="321" r="1.9"/>
+<circle cx="933" cy="315" r="1.9"/>
+<circle cx="939" cy="315" r="1.9"/>
+<circle cx="945" cy="315" r="1.9"/>
 </svg>
 <div class="Skyline-clip sk-clip-west">
 <svg class="Skyline-layer sk-train sk-train--west" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
@@ -3143,59 +3073,59 @@
 </div>
 <div class="Skyline-clip sk-clip-east">
 <svg class="Skyline-layer sk-train sk-train--east" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
-<rect class="sk-train-bg" x="96" y="324" width="36" height="12"/>
-<circle class="sk-train-body" cx="99" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="105" cy="333" r="1.7"/>
-<circle class="sk-train-win" cx="105" cy="327" r="1.7"/>
-<circle class="sk-train-body" cx="111" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="111" cy="327" r="1.7"/>
-<circle class="sk-train-body" cx="117" cy="333" r="1.7"/>
-<circle class="sk-train-win" cx="117" cy="327" r="1.7"/>
-<circle class="sk-train-body" cx="123" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="123" cy="327" r="1.7"/>
-<circle class="sk-train-body" cx="129" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="129" cy="327" r="1.7"/>
-<circle class="sk-train-coupler" cx="135" cy="333" r="1.02"/>
-<rect class="sk-train-bg" x="138" y="324" width="36" height="12"/>
+<rect class="sk-train-bg" x="132" y="324" width="36" height="12"/>
+<circle class="sk-train-body" cx="135" cy="333" r="1.7"/>
 <circle class="sk-train-body" cx="141" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="141" cy="327" r="1.7"/>
+<circle class="sk-train-win" cx="141" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="147" cy="333" r="1.7"/>
-<circle class="sk-train-win" cx="147" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="147" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="153" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="153" cy="327" r="1.7"/>
+<circle class="sk-train-win" cx="153" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="159" cy="333" r="1.7"/>
-<circle class="sk-train-win" cx="159" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="159" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="165" cy="333" r="1.7"/>
 <circle class="sk-train-body" cx="165" cy="327" r="1.7"/>
-<circle class="sk-train-body" cx="171" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="171" cy="327" r="1.7"/>
-<circle class="sk-train-coupler" cx="177" cy="333" r="1.02"/>
-<rect class="sk-train-bg" x="180" y="324" width="36" height="12"/>
+<circle class="sk-train-coupler" cx="171" cy="333" r="1.02"/>
+<rect class="sk-train-bg" x="174" y="324" width="36" height="12"/>
+<circle class="sk-train-body" cx="177" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="177" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="183" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="183" cy="327" r="1.7"/>
+<circle class="sk-train-win" cx="183" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="189" cy="333" r="1.7"/>
-<circle class="sk-train-win" cx="189" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="189" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="195" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="195" cy="327" r="1.7"/>
+<circle class="sk-train-win" cx="195" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="201" cy="333" r="1.7"/>
-<circle class="sk-train-win" cx="201" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="201" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="207" cy="333" r="1.7"/>
 <circle class="sk-train-body" cx="207" cy="327" r="1.7"/>
-<circle class="sk-train-body" cx="213" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="213" cy="327" r="1.7"/>
-<circle class="sk-train-coupler" cx="219" cy="333" r="1.02"/>
-<rect class="sk-train-bg" x="222" y="324" width="36" height="12"/>
+<circle class="sk-train-coupler" cx="213" cy="333" r="1.02"/>
+<rect class="sk-train-bg" x="216" y="324" width="36" height="12"/>
+<circle class="sk-train-body" cx="219" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="219" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="225" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="225" cy="327" r="1.7"/>
+<circle class="sk-train-win" cx="225" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="231" cy="333" r="1.7"/>
-<circle class="sk-train-win" cx="231" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="231" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="237" cy="333" r="1.7"/>
-<circle class="sk-train-body" cx="237" cy="327" r="1.7"/>
+<circle class="sk-train-win" cx="237" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="243" cy="333" r="1.7"/>
-<circle class="sk-train-win" cx="243" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="243" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="249" cy="333" r="1.7"/>
 <circle class="sk-train-body" cx="249" cy="327" r="1.7"/>
-<circle class="sk-train-body" cx="255" cy="333" r="1.7"/>
+<circle class="sk-train-coupler" cx="255" cy="333" r="1.02"/>
+<rect class="sk-train-bg" x="258" y="324" width="36" height="12"/>
+<circle class="sk-train-body" cx="261" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="261" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="267" cy="333" r="1.7"/>
+<circle class="sk-train-win" cx="267" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="273" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="273" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="279" cy="333" r="1.7"/>
+<circle class="sk-train-win" cx="279" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="285" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="285" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="291" cy="333" r="1.7"/>
 </svg>
 </div>
 </div>

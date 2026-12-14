@@ -61,7 +61,6 @@ $portal-out: #ff8a24;  // orange portal (out of the tunnel)
   // the Gautrain
   .sk-ground     { fill: $hair; }
   .sk-rail       { fill: $haze; opacity: 0.6; }
-  .sk-tunnel     { fill: $azure; opacity: 0.45; }
   .sk-pier       { fill: lighten($hair, 12%); }
   .sk-train      { animation: sk-gautrain $sk-train-duration infinite; }
   // portals: blue going in, orange coming out
