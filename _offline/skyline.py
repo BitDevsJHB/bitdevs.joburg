@@ -3,8 +3,8 @@
 
 Joburg on the left, the Union Buildings in Pretoria on the right, and the
 Gautrain between them, all at street level: from Park Station by the Nelson
-Mandela Bridge, through the city, into a portal after the mine dump and out
-of another at the foot of the Union Buildings.
+Mandela Bridge, through the city, into a blue portal in the foot of the mine
+dump and out of an orange one at the foot of Meintjieskop.
 
 Also writes assets/css/_skyline-generated.scss: the step-by-step keyframes
 for the train, derived from the same geometry.
@@ -176,7 +176,7 @@ for x in range(196, 203):           # the curved colonnade between the towers
 # 0-1, in front of the city. Between the portals it is inside the tunnel.
 WEST, EAST = 22, 202            # train centre at each terminus
 TRAIN_LEN = 12
-PORTAL_IN, PORTAL_OUT = 172, 192
+PORTAL_IN, PORTAL_OUT = 161, 180   # under the mine dump; foot of the hill
 
 
 GAP = PORTAL_OUT - PORTAL_IN    # columns the tunnel skips
@@ -190,13 +190,28 @@ for x in range(COLS):
     put(x, -1, 'sk-ground')
 for x in range(WEST - TRAIN_LEN // 2, EAST + TRAIN_LEN // 2 + 1):
     put(x, -1, 'sk-tunnel' if in_tunnel(x) else 'sk-rail')
-for px in (PORTAL_IN, PORTAL_OUT):      # portals: an arch over the line
-    for y in range(0, 3):
-        put(px - 1, y, 'sk-portal')
-        put(px + 1, y, 'sk-portal')
-        put(px, y, 'sk-portal-mouth')
-    for x in (px - 1, px, px + 1):
-        put(x, 3, 'sk-portal')
+PORTALS = ((PORTAL_IN, 'in'), (PORTAL_OUT, 'out'))   # blue in, orange out
+
+
+def arch(px):
+    """Dots of a 3-wide arch over the line: (rim, mouth)."""
+    rim = [(px - 1, y) for y in range(3)] + [(px + 1, y) for y in range(3)] + \
+          [(x, 3) for x in (px - 1, px, px + 1)]
+    return rim, [(px, y) for y in range(3)]
+
+
+def halo(px):
+    """A ring of dots one step outside the arch."""
+    return [(px - 2, y) for y in range(4)] + [(px + 2, y) for y in range(4)] + \
+           [(x, 4) for x in (px - 1, px, px + 1)]
+
+
+for px, side in PORTALS:                # the arch, cut into the dump / hill
+    rim, mouth = arch(px)
+    for x, y in rim:
+        put(x, y, f'sk-portal-{side}')
+    for x, y in mouth:
+        put(x, y, 'sk-portal-mouth')
 
 # --- Highveld thunderstorm: lightning bolts -------------------------------
 # Each bolt is a jagged dot path from the top of the sky down to a target.
@@ -278,6 +293,18 @@ for i, pts in enumerate(bolts):
 # static wrappers; the trains inside them are composited layers.
 x0 = WEST - TRAIN_LEN // 2
 out.append('</svg>')
+
+# Portal glow: two composited layers per portal (the halo and the mouth),
+# pulsing out of step. Only their opacity animates, so the browser never
+# repaints the city for it. They sit under the train, which passes in front.
+for px, side in PORTALS:
+    rim, mouth = arch(px)
+    for part, pts in (('halo', halo(px)), ('core', mouth + rim)):
+        out.append(f'<svg class="Skyline-layer sk-glow sk-glow-{part} sk-glow-{side}" '
+                   f'aria-hidden="true" {SVG_OPEN}>')
+        for x, y in pts:
+            out.append(f'<circle cx="{cx(x):g}" cy="{cy(y):g}" r="{R + (0.4 if part == "halo" else 0.2):g}"/>')
+        out.append('</svg>')
 
 
 def train_svg(offset, extra_cls):
