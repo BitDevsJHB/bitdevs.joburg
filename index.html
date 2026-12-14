@@ -28,7 +28,7 @@ title: BitDevs JHB
 
 <section class="Section" aria-labelledby="formats">
   <p class="Eyebrow" id="formats">Formats</p>
-  <div class="Cards">
+  <div class="Cards Cards--two">
     <div class="Card">
       <p class="Card-glyph" aria-hidden="true">?!</p>
       <h2 class="Card-title">Socratic Seminar</h2>
@@ -39,10 +39,26 @@ title: BitDevs JHB
       <h2 class="Card-title">Whitepaper Club</h2>
       <p>A journal club. One person picks a paper or BIP and walks us through it, then everyone digs in. You don't need to be an expert to lead, just curious enough to read it closely.</p>
     </div>
+  </div>
+</section>
+
+<section class="Section" aria-labelledby="crypto">
+  <p class="Eyebrow" id="crypto">Things we argue about</p>
+  <div class="Cards">
     <div class="Card Card--curve">
       {% include curve.svg %}
       <h2 class="Card-title">y² = x³ + 7</h2>
       <p>secp256k1 over the integers mod 41. Every dot is a point on the curve. The real one uses a prime with 78 digits.</p>
+    </div>
+    <div class="Card Card--curve">
+      {% include shrincs.svg %}
+      <h2 class="Card-title">SHRINCS</h2>
+      <p>Hash-based post-quantum signatures proposed for Bitcoin, secured by SHA-256 alone. Sign with one leaf, then prove it with the sibling hashes up to the root. Stateful signatures start at 324 bytes, with a stateless fallback.</p>
+    </div>
+    <div class="Card Card--curve">
+      {% include p521.svg %}
+      <h2 class="Card-title">P-521</h2>
+      <p>NIST's biggest curve, over the Mersenne prime 2⁵²¹ − 1. In binary that's 521 ones, one dot each. Not Bitcoin's curve, but a good argument starter.</p>
     </div>
   </div>
 </section>

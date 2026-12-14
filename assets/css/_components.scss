@@ -233,6 +233,10 @@
   border-radius: 0.4rem;
   overflow: hidden;
 
+  &--two {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   @media (max-width: $mid-screen) {
     grid-template-columns: 1fr;
   }
@@ -280,6 +284,14 @@
 
   &-grid { fill: lighten($hair, 8%); }
   &-point { fill: $signal; }
+  &-sibling { fill: $azure; }
+
+  &-edge {
+    stroke: $hair;
+    stroke-width: 1.2;
+
+    &.is-path { stroke: $signal; }
+  }
 }
 
 // ---------- Event lists ----------
