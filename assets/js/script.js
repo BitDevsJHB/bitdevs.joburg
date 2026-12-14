@@ -32,19 +32,24 @@
   });
 
   // ------------------------------------------------------------------
-  // Toy miner: sha256d("BitDevs JHB" || nonce) until the hex starts 000.
+  // Toy miner: sha256d("BitDevs JHB" || nonce) until the hex starts 00.
+  // Not connected to Bitcoin. Kept deliberately light on visitors' devices:
+  // ~27 hashes/s, only while on screen, and it stops for good after a few
+  // blocks. Skipped entirely when the visitor has data saver on.
   // ------------------------------------------------------------------
   var rowsEl = document.querySelector('[data-miner]');
   var statusEl = document.querySelector('[data-miner-status]');
   var subtle = window.crypto && window.crypto.subtle;
   if (!rowsEl || !subtle || !window.TextEncoder) return;
+  if (navigator.connection && navigator.connection.saveData) return;
 
   var PREFIX = 'BitDevs JHB';
-  var TARGET = '000';
+  var TARGET = '00';          // ~1 in 256 hashes wins
   var MAX_ROWS = 10;
-  var HASHES_PER_TICK = 40;
-  var TICK_MS = 90;
+  var HASHES_PER_TICK = 4;
+  var TICK_MS = 150;          // => ~27 hashes per second
   var FOUND_PAUSE_MS = 3500;
+  var MAX_BLOCKS = 3;         // then stop for good (~30s of work in total)
 
   var enc = new TextEncoder();
   var nonce = Math.floor(Math.random() * 1e6);
@@ -53,6 +58,7 @@
   var visible = true;
   var timer = null;
   var busy = false;
+  var done = false;
 
   function hex(buf) {
     var out = '';
@@ -128,7 +134,7 @@
 
   function tick() {
     timer = null;
-    if (!visible || busy) return;
+    if (done || !visible || busy) return;
     busy = true;
     grind().then(function (r) {
       busy = false;
@@ -139,16 +145,23 @@
         setStatus('Block #' + blocks + ': nonce ' + r.n + ', ' +
           tries.toLocaleString() + ' hashes');
         tries = 0;
-        if (!reduceMotion) timer = setTimeout(tick, FOUND_PAUSE_MS);
+        if (blocks >= MAX_BLOCKS || reduceMotion) {
+          done = true;
+          if (blocks >= MAX_BLOCKS) {
+            setStatus('Mined ' + blocks + ' toy blocks, then stopped to save your battery.');
+          }
+          return;
+        }
+        timer = setTimeout(tick, FOUND_PAUSE_MS);
       } else {
         setStatus('Grinding… ' + tries.toLocaleString() + ' hashes tried');
-        timer = setTimeout(tick, reduceMotion ? 0 : TICK_MS);
+        timer = setTimeout(tick, TICK_MS);
       }
     });
   }
 
   function resume() {
-    if (visible && timer === null && !busy) tick();
+    if (!done && visible && timer === null && !busy) tick();
   }
 
   buildRows();
