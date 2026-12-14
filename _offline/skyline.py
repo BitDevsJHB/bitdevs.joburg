@@ -9,7 +9,7 @@ forbids them).
 """
 import random
 
-COLS, ROWS = 172, 44         # grid size in dots
+COLS, ROWS = 172, 56         # grid size in dots (top rows are sky for lightning)
 STEP = 6                     # px between dots
 R = 1.7                      # dot radius
 random.seed(2023)            # deterministic output
@@ -105,6 +105,36 @@ for y in range(7):
     for x in range(153 + y, 171 - y):
         put(x, y, 'sk-dump')
 
+# --- Highveld thunderstorm: lightning bolts -------------------------------
+# Each bolt is a jagged dot path from the top of the sky down to a target.
+# They live outside `grid` so they draw on top and can be animated as groups.
+bolts = []
+
+
+def bolt(target_x, y_end, branch_at=None, seed=0):
+    x = target_x
+    rnd = random.Random(seed)
+    main, fork = [], []
+    y = ROWS - 1
+    while y >= y_end:
+        main.append((x, y))
+        if branch_at and y == branch_at:
+            fx, fy = x, y
+            for _ in range(rnd.randrange(5, 8)):
+                fx += rnd.choice((1, 1, 2))
+                fy -= 1
+                fork.append((fx, fy))
+        x += rnd.choice((-1, 0, 1, 1)) if y % 2 else 0
+        y -= 1
+    # shift the whole bolt so its tip lands exactly on the target column
+    dx = target_x - main[-1][0]
+    bolts.append([(px + dx, py) for px, py in main + fork])
+
+
+bolt(72, 42, branch_at=50, seed=7)       # strikes the Hillbrow mast
+bolt(104, 35, seed=3)                    # hits the Carlton Centre roof
+bolt(160, 30, branch_at=46, seed=11)     # forks into the sky over the dump
+
 # --- render ----------------------------------------------------------------
 W, H = COLS * STEP, ROWS * STEP
 out = [
@@ -113,6 +143,10 @@ out = [
     '<title id="skyline-title">Johannesburg skyline in dots: the Nelson Mandela Bridge, '
     'Ponte City, the Hillbrow Tower, the Carlton Centre, the Sentech Tower and a mine dump</title>',
 ]
+# sky flashes sit behind everything, one per bolt
+for i in range(len(bolts)):
+    out.append(f'<rect class="sk-flash sk-strike{i}" x="0" y="0" width="{W}" height="{H}"/>')
+
 for (x, y), cls in sorted(grid.items(), key=lambda kv: (kv[0][0], kv[0][1])):
     cx = x * STEP + STEP / 2
     cy = H - (y * STEP + STEP / 2)
@@ -125,6 +159,12 @@ for i in range(3):
     out.append(f'<rect class="sk-block sk-block{i}" x="{2 * STEP}" y="{deck_y - 2:g}" '
                f'width="{STEP - 1}" height="{STEP - 1}" rx="1"/>')
 out.append('</g>')
+
+for i, pts in enumerate(bolts):
+    out.append(f'<g class="sk-bolt sk-strike{i}">')
+    for x, y in pts:
+        out.append(f'<circle cx="{x * STEP + STEP / 2:g}" cy="{H - (y * STEP + STEP / 2):g}" r="{R + 0.3:g}"/>')
+    out.append('</g>')
 out.append('</svg>')
 
 with open('_includes/skyline.svg', 'w') as f:

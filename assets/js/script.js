@@ -69,19 +69,36 @@
       .then(hex);
   }
 
+  // Ten fixed rows whose text is rewritten in place. Inserting new <li>s
+  // would push the others down, which browsers count as layout shift.
+  var rows = [];
+  var history = [];
+
+  function buildRows() {
+    rowsEl.textContent = '';
+    for (var i = 0; i < MAX_ROWS; i++) {
+      var li = document.createElement('li');
+      var a = document.createElement('span');
+      a.className = 'Miner-nonce';
+      var b = document.createElement('span');
+      b.className = 'Miner-hash';
+      li.appendChild(a);
+      li.appendChild(b);
+      rowsEl.appendChild(li);
+      rows.push({ li: li, nonce: a, hash: b });
+    }
+  }
+
   function addRow(n, hash, found) {
-    var li = document.createElement('li');
-    if (found) li.className = 'is-found';
-    var a = document.createElement('span');
-    a.className = 'Miner-nonce';
-    a.textContent = String(n);
-    var b = document.createElement('span');
-    b.className = 'Miner-hash';
-    b.textContent = hash;
-    li.appendChild(a);
-    li.appendChild(b);
-    rowsEl.insertBefore(li, rowsEl.firstChild);
-    while (rowsEl.children.length > MAX_ROWS) rowsEl.removeChild(rowsEl.lastChild);
+    history.unshift({ n: n, h: hash, found: found });
+    if (history.length > MAX_ROWS) history.pop();
+    for (var i = 0; i < MAX_ROWS; i++) {
+      var r = rows[i];
+      var e = history[i];
+      r.li.className = e && e.found ? 'is-found' : '';
+      r.nonce.textContent = e ? String(e.n) : '';
+      r.hash.textContent = e ? e.h : '';
+    }
   }
 
   function setStatus(text) {
@@ -119,8 +136,8 @@
       if (r.found || !reduceMotion) addRow(r.n, r.h, r.found);
       if (r.found) {
         blocks++;
-        setStatus('Found nonce ' + r.n + ' after ' + tries.toLocaleString() +
-          ' hashes. Blocks this visit: ' + blocks + '.');
+        setStatus('Block #' + blocks + ' found: nonce ' + r.n + ' after ' +
+          tries.toLocaleString() + ' hashes');
         tries = 0;
         if (!reduceMotion) timer = setTimeout(tick, FOUND_PAUSE_MS);
       } else {
@@ -134,7 +151,7 @@
     if (visible && timer === null && !busy) tick();
   }
 
-  rowsEl.textContent = '';
+  buildRows();
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(function (entries) {
       visible = entries[0].isIntersecting && !document.hidden;
