@@ -204,9 +204,9 @@ def tower(cx):
 
 # Jacarandas: Pretoria is the Jacaranda City. Each tree is a trunk and a
 # round purple canopy, standing on the hillside where there is one.
-def jacaranda(x0, r, seed):
+def jacaranda(x0, r, seed, base=None):
     rnd = random.Random(seed)
-    base = hill(x0)
+    base = hill(x0) if base is None else base
     trunk = 2 if r < 3 else 3
     for y in range(base, base + trunk):
         put(x0, y, 'sk-trunk')
@@ -217,7 +217,6 @@ def jacaranda(x0, r, seed):
                 put(x, y, 'sk-jac-bloom' if rnd.random() < 0.3 else 'sk-jac')
 
 
-jacaranda(219, 2, 4)
 
 plinth(183, 215)
 wing(183, 192)
@@ -227,6 +226,15 @@ tower(204)
 for x in range(196, 203):           # the curved colonnade between the towers
     for y in range(ub, ub + 4):
         put(x, y, 'sk-sand' if y == ub + 3 or x % 2 == 0 else 'sk-plinth')
+
+# Jacarandas, drawn last so they stand in front of the hills: at the foot of
+# the monument hill, in the Union Buildings' terraced gardens (small, below
+# the building), and at the right edge.
+jacaranda(168, 2, 1, base=0)
+jacaranda(179, 2, 2, base=0)
+for n, x in enumerate((186, 192, 200, 208, 213)):
+    jacaranda(x, 1, 10 + n, base=2)
+jacaranda(219, 2, 4)
 
 # --- the Gautrain line ----------------------------------------------------
 # One level all the way: the rails sit on row -1 and the train rides on rows
