@@ -175,7 +175,8 @@ for x in range(196, 203):           # the curved colonnade between the towers
 # One level all the way: the rails sit on row -1 and the train rides on rows
 # 0-1, in front of the city. Between the portals it is inside the tunnel.
 WEST, EAST = 22, 202            # train centre at each terminus
-TRAIN_LEN = 12
+CARS, CAR_LEN = 4, 6             # a four-car Gautrain set
+TRAIN_LEN = CARS * CAR_LEN + CARS - 1   # one-dot coupler gaps
 PORTAL_IN, PORTAL_OUT = 161, 180   # under the mine dump; foot of the hill
 
 
@@ -308,15 +309,22 @@ for px, side in PORTALS:
 
 
 def train_svg(offset, extra_cls):
-    o = [f'<svg class="Skyline-layer sk-train {extra_cls}" aria-hidden="true" {SVG_OPEN}>',
-         f'<rect class="sk-train-bg" x="{(x0 + offset) * STEP:g}" y="{cy(1) - STEP / 2:g}" '
-         f'width="{TRAIN_LEN * STEP:g}" height="{2 * STEP:g}"/>']
-    for i in range(TRAIN_LEN):
-        x = x0 + offset + i
-        o.append(f'<circle class="sk-train-body" cx="{cx(x):g}" cy="{cy(0):g}" r="{R}"/>')
-        if 0 < i < TRAIN_LEN - 1:
-            win = 'sk-train-win' if i % 2 else 'sk-train-body'
-            o.append(f'<circle class="{win}" cx="{cx(x):g}" cy="{cy(1):g}" r="{R}"/>')
+    o = [f'<svg class="Skyline-layer sk-train {extra_cls}" aria-hidden="true" {SVG_OPEN}>']
+    for car in range(CARS):
+        start = x0 + offset + car * (CAR_LEN + 1)
+        o.append(f'<rect class="sk-train-bg" x="{start * STEP:g}" y="{cy(1) - STEP / 2:g}" '
+                 f'width="{CAR_LEN * STEP:g}" height="{2 * STEP:g}"/>')
+        for i in range(CAR_LEN):
+            x = start + i
+            o.append(f'<circle class="sk-train-body" cx="{cx(x):g}" cy="{cy(0):g}" r="{R}"/>')
+            # the end cars get a sloped cab nose: no top dot at the very end
+            nose = (car == 0 and i == 0) or (car == CARS - 1 and i == CAR_LEN - 1)
+            if not nose:
+                win = 'sk-train-win' if 0 < i < CAR_LEN - 1 and i % 2 else 'sk-train-body'
+                o.append(f'<circle class="{win}" cx="{cx(x):g}" cy="{cy(1):g}" r="{R}"/>')
+        if car < CARS - 1:                      # coupler between cars
+            x = start + CAR_LEN
+            o.append(f'<circle class="sk-train-coupler" cx="{cx(x):g}" cy="{cy(0):g}" r="{R * 0.6:g}"/>')
     o.append('</svg>')
     return o
 
