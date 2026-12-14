@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Generate _includes/skyline.svg: a dot-matrix Johannesburg skyline.
+"""Generate _includes/skyline.svg: a dot-matrix Johannesburg-Pretoria skyline.
+
+Joburg on the left, the Union Buildings in Pretoria on the right, and the
+Gautrain shuttling between them along the bottom.
 
 Run from the repo root:  python3 _offline/skyline.py
 
@@ -9,7 +12,8 @@ forbids them).
 """
 import random
 
-COLS, ROWS = 172, 56         # grid size in dots (top rows are sky for lightning)
+COLS, ROWS = 222, 56         # grid size in dots (top rows are sky for lightning)
+GROUND = 1                   # extra row under the city for the Gautrain rail
 STEP = 6                     # px between dots
 R = 1.7                      # dot radius
 random.seed(2023)            # deterministic output
@@ -105,6 +109,47 @@ for y in range(7):
     for x in range(153 + y, 171 - y):
         put(x, y, 'sk-dump')
 
+# --- Pretoria: the Union Buildings on Meintjieskop -------------------------
+import math
+for x in range(174, COLS):          # the hill, with terraced gardens
+    h = round(7 * math.sin(math.pi * (x - 173) / (COLS - 173)))
+    for y in range(h):
+        put(x, y, 'sk-hill')
+
+ub = 6                               # base of the building, on the hilltop
+
+
+def wing(x0, x1):
+    """Long sandstone wing: windows, with a red tiled roof line."""
+    for x in range(x0, x1 + 1):
+        for y in range(ub, ub + 6):
+            if y == ub + 5:
+                put(x, y, 'sk-roof')
+            elif y in (ub + 1, ub + 3) and x not in (x0, x1) and (x - x0) % 2:
+                put(x, y, 'sk-lit')
+            else:
+                put(x, y, 'sk-sand')
+
+
+def tower(cx):
+    """Square tower topped with a cupola and finial."""
+    for y in range(ub, ub + 13):
+        for x in (cx - 1, cx, cx + 1):
+            put(x, y, 'sk-lit' if x == cx and y % 3 == 1 else 'sk-sand')
+    for x in (cx - 1, cx, cx + 1):
+        put(x, ub + 13, 'sk-roof')
+    put(cx, ub + 14, 'sk-roof')
+    put(cx, ub + 15, 'sk-sand')
+
+
+wing(183, 192)
+wing(206, 215)
+tower(194)
+tower(204)
+for x in range(196, 203):           # the curved colonnade between the towers
+    for y in range(ub, ub + 4):
+        put(x, y, 'sk-sand' if y == ub + 3 or x % 2 == 0 else 'sk-hill')
+
 # --- Highveld thunderstorm: lightning bolts -------------------------------
 # Each bolt is a jagged dot path from the top of the sky down to a target.
 # They live outside `grid` so they draw on top and can be animated as groups.
@@ -136,20 +181,34 @@ bolt(104, 35, seed=3)                    # hits the Carlton Centre roof
 bolt(160, 30, branch_at=46, seed=11)     # forks into the sky over the dump
 
 # --- render ----------------------------------------------------------------
-W, H = COLS * STEP, ROWS * STEP
+W, H = COLS * STEP, (ROWS + GROUND) * STEP
+
+
+def cy(y):
+    """Row y (0 = city ground level) to an SVG y coordinate."""
+    return H - ((y + GROUND) * STEP + STEP / 2)
+
+
+def cx(x):
+    return x * STEP + STEP / 2
+
+
 out = [
     f'<svg class="Skyline" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax meet" '
     'role="img" aria-labelledby="skyline-title" xmlns="http://www.w3.org/2000/svg">',
-    '<title id="skyline-title">Johannesburg skyline in dots: the Nelson Mandela Bridge, '
-    'Ponte City, the Hillbrow Tower, the Carlton Centre, the Sentech Tower and a mine dump</title>',
+    '<title id="skyline-title">Johannesburg and Pretoria in dots: the Nelson Mandela Bridge, '
+    'Ponte City, the Hillbrow Tower, the Carlton Centre, the Sentech Tower, a mine dump and '
+    'the Union Buildings, with the Gautrain running between them</title>',
 ]
 for (x, y), cls in sorted(grid.items(), key=lambda kv: (kv[0][0], kv[0][1])):
-    cx = x * STEP + STEP / 2
-    cy = H - (y * STEP + STEP / 2)
-    out.append(f'<circle class="{cls}" cx="{cx:g}" cy="{cy:g}" r="{R}"/>')
+    out.append(f'<circle class="{cls}" cx="{cx(x):g}" cy="{cy(y):g}" r="{R}"/>')
+
+# the Gautrain rail along the bottom of both cities
+for x in range(COLS):
+    out.append(f'<circle class="sk-rail" cx="{cx(x):g}" cy="{cy(-1):g}" r="{R}"/>')
 
 # blocks crossing the bridge deck (animated in CSS)
-deck_y = H - (deck * STEP + STEP / 2) - STEP
+deck_y = cy(deck) - STEP
 out.append('<g class="sk-blocks">')
 for i in range(3):
     out.append(f'<rect class="sk-block sk-block{i}" x="{2 * STEP}" y="{deck_y - 2:g}" '
@@ -159,9 +218,26 @@ out.append('</g>')
 for i, pts in enumerate(bolts):
     out.append(f'<g class="sk-bolt sk-strike{i}">')
     for x, y in pts:
-        out.append(f'<circle cx="{x * STEP + STEP / 2:g}" cy="{H - (y * STEP + STEP / 2):g}" r="{R + 0.3:g}"/>')
+        out.append(f'<circle cx="{cx(x):g}" cy="{cy(y):g}" r="{R + 0.3:g}"/>')
     out.append('</g>')
+
+# The Gautrain: a gold train that shuttles from the Joburg CBD to Pretoria
+# and back. It sits on the rail, in front of the buildings, and the CSS
+# moves it in whole-dot steps so it stays on the grid.
+TRAIN_X, TRAIN_LEN = 90, 12
+TRAIN_TRAVEL = (182 - TRAIN_X) * STEP     # px; must match $sk-train-travel
+out.append('<g class="sk-train">')
+out.append(f'<rect class="sk-train-bg" x="{TRAIN_X * STEP:g}" y="{cy(1) - STEP / 2:g}" '
+           f'width="{TRAIN_LEN * STEP:g}" height="{2 * STEP:g}"/>')
+for i in range(TRAIN_LEN):
+    x = TRAIN_X + i
+    out.append(f'<circle class="sk-train-body" cx="{cx(x):g}" cy="{cy(0):g}" r="{R}"/>')
+    if 0 < i < TRAIN_LEN - 1:
+        win = 'sk-train-win' if i % 2 else 'sk-train-body'
+        out.append(f'<circle class="{win}" cx="{cx(x):g}" cy="{cy(1):g}" r="{R}"/>')
+out.append('</g>')
 out.append('</svg>')
+print(f'train travel: {TRAIN_TRAVEL}px over {TRAIN_TRAVEL // STEP} dots')
 
 with open('_includes/skyline.svg', 'w') as f:
     f.write('\n'.join(out) + '\n')
