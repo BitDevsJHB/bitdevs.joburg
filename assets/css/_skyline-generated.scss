@@ -3,15 +3,15 @@
 $sk-train-duration: 18s;
 
 // Each train copy is only visible on its own side of the tunnel.
-.Skyline .sk-clip-west { clip-path: inset(0 27.4775% 0 0); }
-.Skyline .sk-clip-east { clip-path: inset(0 0 0 81.0811%); }
+.Skyline .sk-clip-west { clip-path: inset(0 34.6847% 0 0); }
+.Skyline .sk-clip-east { clip-path: inset(0 0 0 68.4685%); }
 
 // Park Station -> portal ... portal -> Union Buildings, and back, one dot per step.
 @keyframes sk-gautrain {
   0% { transform: translateX(0); animation-timing-function: steps(1, end); }
-  12.000% { transform: translateX(0); animation-timing-function: steps(161, end); }
-  38.000% { transform: translateX(72.5225%); animation-timing-function: steps(1, end); }
-  62.000% { transform: translateX(72.5225%); animation-timing-function: steps(161, end); }
+  12.000% { transform: translateX(0); animation-timing-function: steps(173, end); }
+  38.000% { transform: translateX(77.9279%); animation-timing-function: steps(1, end); }
+  62.000% { transform: translateX(77.9279%); animation-timing-function: steps(173, end); }
   88.000% { transform: translateX(0); }
   100% { transform: translateX(0); }
 }

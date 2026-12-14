@@ -43,7 +43,9 @@ $portal-out: #ff8a24;  // orange portal (out of the tunnel)
   .sk-deck   { fill: $haze; }
   .sk-cable  { fill: $azure; opacity: 0.7; }
   .sk-mast   { fill: $haze; }
-  .sk-dump   { fill: darken($signal-rule, 22%); }
+  .sk-trunk      { fill: #6b5540; }
+  .sk-jac        { fill: #8a6cc9; }
+  .sk-jac-bloom  { fill: #c2a8ff; }
   .sk-crown  { fill: $signal; opacity: 0.25; animation: sk-chase 1.8s linear infinite; }
   .sk-win    { fill: $signal; animation: sk-twinkle 6s ease-in-out infinite; }
   .sk-beacon { fill: #ff5d47; animation: sk-blink 2s steps(1, end) infinite; }

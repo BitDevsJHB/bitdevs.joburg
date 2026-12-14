@@ -3,8 +3,9 @@
 
 Joburg on the left, the Union Buildings in Pretoria on the right, and the
 Gautrain between them, all at street level: from Park Station by the Nelson
-Mandela Bridge, through the city, into a blue portal in the foot of the mine
-dump and out of an orange one at the foot of Meintjieskop.
+Mandela Bridge, through the city, into a blue portal after the Sentech Tower
+and out of an orange one in Pretoria, past the Lukasrand Tower and the
+jacarandas to the Union Buildings.
 
 Also writes assets/css/_skyline-generated.scss: the step-by-step keyframes
 for the train, derived from the same geometry.
@@ -109,13 +110,25 @@ for y in range(30, 33):
         put(x, y, 'sk-lit')
 put(sx, 38, 'sk-beacon sk-beacon--late')
 
-# --- mine dump: the flat-topped gold tailings heap -------------------------
-for y in range(7):
-    for x in range(153 + y, 171 - y):
-        put(x, y, 'sk-dump')
-
-# --- Pretoria: the Union Buildings on Meintjieskop -------------------------
+# --- Pretoria ---------------------------------------------------------------
 import math
+
+# Lukasrand Tower: a braced shaft of three concrete columns, a boxy head with
+# the observation deck, and an antenna on top.
+lx = 163
+for y in range(0, 22):
+    put(lx - 1, y, 'sk-body')
+    put(lx + 1, y, 'sk-body')
+    if y % 3 == 0:
+        put(lx, y, 'sk-body')
+for y in range(22, 27):
+    for x in range(lx - 2, lx + 3):
+        put(x, y, 'sk-lit' if y in (23, 25) and x != lx else 'sk-body')
+for x in (lx - 1, lx, lx + 1):
+    put(x, 27, 'sk-body')
+for y in range(28, 32):
+    put(lx, y, 'sk-mast')
+put(lx, 32, 'sk-beacon')
 
 
 def hill(x):
@@ -162,6 +175,26 @@ def tower(cx):
     put(cx, ub + 15, 'sk-sand')
 
 
+# Jacarandas: Pretoria is the Jacaranda City. Each tree is a trunk and a
+# round purple canopy, standing on the hillside where there is one.
+def jacaranda(x0, r, seed):
+    rnd = random.Random(seed)
+    base = hill(x0)
+    trunk = 2 if r < 3 else 3
+    for y in range(base, base + trunk):
+        put(x0, y, 'sk-trunk')
+    cy0 = base + trunk + r - 1
+    for x in range(x0 - r - 1, x0 + r + 2):
+        for y in range(cy0 - r, cy0 + r + 1):
+            if (x - x0) ** 2 / (r + 1.2) ** 2 + (y - cy0) ** 2 / (r + 0.3) ** 2 <= 1:
+                put(x, y, 'sk-jac-bloom' if rnd.random() < 0.3 else 'sk-jac')
+
+
+jacaranda(156, 2, 1)
+jacaranda(170, 3, 2)
+jacaranda(178, 2, 3)
+jacaranda(219, 2, 4)
+
 plinth(183, 215)
 wing(183, 192)
 wing(206, 215)
@@ -177,7 +210,7 @@ for x in range(196, 203):           # the curved colonnade between the towers
 WEST, EAST = 22, 202            # train centre at each terminus
 CARS, CAR_LEN = 4, 6             # a four-car Gautrain set
 TRAIN_LEN = CARS * CAR_LEN + CARS - 1   # one-dot coupler gaps
-PORTAL_IN, PORTAL_OUT = 161, 180   # under the mine dump; foot of the hill
+PORTAL_IN, PORTAL_OUT = 145, 152   # after the Sentech Tower; Pretoria
 
 
 GAP = PORTAL_OUT - PORTAL_IN    # columns the tunnel skips
@@ -207,7 +240,7 @@ def halo(px):
            [(x, 4) for x in (px - 1, px, px + 1)]
 
 
-for px, side in PORTALS:                # the arch, cut into the dump / hill
+for px, side in PORTALS:                # the arch over the line
     rim, mouth = arch(px)
     for x, y in rim:
         put(x, y, f'sk-portal-{side}')
@@ -242,7 +275,7 @@ def bolt(target_x, y_end, branch_at=None, seed=0):
 
 bolt(72, 42, branch_at=50, seed=7)       # strikes the Hillbrow mast
 bolt(104, 35, seed=3)                    # hits the Carlton Centre roof
-bolt(160, 30, branch_at=46, seed=11)     # forks into the sky over the dump
+bolt(163, 33, branch_at=46, seed=11)     # strikes the Lukasrand antenna
 
 # --- render ----------------------------------------------------------------
 W, H = COLS * STEP, (ROWS + GROUND) * STEP
@@ -266,8 +299,8 @@ out = [
     '<div class="Skyline">',
     f'<svg class="Skyline-base" role="img" aria-labelledby="skyline-title" {SVG_OPEN}>',
     '<title id="skyline-title">Johannesburg and Pretoria in dots: the Nelson Mandela Bridge, '
-    'Ponte City, the Hillbrow Tower, the Carlton Centre, the Sentech Tower, a mine dump and '
-    'the Union Buildings, with the Gautrain running between them</title>',
+    'Ponte City, the Hillbrow Tower, the Carlton Centre, the Sentech Tower, the Lukasrand Tower, '
+    'jacaranda trees and the Union Buildings, with the Gautrain running between them</title>',
 ]
 
 for (x, y), cls in sorted(grid.items(), key=lambda kv: (kv[0][0], kv[0][1])):
