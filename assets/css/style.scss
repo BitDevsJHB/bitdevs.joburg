@@ -14,6 +14,7 @@ $mist: #eef2f8;      // body text
 $azure: #5f8fc2;     // secondary accent
 $signal: #ffb547;    // primary accent
 $signal-ink: #1f1300;
+$signal-rule: #cf8e2e;  // deep amber
 
 // Breakpoints
 $small-screen: 480px;
@@ -26,3 +27,4 @@ $mid-screen: 768px;
 @import './footer';
 @import './components';
 @import './post';
+@import './skyline';
