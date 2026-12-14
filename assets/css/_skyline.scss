@@ -71,6 +71,9 @@ $portal-out: #ff8a24;  // orange portal (out of the tunnel)
   .sk-portal-mouth { fill: $deep; }
 
   .sk-glow       { opacity: 0.6; will-change: opacity; }
+  .sk-arc        { opacity: 0; will-change: opacity; }
+  .sk-arc-in     { fill: lighten($portal-in, 15%); }
+  .sk-arc-out    { fill: lighten($portal-out, 12%); }
   .sk-glow-in    { fill: $portal-in; }
   .sk-glow-out   { fill: $portal-out; }
   .sk-glow-halo  { animation: sk-glow-halo 2.6s ease-in-out infinite; }

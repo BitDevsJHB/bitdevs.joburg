@@ -2280,6 +2280,7 @@
 <circle class="sk-hill" cx="1011" cy="309" r="1.7"/>
 <circle class="sk-hill" cx="1011" cy="303" r="1.7"/>
 <circle class="sk-hill" cx="1011" cy="297" r="1.7"/>
+<circle class="sk-granite" cx="1011" cy="279" r="1.7"/>
 <circle class="sk-rail" cx="1017" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1017" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1017" cy="327" r="1.7"/>
@@ -2291,6 +2292,8 @@
 <circle class="sk-hill" cx="1017" cy="291" r="1.7"/>
 <circle class="sk-hill" cx="1017" cy="285" r="1.7"/>
 <circle class="sk-granite-dark" cx="1017" cy="279" r="1.7"/>
+<circle class="sk-granite" cx="1017" cy="273" r="1.7"/>
+<circle class="sk-granite" cx="1017" cy="267" r="1.7"/>
 <circle class="sk-rail" cx="1023" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1023" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1023" cy="327" r="1.7"/>
@@ -2328,6 +2331,8 @@
 <circle class="sk-granite" cx="1029" cy="249" r="1.7"/>
 <circle class="sk-granite" cx="1029" cy="243" r="1.7"/>
 <circle class="sk-granite" cx="1029" cy="237" r="1.7"/>
+<circle class="sk-granite" cx="1029" cy="231" r="1.7"/>
+<circle class="sk-granite" cx="1029" cy="225" r="1.7"/>
 <circle class="sk-rail" cx="1035" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1035" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1035" cy="327" r="1.7"/>
@@ -2347,6 +2352,7 @@
 <circle class="sk-granite" cx="1035" cy="243" r="1.7"/>
 <circle class="sk-granite" cx="1035" cy="237" r="1.7"/>
 <circle class="sk-granite" cx="1035" cy="231" r="1.7"/>
+<circle class="sk-granite" cx="1035" cy="225" r="1.7"/>
 <circle class="sk-rail" cx="1041" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1041" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1041" cy="327" r="1.7"/>
@@ -2358,15 +2364,16 @@
 <circle class="sk-hill" cx="1041" cy="291" r="1.7"/>
 <circle class="sk-hill" cx="1041" cy="285" r="1.7"/>
 <circle class="sk-granite-dark" cx="1041" cy="279" r="1.7"/>
-<circle class="sk-granite-dark" cx="1041" cy="273" r="1.7"/>
+<circle class="sk-granite" cx="1041" cy="273" r="1.7"/>
 <circle class="sk-granite-dark" cx="1041" cy="267" r="1.7"/>
 <circle class="sk-granite-dark" cx="1041" cy="261" r="1.7"/>
 <circle class="sk-granite-dark" cx="1041" cy="255" r="1.7"/>
 <circle class="sk-granite-dark" cx="1041" cy="249" r="1.7"/>
-<circle class="sk-granite" cx="1041" cy="243" r="1.7"/>
+<circle class="sk-granite-dark" cx="1041" cy="243" r="1.7"/>
 <circle class="sk-granite" cx="1041" cy="237" r="1.7"/>
 <circle class="sk-granite" cx="1041" cy="231" r="1.7"/>
 <circle class="sk-granite" cx="1041" cy="225" r="1.7"/>
+<circle class="sk-granite" cx="1041" cy="219" r="1.7"/>
 <circle class="sk-rail" cx="1047" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1047" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1047" cy="327" r="1.7"/>
@@ -2378,15 +2385,16 @@
 <circle class="sk-hill" cx="1047" cy="291" r="1.7"/>
 <circle class="sk-hill" cx="1047" cy="285" r="1.7"/>
 <circle class="sk-granite" cx="1047" cy="279" r="1.7"/>
-<circle class="sk-granite-dark" cx="1047" cy="273" r="1.7"/>
+<circle class="sk-granite" cx="1047" cy="273" r="1.7"/>
 <circle class="sk-granite-dark" cx="1047" cy="267" r="1.7"/>
 <circle class="sk-granite-dark" cx="1047" cy="261" r="1.7"/>
 <circle class="sk-granite-dark" cx="1047" cy="255" r="1.7"/>
 <circle class="sk-granite-dark" cx="1047" cy="249" r="1.7"/>
 <circle class="sk-granite-dark" cx="1047" cy="243" r="1.7"/>
-<circle class="sk-granite" cx="1047" cy="237" r="1.7"/>
+<circle class="sk-granite-dark" cx="1047" cy="237" r="1.7"/>
 <circle class="sk-granite" cx="1047" cy="231" r="1.7"/>
 <circle class="sk-granite" cx="1047" cy="225" r="1.7"/>
+<circle class="sk-granite" cx="1047" cy="219" r="1.7"/>
 <circle class="sk-rail" cx="1053" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1053" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1053" cy="327" r="1.7"/>
@@ -2398,15 +2406,16 @@
 <circle class="sk-hill" cx="1053" cy="291" r="1.7"/>
 <circle class="sk-hill" cx="1053" cy="285" r="1.7"/>
 <circle class="sk-granite-dark" cx="1053" cy="279" r="1.7"/>
-<circle class="sk-granite-dark" cx="1053" cy="273" r="1.7"/>
+<circle class="sk-granite" cx="1053" cy="273" r="1.7"/>
 <circle class="sk-granite-dark" cx="1053" cy="267" r="1.7"/>
 <circle class="sk-granite-dark" cx="1053" cy="261" r="1.7"/>
 <circle class="sk-granite-dark" cx="1053" cy="255" r="1.7"/>
 <circle class="sk-granite-dark" cx="1053" cy="249" r="1.7"/>
-<circle class="sk-granite" cx="1053" cy="243" r="1.7"/>
+<circle class="sk-granite-dark" cx="1053" cy="243" r="1.7"/>
 <circle class="sk-granite" cx="1053" cy="237" r="1.7"/>
 <circle class="sk-granite" cx="1053" cy="231" r="1.7"/>
 <circle class="sk-granite" cx="1053" cy="225" r="1.7"/>
+<circle class="sk-granite" cx="1053" cy="219" r="1.7"/>
 <circle class="sk-rail" cx="1059" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1059" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1059" cy="327" r="1.7"/>
@@ -2426,6 +2435,7 @@
 <circle class="sk-granite" cx="1059" cy="243" r="1.7"/>
 <circle class="sk-granite" cx="1059" cy="237" r="1.7"/>
 <circle class="sk-granite" cx="1059" cy="231" r="1.7"/>
+<circle class="sk-granite" cx="1059" cy="225" r="1.7"/>
 <circle class="sk-rail" cx="1065" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1065" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1065" cy="327" r="1.7"/>
@@ -2444,6 +2454,8 @@
 <circle class="sk-granite" cx="1065" cy="249" r="1.7"/>
 <circle class="sk-granite" cx="1065" cy="243" r="1.7"/>
 <circle class="sk-granite" cx="1065" cy="237" r="1.7"/>
+<circle class="sk-granite" cx="1065" cy="231" r="1.7"/>
+<circle class="sk-granite" cx="1065" cy="225" r="1.7"/>
 <circle class="sk-rail" cx="1071" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1071" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1071" cy="327" r="1.7"/>
@@ -2474,6 +2486,8 @@
 <circle class="sk-hill" cx="1077" cy="291" r="1.7"/>
 <circle class="sk-hill" cx="1077" cy="285" r="1.7"/>
 <circle class="sk-granite-dark" cx="1077" cy="279" r="1.7"/>
+<circle class="sk-granite" cx="1077" cy="273" r="1.7"/>
+<circle class="sk-granite" cx="1077" cy="267" r="1.7"/>
 <circle class="sk-rail" cx="1083" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1083" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1083" cy="327" r="1.7"/>
@@ -2482,6 +2496,7 @@
 <circle class="sk-hill" cx="1083" cy="309" r="1.7"/>
 <circle class="sk-hill" cx="1083" cy="303" r="1.7"/>
 <circle class="sk-hill" cx="1083" cy="297" r="1.7"/>
+<circle class="sk-granite" cx="1083" cy="279" r="1.7"/>
 <circle class="sk-rail" cx="1089" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1089" cy="333" r="1.7"/>
 <circle class="sk-hill" cx="1089" cy="327" r="1.7"/>
@@ -3252,4 +3267,131 @@
 <circle class="sk-train-body" cx="237" cy="333" r="1.7"/>
 </svg>
 </div>
+<svg class="Skyline-layer sk-arc sk-arc0 sk-arc-in" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+<circle cx="873" cy="327" r="1.7"/>
+<circle cx="879" cy="327" r="1.7"/>
+<circle cx="885" cy="327" r="1.7"/>
+<circle cx="885" cy="321" r="1.7"/>
+<circle cx="885" cy="315" r="1.7"/>
+<circle cx="891" cy="321" r="1.7"/>
+<circle cx="891" cy="315" r="1.7"/>
+<circle cx="897" cy="321" r="1.7"/>
+<circle cx="897" cy="315" r="1.7"/>
+<circle cx="903" cy="315" r="1.7"/>
+<circle cx="909" cy="315" r="1.7"/>
+<circle cx="909" cy="309" r="1.7"/>
+<circle cx="915" cy="315" r="1.7"/>
+<circle cx="915" cy="309" r="1.7"/>
+<circle cx="921" cy="315" r="1.7"/>
+<circle cx="927" cy="315" r="1.7"/>
+<circle cx="927" cy="309" r="1.7"/>
+</svg>
+<svg class="Skyline-layer sk-arc sk-arc1 sk-arc-out" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+<circle cx="873" cy="315" r="1.7"/>
+<circle cx="873" cy="309" r="1.7"/>
+<circle cx="879" cy="315" r="1.7"/>
+<circle cx="879" cy="309" r="1.7"/>
+<circle cx="885" cy="315" r="1.7"/>
+<circle cx="885" cy="309" r="1.7"/>
+<circle cx="891" cy="315" r="1.7"/>
+<circle cx="891" cy="309" r="1.7"/>
+<circle cx="897" cy="315" r="1.7"/>
+<circle cx="903" cy="327" r="1.7"/>
+<circle cx="903" cy="321" r="1.7"/>
+<circle cx="903" cy="315" r="1.7"/>
+<circle cx="909" cy="327" r="1.7"/>
+<circle cx="909" cy="321" r="1.7"/>
+<circle cx="915" cy="321" r="1.7"/>
+<circle cx="915" cy="315" r="1.7"/>
+<circle cx="921" cy="321" r="1.7"/>
+<circle cx="921" cy="315" r="1.7"/>
+<circle cx="927" cy="321" r="1.7"/>
+<circle cx="927" cy="315" r="1.7"/>
+</svg>
+<svg class="Skyline-layer sk-arc sk-arc2 sk-arc-in" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+<circle cx="873" cy="327" r="1.7"/>
+<circle cx="873" cy="321" r="1.7"/>
+<circle cx="879" cy="321" r="1.7"/>
+<circle cx="879" cy="315" r="1.7"/>
+<circle cx="885" cy="321" r="1.7"/>
+<circle cx="885" cy="315" r="1.7"/>
+<circle cx="891" cy="327" r="1.7"/>
+<circle cx="891" cy="321" r="1.7"/>
+<circle cx="897" cy="327" r="1.7"/>
+<circle cx="897" cy="321" r="1.7"/>
+<circle cx="903" cy="321" r="1.7"/>
+<circle cx="903" cy="315" r="1.7"/>
+<circle cx="909" cy="315" r="1.7"/>
+<circle cx="909" cy="309" r="1.7"/>
+<circle cx="915" cy="309" r="1.7"/>
+<circle cx="921" cy="315" r="1.7"/>
+<circle cx="921" cy="309" r="1.7"/>
+<circle cx="927" cy="315" r="1.7"/>
+</svg>
+<svg class="Skyline-layer sk-arc sk-arc3 sk-arc-out" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+<circle cx="873" cy="315" r="1.7"/>
+<circle cx="879" cy="315" r="1.7"/>
+<circle cx="879" cy="309" r="1.7"/>
+<circle cx="885" cy="309" r="1.7"/>
+<circle cx="891" cy="309" r="1.7"/>
+<circle cx="897" cy="309" r="1.7"/>
+<circle cx="903" cy="315" r="1.7"/>
+<circle cx="903" cy="309" r="1.7"/>
+<circle cx="909" cy="315" r="1.7"/>
+<circle cx="909" cy="309" r="1.7"/>
+<circle cx="915" cy="321" r="1.7"/>
+<circle cx="915" cy="315" r="1.7"/>
+<circle cx="915" cy="309" r="1.7"/>
+<circle cx="921" cy="321" r="1.7"/>
+<circle cx="921" cy="315" r="1.7"/>
+<circle cx="927" cy="315" r="1.7"/>
+<circle cx="927" cy="309" r="1.7"/>
+</svg>
+<svg class="Skyline-layer sk-arc sk-arc4 sk-arc-in" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+<circle cx="873" cy="327" r="1.7"/>
+<circle cx="873" cy="321" r="1.7"/>
+<circle cx="873" cy="315" r="1.7"/>
+<circle cx="879" cy="321" r="1.7"/>
+<circle cx="879" cy="315" r="1.7"/>
+<circle cx="885" cy="321" r="1.7"/>
+<circle cx="885" cy="315" r="1.7"/>
+<circle cx="891" cy="315" r="1.7"/>
+<circle cx="891" cy="309" r="1.7"/>
+<circle cx="897" cy="315" r="1.7"/>
+<circle cx="897" cy="309" r="1.7"/>
+<circle cx="903" cy="315" r="1.7"/>
+<circle cx="909" cy="321" r="1.7"/>
+<circle cx="909" cy="315" r="1.7"/>
+<circle cx="915" cy="333" r="1.7"/>
+<circle cx="915" cy="327" r="1.7"/>
+<circle cx="915" cy="321" r="1.7"/>
+<circle cx="921" cy="333" r="1.7"/>
+<circle cx="921" cy="327" r="1.7"/>
+<circle cx="927" cy="333" r="1.7"/>
+<circle cx="927" cy="327" r="1.7"/>
+</svg>
+<svg class="Skyline-layer sk-arc sk-arc5 sk-arc-out" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+<circle cx="873" cy="321" r="1.7"/>
+<circle cx="873" cy="315" r="1.7"/>
+<circle cx="879" cy="321" r="1.7"/>
+<circle cx="879" cy="315" r="1.7"/>
+<circle cx="885" cy="315" r="1.7"/>
+<circle cx="885" cy="309" r="1.7"/>
+<circle cx="891" cy="321" r="1.7"/>
+<circle cx="891" cy="315" r="1.7"/>
+<circle cx="891" cy="309" r="1.7"/>
+<circle cx="897" cy="333" r="1.7"/>
+<circle cx="897" cy="327" r="1.7"/>
+<circle cx="897" cy="321" r="1.7"/>
+<circle cx="903" cy="333" r="1.7"/>
+<circle cx="909" cy="333" r="1.7"/>
+<circle cx="909" cy="327" r="1.7"/>
+<circle cx="915" cy="327" r="1.7"/>
+<circle cx="915" cy="321" r="1.7"/>
+<circle cx="915" cy="315" r="1.7"/>
+<circle cx="921" cy="315" r="1.7"/>
+<circle cx="921" cy="309" r="1.7"/>
+<circle cx="927" cy="315" r="1.7"/>
+<circle cx="927" cy="309" r="1.7"/>
+</svg>
 </div>
