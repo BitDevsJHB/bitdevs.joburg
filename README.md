@@ -30,6 +30,7 @@ You'll need [Ruby](https://www.ruby-lang.org) (3.x) and Bundler. Then:
    type: socratic            # or whitepaper, or blog
    title: "Socratic Seminar 2"
    time: "18:00 – 21:00"     # optional
+   city: "Pretoria"          # optional: Johannesburg or Pretoria
    venue: "Venue name"       # optional
    venue_url: "https://..."  # optional
    luma: "https://lu.ma/..." # RSVP link

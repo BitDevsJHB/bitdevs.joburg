@@ -62,6 +62,12 @@
     font-size: 1.05rem;
     max-width: 52ch;
   }
+
+  &-cities {
+    margin-top: 1rem;
+
+    strong { color: $mist; }
+  }
 }
 
 // ---------- Miner widget ----------
@@ -336,14 +342,26 @@
     &--socratic { color: $signal; }
   }
 
+  &-main {
+    @media (max-width: $small-screen) {
+      grid-column: 1 / -1;
+    }
+  }
+
   &-title {
     color: $mist;
     text-decoration: none;
 
     &:hover { color: $signal; }
+  }
 
-    @media (max-width: $small-screen) {
-      grid-column: 1 / -1;
+  &-city {
+    margin-left: 0.6rem;
+    font-size: 0.75rem;
+    color: $haze;
+
+    &::before {
+      content: '· ';
     }
   }
 }

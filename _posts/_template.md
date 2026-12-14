@@ -4,6 +4,7 @@ published: false
 type: socratic   # or: whitepaper
 title: "Socratic Seminar TODO"
 time: "18:00 – 21:00"
+city: "Johannesburg"   # or: Pretoria
 venue: "TODO venue name"
 venue_url: ""    # optional map or venue link
 luma: "https://lu.ma/BitDevsJoburg"   # replace with the event's Luma link

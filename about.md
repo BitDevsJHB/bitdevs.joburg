@@ -9,6 +9,10 @@ the wider [BitDevs](https://bitdevs.org) network of meetups. You can be well
 versed in the topics or new to them, and all are welcome. Be advised:
 discussion will be technical.
 
+We meet in both **Johannesburg** and **Pretoria**. With the Gautrain linking
+the two, they're practically one city, so come to whichever is closer. Each
+event page says which city it's in.
+
 ## Socratic Seminars
 
 Our Socratic Seminars are formatted to foster debate, information sharing and
@@ -46,7 +50,8 @@ BitDevs only works if attendees shape it. There are a few ways to help:
 - **Lead a discussion or present.** Pick a paper, a BIP or a project you're
   working on. See the
   [presenter guidelines](https://bitdevs.org/presenter-guidelines/).
-- **Host or sponsor a meetup.** We need a room, a screen and decent Wi-Fi.
+- **Host or sponsor a meetup.** We need a room, a screen and decent Wi-Fi,
+  in Johannesburg or Pretoria. Somewhere near a Gautrain station is ideal.
   Sponsors are thanked at the event and on the event page.
 
 To get in touch, message us on Nostr at

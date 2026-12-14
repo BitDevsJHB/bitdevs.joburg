@@ -22,7 +22,7 @@
         <h2 class="NextMeetup-title"><a href="{{ next.url | relative_url }}">{{ next.title }}</a></h2>
         <p class="NextMeetup-meta">
           {{ next.date | date: '%A, %-d %B %Y' }}{% if next.time %} · {{ next.time }}{% endif %}
-          {% if next.venue %}<br>{{ next.venue }}{% endif %}
+          {% if next.venue or next.city %}<br>{{ next.venue }}{% if next.venue and next.city %}, {% endif %}{{ next.city }}{% endif %}
         </p>
         <div class="NextMeetup-actions">
           <a class="Button" href="{{ rsvp }}" target="_blank" rel="noopener">RSVP <span aria-hidden="true">↗</span></a>

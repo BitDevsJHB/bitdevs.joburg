@@ -10,6 +10,7 @@ layout: default
     <h1 class="Post-title">{{ page.title }}</h1>
     <dl class="Post-meta">
       <div><dt>Date</dt><dd><time datetime="{{ event_day }}">{{ page.date | date: '%A, %-d %B %Y' }}</time>{% if page.time %} · {{ page.time }}{% endif %}</dd></div>
+      {% if page.city %}<div><dt>City</dt><dd>{{ page.city }}</dd></div>{% endif %}
       {% if page.venue %}<div><dt>Venue</dt><dd>{% if page.venue_url %}<a href="{{ page.venue_url }}" target="_blank" rel="noopener">{{ page.venue }}</a>{% else %}{{ page.venue }}{% endif %}</dd></div>{% endif %}
     </dl>
     {% if rsvp %}
