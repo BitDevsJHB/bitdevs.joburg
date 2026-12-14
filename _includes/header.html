@@ -1,21 +1,18 @@
+<a class="SkipLink" href="#main">Skip to content</a>
 <header class="Header">
   <div class="Header-inner">
-    <div class="Header-logo">
-      <a href="{{ site.github.url }}/">{{ site.data.settings.title }}</a>
-    </div>
-    <nav class="Header-nav">
+    <a class="Header-logo" href="{{ '/' | relative_url }}">
+      <span class="Header-logo-mark" aria-hidden="true">₿</span>
+      <span class="Header-logo-text">BitDevs<span class="Header-logo-city">JHB</span></span>
+    </a>
+    <nav class="Header-nav" aria-label="Main">
       {% for item in site.data.settings.menu %}
         {% if item.external %}
-        <a href="{{ item.url }}" target="_blank" rel="noopener nofollow">
-            {{ item.name }}
-        </a>
+          <a class="Header-nav-cta" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }} <span aria-hidden="true">↗</span></a>
         {% else %}
-          <a href="{{ site.github.url }}{{ item.url }}">{{ item.name }}</a>
+          <a href="{{ item.url | relative_url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.name }}</a>
         {% endif %}
       {% endfor %}
     </nav>
-  </div>
-  <div class="Header-border">
-    ==============================================================================================================================================================
   </div>
 </header>

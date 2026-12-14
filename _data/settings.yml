@@ -1,8 +1,13 @@
 title: 'BitDevs JHB'
 tagline: 'BitDevs is a community for those interested in discussing and participating in the research and development of Bitcoin and related protocols.'
 
+luma: 'https://lu.ma/BitDevsJoburg'
+github: 'https://github.com/BitDevsJHB/bitdevs.joburg'
+nostr_nip05: 'bitdevsjhb@bitdevs.joburg'
+nostr_npub: 'npub1ktclypwkyw5xgq3yrhgqm0l36qd6gjv05q4lerle094z2wg0xwtq4pec0g'
+
 menu:
   - {name: 'About', url: '/about'}
   - {name: 'Events', url: '/events'}
   - {name: 'Blog', url: '/blog'}
-  - {name: 'Meetup', url: 'https://lu.ma/BitDevsJoburg', external: true}
+  - {name: 'RSVP on Luma', url: 'https://lu.ma/BitDevsJoburg', external: true}
