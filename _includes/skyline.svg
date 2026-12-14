@@ -2306,17 +2306,20 @@
 <circle class="sk-rail" cx="1023" cy="339" r="1.7"/>
 <circle class="sk-dump" cx="1023" cy="333" r="1.7"/>
 <circle class="sk-rail" cx="1029" cy="339" r="1.7"/>
-<circle class="sk-pier" cx="1029" cy="333" r="1.7"/>
-<circle class="sk-pier" cx="1029" cy="327" r="1.7"/>
-<circle class="sk-pier" cx="1029" cy="321" r="1.7"/>
-<circle class="sk-pier" cx="1029" cy="315" r="1.7"/>
+<circle class="sk-portal" cx="1029" cy="333" r="1.7"/>
+<circle class="sk-portal" cx="1029" cy="327" r="1.7"/>
+<circle class="sk-portal" cx="1029" cy="321" r="1.7"/>
+<circle class="sk-portal" cx="1029" cy="315" r="1.7"/>
 <circle class="sk-tunnel" cx="1035" cy="339" r="1.7"/>
-<circle class="sk-pier" cx="1035" cy="315" r="1.7"/>
+<circle class="sk-portal-mouth" cx="1035" cy="333" r="1.7"/>
+<circle class="sk-portal-mouth" cx="1035" cy="327" r="1.7"/>
+<circle class="sk-portal-mouth" cx="1035" cy="321" r="1.7"/>
+<circle class="sk-portal" cx="1035" cy="315" r="1.7"/>
 <circle class="sk-tunnel" cx="1041" cy="339" r="1.7"/>
-<circle class="sk-pier" cx="1041" cy="333" r="1.7"/>
-<circle class="sk-pier" cx="1041" cy="327" r="1.7"/>
-<circle class="sk-pier" cx="1041" cy="321" r="1.7"/>
-<circle class="sk-pier" cx="1041" cy="315" r="1.7"/>
+<circle class="sk-portal" cx="1041" cy="333" r="1.7"/>
+<circle class="sk-portal" cx="1041" cy="327" r="1.7"/>
+<circle class="sk-portal" cx="1041" cy="321" r="1.7"/>
+<circle class="sk-portal" cx="1041" cy="315" r="1.7"/>
 <circle class="sk-tunnel" cx="1047" cy="339" r="1.7"/>
 <circle class="sk-tunnel" cx="1053" cy="339" r="1.7"/>
 <circle class="sk-hill" cx="1053" cy="333" r="1.7"/>
@@ -2450,10 +2453,10 @@
 <circle class="sk-sand" cx="1143" cy="273" r="1.7"/>
 <circle class="sk-roof" cx="1143" cy="267" r="1.7"/>
 <circle class="sk-tunnel" cx="1149" cy="339" r="1.7"/>
-<circle class="sk-pier" cx="1149" cy="333" r="1.7"/>
-<circle class="sk-pier" cx="1149" cy="327" r="1.7"/>
-<circle class="sk-pier" cx="1149" cy="321" r="1.7"/>
-<circle class="sk-pier" cx="1149" cy="315" r="1.7"/>
+<circle class="sk-portal" cx="1149" cy="333" r="1.7"/>
+<circle class="sk-portal" cx="1149" cy="327" r="1.7"/>
+<circle class="sk-portal" cx="1149" cy="321" r="1.7"/>
+<circle class="sk-portal" cx="1149" cy="315" r="1.7"/>
 <circle class="sk-hill" cx="1149" cy="309" r="1.7"/>
 <circle class="sk-hill" cx="1149" cy="303" r="1.7"/>
 <circle class="sk-sand" cx="1149" cy="297" r="1.7"/>
@@ -2463,10 +2466,10 @@
 <circle class="sk-sand" cx="1149" cy="273" r="1.7"/>
 <circle class="sk-roof" cx="1149" cy="267" r="1.7"/>
 <circle class="sk-tunnel" cx="1155" cy="339" r="1.7"/>
-<circle class="sk-hill" cx="1155" cy="333" r="1.7"/>
-<circle class="sk-hill" cx="1155" cy="327" r="1.7"/>
-<circle class="sk-hill" cx="1155" cy="321" r="1.7"/>
-<circle class="sk-pier" cx="1155" cy="315" r="1.7"/>
+<circle class="sk-portal-mouth" cx="1155" cy="333" r="1.7"/>
+<circle class="sk-portal-mouth" cx="1155" cy="327" r="1.7"/>
+<circle class="sk-portal-mouth" cx="1155" cy="321" r="1.7"/>
+<circle class="sk-portal" cx="1155" cy="315" r="1.7"/>
 <circle class="sk-hill" cx="1155" cy="309" r="1.7"/>
 <circle class="sk-hill" cx="1155" cy="303" r="1.7"/>
 <circle class="sk-sand" cx="1155" cy="297" r="1.7"/>
@@ -2476,10 +2479,10 @@
 <circle class="sk-sand" cx="1155" cy="273" r="1.7"/>
 <circle class="sk-roof" cx="1155" cy="267" r="1.7"/>
 <circle class="sk-rail" cx="1161" cy="339" r="1.7"/>
-<circle class="sk-pier" cx="1161" cy="333" r="1.7"/>
-<circle class="sk-pier" cx="1161" cy="327" r="1.7"/>
-<circle class="sk-pier" cx="1161" cy="321" r="1.7"/>
-<circle class="sk-pier" cx="1161" cy="315" r="1.7"/>
+<circle class="sk-portal" cx="1161" cy="333" r="1.7"/>
+<circle class="sk-portal" cx="1161" cy="327" r="1.7"/>
+<circle class="sk-portal" cx="1161" cy="321" r="1.7"/>
+<circle class="sk-portal" cx="1161" cy="315" r="1.7"/>
 <circle class="sk-hill" cx="1161" cy="309" r="1.7"/>
 <circle class="sk-hill" cx="1161" cy="303" r="1.7"/>
 <circle class="sk-sand" cx="1161" cy="297" r="1.7"/>
@@ -2914,7 +2917,8 @@
 <circle cx="1029" cy="99" r="2"/>
 </g>
 </svg>
-<svg class="Skyline-layer sk-train" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+<div class="Skyline-clip sk-clip-west">
+<svg class="Skyline-layer sk-train sk-train--west" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
 <rect class="sk-train-bg" x="96" y="324" width="72" height="12"/>
 <circle class="sk-train-body" cx="99" cy="333" r="1.7"/>
 <circle class="sk-train-body" cx="105" cy="333" r="1.7"/>
@@ -2939,4 +2943,32 @@
 <circle class="sk-train-body" cx="159" cy="327" r="1.7"/>
 <circle class="sk-train-body" cx="165" cy="333" r="1.7"/>
 </svg>
+</div>
+<div class="Skyline-clip sk-clip-east">
+<svg class="Skyline-layer sk-train sk-train--east" aria-hidden="true" viewBox="0 0 1332 342" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+<rect class="sk-train-bg" x="216" y="324" width="72" height="12"/>
+<circle class="sk-train-body" cx="219" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="225" cy="333" r="1.7"/>
+<circle class="sk-train-win" cx="225" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="231" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="231" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="237" cy="333" r="1.7"/>
+<circle class="sk-train-win" cx="237" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="243" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="243" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="249" cy="333" r="1.7"/>
+<circle class="sk-train-win" cx="249" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="255" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="255" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="261" cy="333" r="1.7"/>
+<circle class="sk-train-win" cx="261" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="267" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="267" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="273" cy="333" r="1.7"/>
+<circle class="sk-train-win" cx="273" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="279" cy="333" r="1.7"/>
+<circle class="sk-train-body" cx="279" cy="327" r="1.7"/>
+<circle class="sk-train-body" cx="285" cy="333" r="1.7"/>
+</svg>
+</div>
 </div>

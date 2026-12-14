@@ -18,6 +18,13 @@
     height: auto;
   }
 
+  // static clip wrappers for the two train copies (see _skyline-generated)
+  &-clip {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
   &-layer {
     position: absolute;
     inset: 0;
@@ -51,7 +58,9 @@
   .sk-rail       { fill: $haze; opacity: 0.6; }
   .sk-tunnel     { fill: $azure; opacity: 0.45; }
   .sk-pier       { fill: lighten($hair, 12%); }
-  .sk-train      { animation: sk-gautrain $sk-train-duration step-end infinite; }
+  .sk-train      { animation: sk-gautrain $sk-train-duration infinite; }
+  .sk-portal       { fill: $haze; }
+  .sk-portal-mouth { fill: $deep; }
   .sk-train-bg   { fill: $deep; }
   .sk-train-body { fill: $signal; }
   .sk-train-win  { fill: $mist; }
