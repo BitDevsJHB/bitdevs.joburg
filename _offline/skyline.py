@@ -2,11 +2,13 @@
 """Generate _includes/skyline.svg: a dot-matrix Johannesburg-Pretoria skyline.
 
 Joburg on the left, the Union Buildings in Pretoria on the right, and the
-Gautrain between them: underground from Park Station through the Joburg
-tunnel, out at a portal, up onto a viaduct (like the long one through
-Centurion) and down to ground level in Pretoria.
+Gautrain between them: from Park Station by the Nelson Mandela Bridge,
+through the city and over a short viaduct, into a tunnel portal after the
+mine dump and out of another at the foot of the Union Buildings. A plane
+tows a BitDevs JHB banner across the sky.
 
-Also writes assets/css/_gautrain.scss, the train's animation path.
+Also writes assets/css/_skyline-generated.scss: the step-by-step keyframes
+for the train and the plane, derived from the same geometry.
 
 Run from the repo root:  python3 _offline/skyline.py
 
@@ -115,12 +117,27 @@ for y in range(7):
 
 # --- Pretoria: the Union Buildings on Meintjieskop -------------------------
 import math
+
+
+def hill(x):
+    """Height of Meintjieskop at column x (0 outside the hill)."""
+    if x < 174:
+        return 0
+    return max(0, round(7 * math.sin(math.pi * (x - 173) / (COLS - 173))))
+
+
 for x in range(174, COLS):          # the hill, with terraced gardens
-    h = round(7 * math.sin(math.pi * (x - 173) / (COLS - 173)))
-    for y in range(h):
+    for y in range(hill(x)):
         put(x, y, 'sk-hill')
 
-ub = 6                               # base of the building, on the hilltop
+ub = 6                               # base of the building
+
+
+def plinth(x0, x1):
+    """Stone terrace from the hillside up to the building, so nothing floats."""
+    for x in range(x0, x1 + 1):
+        for y in range(min(hill(x), ub), ub):
+            put(x, y, 'sk-plinth')
 
 
 def wing(x0, x1):
@@ -146,40 +163,48 @@ def tower(cx):
     put(cx, ub + 15, 'sk-sand')
 
 
+plinth(183, 215)
 wing(183, 192)
 wing(206, 215)
 tower(194)
 tower(204)
 for x in range(196, 203):           # the curved colonnade between the towers
     for y in range(ub, ub + 4):
-        put(x, y, 'sk-sand' if y == ub + 3 or x % 2 == 0 else 'sk-hill')
+        put(x, y, 'sk-sand' if y == ub + 3 or x % 2 == 0 else 'sk-plinth')
 
 # --- the Gautrain line ----------------------------------------------------
 # track(x) is the row the rails sit on (the train rides one row above).
 # -1 is street level; below that is underground.
-PARK, PRETORIA = 96, 190        # train centre at each terminus
+WEST, EAST = 22, 202            # train centre at each terminus
+TRAIN_LEN = 12
+PORTAL_IN, PORTAL_OUT = 171, 190
 
 
 def track(x):
-    if x <= 129: return -4                       # tunnel under the Joburg CBD
-    if x <= 135: return -4 + (x - 129) // 2      # portal ramp up to the surface
-    if x <= 140: return -1                       # at grade
-    if x <= 148: return -1 + (x - 140)           # climbing onto the viaduct
-    if x <= 177: return 7                        # the viaduct
-    if x <= 185: return 7 - (x - 177)            # down again
-    return -1                                    # Pretoria, at grade
+    if x <= 131: return -1                       # at grade from Park Station
+    if x <= 139: return -1 + (x - 131)           # up onto a viaduct
+    if x <= 148: return 7                        # elevated past the Sentech Tower
+    if x <= 156: return 7 - (x - 148)            # back down
+    if x <= 170: return -1                       # past the mine dump
+    if x <= 173: return -1 - (x - 170)           # into the tunnel portal
+    if x <= PORTAL_OUT: return -4                # the tunnel
+    if x <= PORTAL_OUT + 3: return -4 + (x - PORTAL_OUT)   # out at the Union Buildings
+    return -1
 
 
 for x in range(COLS):                    # street level, the roof of the tunnel
     put(x, -1, 'sk-ground')
-for x in range(PARK - 8, PRETORIA + 8):
+for x in range(WEST - TRAIN_LEN // 2, EAST + TRAIN_LEN // 2 + 1):
     t = track(x)
     put(x, t, 'sk-tunnel' if t < -1 else 'sk-rail')
-for x in range(150, 178, 5):            # viaduct piers
+for x in range(135, 154, 4):             # viaduct piers
     for y in range(0, track(x)):
         put(x, y, 'sk-pier')
-for y in (-3, -2):                       # the tunnel portal
-    put(130, y, 'sk-pier')
+for px in (PORTAL_IN, PORTAL_OUT + 2):   # tunnel portals: an arch over the mouth
+    for y in range(-3, 2):
+        put(px - 1, y, 'sk-pier')
+        put(px + 1, y, 'sk-pier')
+    put(px, 1, 'sk-pier')
 
 # --- Highveld thunderstorm: lightning bolts -------------------------------
 # Each bolt is a jagged dot path from the top of the sky down to a target.
@@ -211,6 +236,66 @@ bolt(72, 42, branch_at=50, seed=7)       # strikes the Hillbrow mast
 bolt(104, 35, seed=3)                    # hits the Carlton Centre roof
 bolt(160, 30, branch_at=46, seed=11)     # forks into the sky over the dump
 
+# --- the banner plane ------------------------------------------------------
+# A 5x7 dot font, just the glyphs we need. '#' is a dot.
+FONT = {
+    '₿': ['.#.#.', '####.', '#...#', '####.', '#...#', '####.', '.#.#.'],
+    'B': ['####.', '#...#', '#...#', '####.', '#...#', '#...#', '####.'],
+    'i': ['.#.', '...', '##.', '.#.', '.#.', '.#.', '###'],
+    't': ['.#..', '.#..', '####', '.#..', '.#..', '.#.#', '..#.'],
+    'D': ['###..', '#..#.', '#...#', '#...#', '#...#', '#..#.', '###..'],
+    'e': ['.....', '.....', '.###.', '#...#', '#####', '#....', '.###.'],
+    'v': ['.....', '.....', '#...#', '#...#', '#...#', '.#.#.', '..#..'],
+    's': ['.....', '.....', '.####', '#....', '.###.', '....#', '####.'],
+    'J': ['..###', '...#.', '...#.', '...#.', '...#.', '#..#.', '.##..'],
+    'H': ['#...#', '#...#', '#...#', '#####', '#...#', '#...#', '#...#'],
+    ' ': ['..', '..', '..', '..', '..', '..', '..'],
+}
+BANNER_TEXT = '₿ BitDevs JHB'
+BANNER_X, BANNER_TOP = 18, 53            # left column and top row (drawn position)
+
+text = []                                # (dx, dy) of text dots, dy down from top
+cursor = 0
+for ch in BANNER_TEXT:
+    glyph = FONT[ch]
+    for gy, row in enumerate(glyph):
+        for gx, c in enumerate(row):
+            if c == '#':
+                text.append((cursor + gx, gy))
+    cursor += len(glyph[0]) + 1
+BANNER_W, BANNER_H = cursor + 3, 9       # 2 dots padding left, 1 right (+gap)
+text_dots = {(BANNER_X + 2 + dx, BANNER_TOP - 1 - dy) for dx, dy in text}
+
+# Gold letters on a dark banner with a dotted gold border, like the headline.
+banner = []
+b_left, b_right = BANNER_X, BANNER_X + BANNER_W - 1
+b_bottom, b_top = BANNER_TOP - BANNER_H + 1, BANNER_TOP
+for x in range(b_left, b_right + 1):
+    for y in range(b_bottom, b_top + 1):
+        if (x, y) in text_dots:
+            banner.append((x, y, 'sk-banner-text'))
+        elif x in (b_left, b_right) or y in (b_bottom, b_top):
+            banner.append((x, y, 'sk-banner-edge'))
+
+mid = BANNER_TOP - BANNER_H // 2
+tow_x0 = BANNER_X + BANNER_W
+for i in range(5):                        # tow rope
+    if i % 2 == 0:
+        banner.append((tow_x0 + i, mid, 'sk-tow'))
+PLANE = ['##...........',                # tail fin
+         '###......##..',                # cockpit
+         '#############',                # fuselage
+         '.############',
+         '......###....']                # wing
+px0 = tow_x0 + 5
+for py, row in enumerate(PLANE):
+    for dx, c in enumerate(row):
+        if c == '#':
+            banner.append((px0 + dx, mid + 2 - py, 'sk-plane'))
+for py in (1, 2, 3):                     # spinning propeller at the nose
+    banner.append((px0 + len(PLANE[0]), mid + 2 - py, 'sk-plane sk-prop'))
+PLANE_SPAN = px0 + len(PLANE[0]) + 1 - BANNER_X     # banner + rope + plane
+
 # --- render ----------------------------------------------------------------
 W, H = COLS * STEP, (ROWS + GROUND) * STEP
 
@@ -224,16 +309,22 @@ def cx(x):
     return x * STEP + STEP / 2
 
 
+# Three stacked SVGs with the same viewBox: the static city, then the plane
+# and the train on their own layers. Moving those as whole elements lets the
+# browser composite them on the GPU instead of repainting ~3000 dots per step.
+SVG_OPEN = (f'viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax meet" '
+            'xmlns="http://www.w3.org/2000/svg"')
 out = [
-    f'<svg class="Skyline" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax meet" '
-    'role="img" aria-labelledby="skyline-title" xmlns="http://www.w3.org/2000/svg">',
+    '<div class="Skyline">',
+    f'<svg class="Skyline-base" role="img" aria-labelledby="skyline-title" {SVG_OPEN}>',
     '<title id="skyline-title">Johannesburg and Pretoria in dots: the Nelson Mandela Bridge, '
     'Ponte City, the Hillbrow Tower, the Carlton Centre, the Sentech Tower, a mine dump and '
-    'the Union Buildings, with the Gautrain running between them</title>',
+    'the Union Buildings, with the Gautrain running between them and a plane towing a '
+    'BitDevs JHB banner</title>',
 ]
+
 for (x, y), cls in sorted(grid.items(), key=lambda kv: (kv[0][0], kv[0][1])):
     out.append(f'<circle class="{cls}" cx="{cx(x):g}" cy="{cy(y):g}" r="{R}"/>')
-
 
 # blocks crossing the bridge deck (animated in CSS)
 deck_y = cy(deck) - STEP
@@ -249,12 +340,22 @@ for i, pts in enumerate(bolts):
         out.append(f'<circle cx="{cx(x):g}" cy="{cy(y):g}" r="{R + 0.3:g}"/>')
     out.append('</g>')
 
-# The Gautrain: a gold train drawn at Park Station. The generated keyframes
-# move it one dot at a time along track(), centre column by centre column.
-TRAIN_LEN = 12
-x0 = PARK - TRAIN_LEN // 2
-base0 = track(PARK) + 1
-out.append('<g class="sk-train">')
+# The Gautrain, drawn at Park Station beside the bridge. The generated
+# keyframes move it one dot at a time along track().
+x0 = WEST - TRAIN_LEN // 2
+base0 = track(WEST) + 1
+out.append('</svg>')
+
+# layer: the banner plane
+out.append(f'<svg class="Skyline-layer sk-flyby" aria-hidden="true" {SVG_OPEN}>')
+out.append(f'<rect class="sk-banner-bg" x="{BANNER_X * STEP:g}" y="{cy(BANNER_TOP) - STEP / 2:g}" '
+           f'width="{BANNER_W * STEP:g}" height="{BANNER_H * STEP:g}"/>')
+for x, y, cls in banner:
+    out.append(f'<circle class="{cls}" cx="{cx(x):g}" cy="{cy(y):g}" r="{R}"/>')
+out.append('</svg>')
+
+# layer: the Gautrain
+out.append(f'<svg class="Skyline-layer sk-train" aria-hidden="true" {SVG_OPEN}>')
 out.append(f'<rect class="sk-train-bg" x="{x0 * STEP:g}" y="{cy(base0 + 1) - STEP / 2:g}" '
            f'width="{TRAIN_LEN * STEP:g}" height="{2 * STEP:g}"/>')
 for i in range(TRAIN_LEN):
@@ -263,36 +364,58 @@ for i in range(TRAIN_LEN):
     if 0 < i < TRAIN_LEN - 1:
         win = 'sk-train-win' if i % 2 else 'sk-train-body'
         out.append(f'<circle class="{win}" cx="{cx(x):g}" cy="{cy(base0 + 1):g}" r="{R}"/>')
-out.append('</g>')
 out.append('</svg>')
+out.append('</div>')
 
-# --- train keyframes --------------------------------------------------------
-# 0-10% dwell at Park, 10-45% to Pretoria, 45-55% dwell, 55-90% back, 90-100% dwell.
-cols = list(range(PARK, PRETORIA + 1))
+# --- generated keyframes ----------------------------------------------------
+TRAIN_S = 18        # round trip, seconds
+DWELL = 0.12        # fraction of the cycle spent at each terminus
+cols = list(range(WEST, EAST + 1))
+
+
+def pct(px, total):
+    return f'{100 * px / total:.4f}%'
 
 
 def frame(c):
-    dx = (c - PARK) * STEP
-    dy = -(track(c) - track(PARK)) * STEP
+    dx = (c - WEST) * STEP
+    dy = -(track(c) - track(WEST)) * STEP
     underground = track(c) < -1
-    return f'transform: translate({dx}px, {dy}px); opacity: {0.35 if underground else 1};'
+    return f'transform: translate({pct(dx, W)}, {pct(dy, H)}); opacity: {0.3 if underground else 1};'
 
 
+leg = (100 - 4 * DWELL * 100) / 2      # % of the cycle for each direction
+d = DWELL * 100
 lines = ['// Generated by _offline/skyline.py. Do not edit by hand.',
-         '// The Gautrain: Park Station (underground) -> portal -> viaduct -> Pretoria.',
-         '@keyframes sk-gautrain {']
+         '',
+         f'$sk-train-duration: {TRAIN_S}s;',
+         '',
+         '// The Gautrain: Park Station -> viaduct -> tunnel -> Union Buildings, and back.',
+         '@keyframes sk-gautrain {',
+         f'  0% {{ {frame(WEST)} }}']
 n = len(cols) - 1
 for i, c in enumerate(cols):                     # outbound
-    lines.append(f'  {10 + 35 * i / n:.3f}% {{ {frame(c)} }}')
+    lines.append(f'  {d + leg * i / n:.3f}% {{ {frame(c)} }}')
 for i, c in enumerate(reversed(cols)):           # return
-    lines.append(f'  {55 + 35 * i / n:.3f}% {{ {frame(c)} }}')
-lines.append(f'  0% {{ {frame(PARK)} }}')
-lines.append(f'  100% {{ {frame(PARK)} }}')
+    lines.append(f'  {3 * d + leg + leg * i / n:.3f}% {{ {frame(c)} }}')
+lines.append(f'  100% {{ {frame(WEST)} }}')
 lines.append('}')
-with open('assets/css/_gautrain.scss', 'w') as f:
+
+# The plane enters from off the left edge, crosses, and leaves off the right,
+# one dot per step; then the sky stays clear until the next pass.
+start = -(BANNER_X + PLANE_SPAN) * STEP
+end = (COLS - BANNER_X) * STEP
+steps = (end - start) // STEP
+lines += ['',
+          '// The banner plane: one pass, then a clear sky until the next.',
+          '@keyframes sk-flyby {',
+          f'  0% {{ transform: translateX({pct(start, W)}); animation-timing-function: steps({steps}, end); }}',
+          f'  70% {{ transform: translateX({pct(end, W)}); }}',
+          f'  100% {{ transform: translateX({pct(end, W)}); }}',
+          '}']
+with open('assets/css/_skyline-generated.scss', 'w') as f:
     f.write('\n'.join(lines) + '\n')
-print(f'train path: {len(cols)} steps each way')
 
 with open('_includes/skyline.svg', 'w') as f:
     f.write('\n'.join(out) + '\n')
-print(f'{len(grid)} dots')
+print(f'{len(grid)} dots; train {len(cols)} steps each way; banner {BANNER_W}x{BANNER_H}, flyby {steps} steps')
