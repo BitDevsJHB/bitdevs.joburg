@@ -18,7 +18,7 @@ forbids them).
 """
 import random
 
-COLS, ROWS = 222, 56         # grid size in dots (top rows are sky for lightning)
+COLS, ROWS = 222, 48         # grid size in dots (top rows are sky for lightning)
 GROUND = 1                   # one row below the city for the Gautrain rail
 STEP = 6                     # px between dots
 R = 1.7                      # dot radius
@@ -308,9 +308,9 @@ def bolt(target_x, y_end, branch_at=None, seed=0):
     bolts.append([(px + dx, py) for px, py in main + fork])
 
 
-bolt(72, 42, branch_at=50, seed=7)       # strikes the Hillbrow mast
+bolt(72, 42, branch_at=45, seed=7)       # strikes the Hillbrow mast
 bolt(104, 35, seed=3)                    # hits the Carlton Centre roof
-bolt(163, 33, branch_at=46, seed=11)     # strikes the Lukasrand antenna
+bolt(163, 33, branch_at=42, seed=11)     # strikes the Lukasrand antenna
 
 # --- render ----------------------------------------------------------------
 W, H = COLS * STEP, (ROWS + GROUND) * STEP
