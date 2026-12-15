@@ -16,6 +16,7 @@ html {
 }
 
 body {
+  overflow-x: clip;
   line-height: 1.6;
   min-height: 100vh;
   display: flex;
@@ -35,7 +36,7 @@ body {
   width: 100%;
   max-width: 1040px;
   margin: 0 auto;
-  padding: 2rem 1.5rem 4rem;
+  padding: 1.25rem 1.5rem 4rem;
 }
 
 a {

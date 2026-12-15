@@ -30,13 +30,14 @@
 // ---------- Hero ----------
 .Hero {
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   gap: 3rem;
   align-items: center;
-  padding: 2.5rem 0 3.5rem;
+  row-gap: 1.5rem;
+  padding: 1rem 0 3.5rem;
 
   @media (max-width: $mid-screen) {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2rem;
     padding-top: 1rem;
   }
@@ -48,9 +49,9 @@
   &-title {
     font-family: $display-font;
     font-weight: 900;
-    font-size: clamp(2.6rem, 1.5rem + 5vw, 4.6rem);
+    font-size: clamp(2.6rem, 1.5rem + 5vw, 4.2rem);
     line-height: 1.02;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.1rem;
   }
 
   &-accent {
@@ -78,20 +79,6 @@
   padding: 1rem 1.1rem;
   font-size: 0.78rem;
   overflow: hidden;
-
-  &-caption {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    color: $haze;
-    border-bottom: 1px dashed $hair;
-    padding-bottom: 0.6rem;
-    margin-bottom: 0.6rem;
-  }
-
-  &-target {
-    color: $signal;
-  }
 
   &-rows {
     height: 15.5em; // 10 rows
@@ -123,7 +110,7 @@
   &-hash {
     min-width: 0;
     overflow: hidden;
-    text-overflow: clip;
+    text-overflow: ellipsis;
   }
 
   &-status {
